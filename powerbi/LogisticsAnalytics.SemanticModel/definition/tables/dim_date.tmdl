@@ -1,0 +1,48 @@
+table dim_date
+
+	column date_key
+		dataType: int64
+		sourceColumn: date_key
+
+	column full_date
+		dataType: dateTime
+		sourceColumn: full_date
+
+	column year
+		dataType: int64
+		sourceColumn: year
+
+	column quarter
+		dataType: int64
+		sourceColumn: quarter
+
+	column month
+		dataType: int64
+		sourceColumn: month
+
+	column month_name
+		dataType: string
+		sourceColumn: month_name
+
+	column year_month
+		dataType: string
+		sourceColumn: year_month
+
+	partition dim_date = m
+		mode: import
+		source =
+			let
+							Start = #date(2024,1,1), Days = List.Dates(Start, 1461, #duration(1,0,0,0)),
+							T = Table.FromList(Days, Splitter.SplitByNothing(), {"full_date"}),
+							Typed = Table.TransformColumnTypes(T,{{"full_date", type date}}),
+							WithCols = Table.AddColumns(Typed,{
+								{"date_key", each Date.Year([full_date])*10000+Date.Month([full_date])*100+Date.Day([full_date]), Int64.Type},
+								{"year", each Date.Year([full_date]), Int64.Type},
+								{"quarter", each Date.QuarterOfYear([full_date]), Int64.Type},
+								{"month", each Date.Month([full_date]), Int64.Type},
+								{"month_name", each Date.MonthName([full_date]), type text},
+								{"year_month", each Date.ToText([full_date],"yyyy-MM"), type text}})
+						in
+							WithCols
+
+	annotation PBI_ResultType = Table

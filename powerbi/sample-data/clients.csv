@@ -1,0 +1,31 @@
+client_id,client_name,sector,region
+C001,Client A,Corporate,Eastern Province
+C002,Client B,Education,Qassim
+C003,Client C,Tourism,Tabuk
+C004,Client D,Government,Eastern Province
+C005,Client E,Education,Riyadh
+C006,Client F,Tourism,Makkah
+C007,Client G,Tourism,Riyadh
+C008,Client H,Corporate,Eastern Province
+C009,Client I,Industrial,Asir
+C010,Client J,Corporate,Asir
+C011,Client K,Education,Madinah
+C012,Client L,Corporate,Qassim
+C013,Client M,Government,Tabuk
+C014,Client N,Tourism,Asir
+C015,Client O,Tourism,Qassim
+C016,Client P,Industrial,Tabuk
+C017,Client Q,Healthcare,Tabuk
+C018,Client R,Tourism,Hail
+C019,Client S,Healthcare,Asir
+C020,Client T,Tourism,Hail
+C021,Client U,Government,Qassim
+C022,Client V,Tourism,Asir
+C023,Client W,Industrial,Tabuk
+C024,Client X,Industrial,Madinah
+C025,Client Y,Industrial,Makkah
+C026,Client Z,Industrial,Eastern Province
+C027,Client 27,Corporate,Madinah
+C028,Client 28,Education,Eastern Province
+C029,Client 29,Tourism,Tabuk
+C030,Client 30,Government,Riyadh

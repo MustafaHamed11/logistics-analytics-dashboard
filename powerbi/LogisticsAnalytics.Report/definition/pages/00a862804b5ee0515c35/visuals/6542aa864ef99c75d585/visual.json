@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "6542aa864ef99c75d585",
+  "position": {
+    "x": 330,
+    "y": 20,
+    "z": 0,
+    "width": 290,
+    "height": 130,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_trips"
+                    }
+                  },
+                  "Property": "Fuel Consumption L/100km"
+                }
+              },
+              "queryRef": "fact_trips.Fuel Consumption L/100km",
+              "nativeQueryRef": "Fuel Consumption L/100km"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

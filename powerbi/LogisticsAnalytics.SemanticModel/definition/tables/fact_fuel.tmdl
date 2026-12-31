@@ -1,0 +1,46 @@
+table fact_fuel
+
+	column fuel_id
+		dataType: string
+		sourceColumn: fuel_id
+
+	column fuel_date
+		dataType: dateTime
+		sourceColumn: fuel_date
+
+	column vehicle_id
+		dataType: string
+		sourceColumn: vehicle_id
+
+	column driver_id
+		dataType: string
+		sourceColumn: driver_id
+
+	column liters
+		dataType: double
+		sourceColumn: liters
+
+	column cost_sar
+		dataType: double
+		sourceColumn: cost_sar
+
+	column odometer_km
+		dataType: double
+		sourceColumn: odometer_km
+
+	column date_key
+		dataType: int64
+		sourceColumn: date_key
+
+	partition fact_fuel = m
+		mode: import
+		source =
+			let
+							Source = Csv.Document(File.Contents(pDataFolder & "\fuel.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.None]),
+							Promoted = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+							Typed = Table.TransformColumnTypes(Promoted,{{"fuel_id", type text}, {"fuel_date", type date}, {"vehicle_id", type text}, {"driver_id", type text}, {"liters", type number}, {"cost_sar", type number}, {"odometer_km", type number}}),
+							WithKeys = Table.AddColumn(Typed, "date_key", each Date.Year([fuel_date])*10000+Date.Month([fuel_date])*100+Date.Day([fuel_date]), Int64.Type)
+						in
+							WithKeys
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,180 @@
+table fact_trips
+
+	measure 'Total Trips' = COUNTROWS(fact_trips)
+		formatString: #,##0
+
+	measure 'Completed Trips' = SUM(fact_trips[completed_flag])
+		formatString: #,##0
+
+	measure 'Completion Rate %' = DIVIDE([Completed Trips],[Total Trips])
+		formatString: 0.0%
+
+	measure 'On-Time Performance %' = DIVIDE(SUM(fact_trips[on_time_flag]),[Completed Trips])
+		formatString: 0.0%
+
+	measure 'Avg Delay Minutes' = CALCULATE(AVERAGE(fact_trips[delay_minutes]),fact_trips[completed_flag]=1)
+		formatString: 0.0
+
+	measure 'Total KM' = SUM(fact_trips[actual_km])
+		formatString: #,##0
+
+	measure 'Empty KM %' = DIVIDE(SUM(fact_trips[empty_km]),[Total KM])
+		formatString: 0.0%
+
+	measure 'Total Passengers' = SUM(fact_trips[passengers])
+		formatString: #,##0
+
+	measure 'Load Factor %' = DIVIDE(CALCULATE(SUM(fact_trips[passengers]),fact_trips[completed_flag]=1),CALCULATE(SUM(fact_trips[capacity]),fact_trips[completed_flag]=1))
+		formatString: 0.0%
+
+	measure 'Active Vehicles' = CALCULATE(DISTINCTCOUNT(dim_vehicle[vehicle_id]),dim_vehicle[status]="Active")
+		formatString: #,##0
+
+	measure 'Fleet Utilization %' = DIVIDE(DISTINCTCOUNT(fact_trips[vehicle_id]),DISTINCTCOUNT(dim_vehicle[vehicle_id]))
+		formatString: 0.0%
+
+	measure 'Vehicle Availability %' = DIVIDE([Active Vehicles],DISTINCTCOUNT(dim_vehicle[vehicle_id]))
+		formatString: 0.0%
+
+	measure 'Total Drivers' = DISTINCTCOUNT(dim_driver[driver_id])
+		formatString: #,##0
+
+	measure 'Trips per Driver' = DIVIDE([Total Trips],[Total Drivers])
+		formatString: 0.0
+
+	measure 'Avg Driver Rating' = AVERAGE(dim_driver[rating])
+		formatString: 0.00
+
+	measure 'Total Fuel Liters' = SUM(fact_fuel[liters])
+		formatString: #,##0
+
+	measure 'Fuel Cost' = SUM(fact_fuel[cost_sar])
+		formatString: #,##0
+
+	measure 'Fuel Consumption L/100km' = DIVIDE([Total Fuel Liters]*100,[Total KM])
+		formatString: 0.0
+
+	measure 'Maintenance Cost' = SUM(fact_maintenance[cost_sar])
+		formatString: #,##0
+
+	measure 'Breakdowns' = COUNTROWS(FILTER(fact_maintenance,fact_maintenance[maintenance_type]="Corrective"))
+		formatString: #,##0
+
+	measure 'MTBF Hours' = DIVIDE(DIVIDE([Total KM],40),[Breakdowns])
+		formatString: #,##0
+
+	measure 'MTTR Hours' = DIVIDE(CALCULATE(SUM(fact_maintenance[downtime_hours]),FILTER(fact_maintenance,fact_maintenance[maintenance_type]="Corrective")),[Breakdowns])
+		formatString: 0.0
+
+	measure 'Total Revenue' = SUM(fact_trips[revenue_sar])
+		formatString: #,##0
+
+	measure 'Total Trip Cost' = SUM(fact_trips[trip_cost_sar])
+		formatString: #,##0
+
+	measure 'Gross Margin' = [Total Revenue]-[Total Trip Cost]
+		formatString: #,##0
+
+	measure 'Margin %' = DIVIDE([Gross Margin],[Total Revenue])
+		formatString: 0.0%
+
+	measure 'Revenue per KM' = DIVIDE([Total Revenue],[Total KM])
+		formatString: 0.00
+
+	measure 'Cost per KM' = DIVIDE([Total Trip Cost],[Total KM])
+		formatString: 0.00
+
+	measure 'Revenue per Trip' = DIVIDE([Total Revenue],[Completed Trips])
+		formatString: #,##0
+
+	measure 'Expiring Documents' = VAR RefDate=MAX(fact_trips[trip_date]) RETURN COUNTROWS(FILTER(dim_vehicle,(dim_vehicle[registration_expiry]>=RefDate&&dim_vehicle[registration_expiry]<=RefDate+30)||(dim_vehicle[insurance_expiry]>=RefDate&&dim_vehicle[insurance_expiry]<=RefDate+30)||(dim_vehicle[inspection_expiry]>=RefDate&&dim_vehicle[inspection_expiry]<=RefDate+30)))
+		formatString: #,##0
+
+	column trip_id
+		dataType: string
+		sourceColumn: trip_id
+
+	column trip_date
+		dataType: dateTime
+		sourceColumn: trip_date
+
+	column vehicle_id
+		dataType: string
+		sourceColumn: vehicle_id
+
+	column driver_id
+		dataType: string
+		sourceColumn: driver_id
+
+	column route_id
+		dataType: string
+		sourceColumn: route_id
+
+	column client_id
+		dataType: string
+		sourceColumn: client_id
+
+	column region
+		dataType: string
+		sourceColumn: region
+
+	column planned_km
+		dataType: double
+		sourceColumn: planned_km
+
+	column actual_km
+		dataType: double
+		sourceColumn: actual_km
+
+	column empty_km
+		dataType: double
+		sourceColumn: empty_km
+
+	column passengers
+		dataType: int64
+		sourceColumn: passengers
+
+	column capacity
+		dataType: int64
+		sourceColumn: capacity
+
+	column delay_minutes
+		dataType: double
+		sourceColumn: delay_minutes
+
+	column on_time_flag
+		dataType: int64
+		sourceColumn: on_time_flag
+
+	column completed_flag
+		dataType: int64
+		sourceColumn: completed_flag
+
+	column status
+		dataType: string
+		sourceColumn: status
+
+	column revenue_sar
+		dataType: double
+		sourceColumn: revenue_sar
+
+	column trip_cost_sar
+		dataType: double
+		sourceColumn: trip_cost_sar
+
+	column date_key
+		dataType: int64
+		sourceColumn: date_key
+
+	partition fact_trips = m
+		mode: import
+		source =
+			let
+							Source = Csv.Document(File.Contents(pDataFolder & "\trips.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.None]),
+							Promoted = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+							Typed = Table.TransformColumnTypes(Promoted,{{"trip_id", type text}, {"trip_date", type date}, {"vehicle_id", type text}, {"driver_id", type text}, {"route_id", type text}, {"client_id", type text}, {"region", type text}, {"planned_km", type number}, {"actual_km", type number}, {"empty_km", type number}, {"passengers", Int64.Type}, {"capacity", Int64.Type}, {"delay_minutes", type number}, {"on_time_flag", Int64.Type}, {"completed_flag", Int64.Type}, {"status", type text}, {"revenue_sar", type number}, {"trip_cost_sar", type number}}),
+							WithKeys = Table.AddColumn(Typed, "date_key", each Date.Year([trip_date])*10000+Date.Month([trip_date])*100+Date.Day([trip_date]), Int64.Type)
+						in
+							WithKeys
+
+	annotation PBI_ResultType = Table

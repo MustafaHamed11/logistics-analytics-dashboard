@@ -1,0 +1,61 @@
+table dim_vehicle
+
+	column vehicle_id
+		dataType: string
+		sourceColumn: vehicle_id
+
+	column plate_code
+		dataType: string
+		sourceColumn: plate_code
+
+	column vehicle_type
+		dataType: string
+		sourceColumn: vehicle_type
+
+	column capacity
+		dataType: int64
+		sourceColumn: capacity
+
+	column model_year
+		dataType: int64
+		sourceColumn: model_year
+
+	column region
+		dataType: string
+		sourceColumn: region
+
+	column depot
+		dataType: string
+		sourceColumn: depot
+
+	column status
+		dataType: string
+		sourceColumn: status
+
+	column registration_expiry
+		dataType: dateTime
+		sourceColumn: registration_expiry
+
+	column insurance_expiry
+		dataType: dateTime
+		sourceColumn: insurance_expiry
+
+	column inspection_expiry
+		dataType: dateTime
+		sourceColumn: inspection_expiry
+
+	column odometer_km
+		dataType: double
+		sourceColumn: odometer_km
+
+	partition dim_vehicle = m
+		mode: import
+		source =
+			let
+							Source = Csv.Document(File.Contents(pDataFolder & "\vehicles.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.None]),
+							Promoted = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+							Typed = Table.TransformColumnTypes(Promoted,{{"vehicle_id", type text}, {"plate_code", type text}, {"vehicle_type", type text}, {"capacity", Int64.Type}, {"model_year", Int64.Type}, {"region", type text}, {"depot", type text}, {"status", type text}, {"registration_expiry", type date}, {"insurance_expiry", type date}, {"inspection_expiry", type date}, {"odometer_km", type number}})
+						in
+							Typed
+
+	annotation PBI_ResultType = Table

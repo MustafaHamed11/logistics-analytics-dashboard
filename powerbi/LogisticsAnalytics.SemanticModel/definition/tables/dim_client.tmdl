@@ -1,0 +1,29 @@
+table dim_client
+
+	column client_id
+		dataType: string
+		sourceColumn: client_id
+
+	column client_name
+		dataType: string
+		sourceColumn: client_name
+
+	column sector
+		dataType: string
+		sourceColumn: sector
+
+	column region
+		dataType: string
+		sourceColumn: region
+
+	partition dim_client = m
+		mode: import
+		source =
+			let
+							Source = Csv.Document(File.Contents(pDataFolder & "\clients.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.None]),
+							Promoted = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+							Typed = Table.TransformColumnTypes(Promoted,{{"client_id", type text}, {"client_name", type text}, {"sector", type text}, {"region", type text}})
+						in
+							Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,3 @@
+maintenance_id,maintenance_date,vehicle_id,maintenance_type,category,cost_sar,downtime_hours,status,next_service_date
+M000567,2025-01-01,V0316,Preventive,Oil & Filters,310.32,1.6,In Progress,2025-04-29
+M001914,2025-01-01,V0310,Preventive,Oil & Filters,1207.63,1.8,Completed,2025-04-30

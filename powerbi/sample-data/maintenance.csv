@@ -1,0 +1,2401 @@
+maintenance_id,maintenance_date,vehicle_id,maintenance_type,category,cost_sar,downtime_hours,status,next_service_date
+M000567,2025-01-01,V0316,Preventive,Oil & Filters,310.32,1.6,In Progress,2025-04-29
+M001914,2025-01-01,V0310,Preventive,Oil & Filters,1207.63,1.8,Completed,2025-04-30
+M002086,2025-01-01,V0181,Tires,Tire Replacement,1268.11,1.3,Completed,2025-04-24
+M001808,2025-01-02,V0182,Corrective,Brakes,717.95,55.6,Completed,2025-04-14
+M002297,2025-01-02,V0122,Inspection,Periodic Inspection,1812.13,4.2,Completed,2025-04-23
+M001149,2025-01-03,V0022,Preventive,Scheduled Service,2174.68,2.0,Completed,2025-06-14
+M001882,2025-01-03,V0205,Inspection,Periodic Inspection,1924.02,3.0,Completed,2025-05-04
+M000530,2025-01-04,V0111,Tires,Tire Replacement,2081.2,8.8,Completed,2025-05-31
+M000631,2025-01-04,V0016,Preventive,Oil & Filters,857.4,8.2,Completed,2025-06-01
+M001064,2025-01-04,V0088,Corrective,Engine,7409.83,54.9,Completed,2025-04-05
+M001993,2025-01-04,V0153,Corrective,Brakes,4121.22,22.9,Completed,2025-03-31
+M000138,2025-01-05,V0173,Corrective,Engine,2300.54,66.7,Completed,2025-07-01
+M000508,2025-01-05,V0031,Tires,Tire Replacement,1018.74,8.2,Completed,2025-06-05
+M000135,2025-01-06,V0180,Preventive,Scheduled Service,555.61,6.3,Completed,2025-04-13
+M000839,2025-01-06,V0046,Corrective,Engine,5946.16,20.9,Completed,2025-06-15
+M000905,2025-01-06,V0163,Preventive,Scheduled Service,407.98,8.4,Completed,2025-04-08
+M000494,2025-01-07,V0272,Inspection,Periodic Inspection,1025.21,7.1,Completed,2025-03-26
+M002041,2025-01-07,V0312,Preventive,Oil & Filters,1548.35,9.7,Completed,2025-06-07
+M002278,2025-01-07,V0119,Preventive,Scheduled Service,659.27,3.9,Completed,2025-03-09
+M000169,2025-01-08,V0100,Preventive,Scheduled Service,358.48,5.5,Completed,2025-04-25
+M000622,2025-01-08,V0157,Preventive,Scheduled Service,1924.55,9.7,Completed,2025-04-11
+M001218,2025-01-08,V0173,Tires,Tire Replacement,1277.18,9.6,In Progress,2025-04-25
+M001260,2025-01-08,V0267,Inspection,Periodic Inspection,1215.79,3.5,Completed,2025-05-14
+M001559,2025-01-08,V0026,Corrective,Engine,2046.08,21.5,Completed,2025-06-24
+M001129,2025-01-09,V0206,Corrective,Engine,8696.32,3.9,Completed,2025-06-19
+M000266,2025-01-10,V0048,Tires,Tire Replacement,1088.93,3.2,Completed,2025-03-25
+M000773,2025-01-10,V0035,Inspection,Periodic Inspection,298.38,7.1,Completed,2025-04-15
+M000065,2025-01-11,V0062,Corrective,Electrical,3025.58,36.6,Completed,2025-06-07
+M000449,2025-01-11,V0156,Corrective,Electrical,5417.6,15.1,Completed,2025-04-15
+M000803,2025-01-11,V0120,Corrective,Engine,2536.27,25.9,Completed,2025-04-09
+M001035,2025-01-11,V0184,Preventive,Oil & Filters,636.96,7.3,Completed,2025-04-11
+M001115,2025-01-11,V0131,Tires,Tire Replacement,290.03,1.6,Completed,2025-04-08
+M000892,2025-01-12,V0234,Preventive,Oil & Filters,462.12,3.3,Completed,2025-04-24
+M000306,2025-01-14,V0282,Corrective,Engine,605.97,53.0,Completed,2025-04-14
+M000533,2025-01-14,V0287,Preventive,Scheduled Service,1183.78,9.9,Completed,2025-06-24
+M001198,2025-01-14,V0298,Corrective,Engine,1995.31,18.6,Completed,2025-03-21
+M001413,2025-01-14,V0117,Inspection,Periodic Inspection,1153.44,8.5,Completed,2025-06-19
+M000039,2025-01-15,V0257,Inspection,Periodic Inspection,1700.49,7.2,Completed,2025-06-11
+M000421,2025-01-15,V0139,Inspection,Periodic Inspection,844.72,5.6,Completed,2025-05-07
+M001576,2025-01-15,V0122,Inspection,Periodic Inspection,1397.76,9.3,Completed,2025-04-09
+M002073,2025-01-15,V0133,Inspection,Periodic Inspection,501.46,9.2,Completed,2025-06-16
+M002103,2025-01-15,V0135,Corrective,Electrical,7048.9,48.2,In Progress,2025-03-21
+M000837,2025-01-16,V0262,Corrective,Brakes,7605.49,8.7,Completed,2025-05-25
+M000879,2025-01-16,V0036,Preventive,Scheduled Service,445.58,1.9,Completed,2025-06-11
+M002090,2025-01-16,V0259,Corrective,Brakes,979.27,14.9,Completed,2025-05-18
+M002289,2025-01-17,V0178,Preventive,Scheduled Service,1084.37,5.8,Completed,2025-05-15
+M000055,2025-01-18,V0088,Inspection,Periodic Inspection,1269.31,2.6,Completed,2025-04-18
+M000391,2025-01-18,V0187,Corrective,Engine,1688.72,20.8,Completed,2025-03-19
+M000768,2025-01-18,V0029,Preventive,Oil & Filters,811.3,6.3,Completed,2025-03-24
+M001624,2025-01-18,V0235,Preventive,Scheduled Service,1375.3,3.0,Completed,2025-03-24
+M001658,2025-01-18,V0049,Corrective,Brakes,3177.95,35.5,Completed,2025-07-14
+M001448,2025-01-19,V0011,Corrective,Engine,5691.9,43.7,Completed,2025-06-12
+M001557,2025-01-19,V0217,Inspection,Periodic Inspection,1944.01,1.4,Completed,2025-05-25
+M001564,2025-01-19,V0005,Corrective,Electrical,2374.9,47.7,Completed,2025-04-13
+M001570,2025-01-19,V0004,Corrective,AC System,6858.55,27.6,Completed,2025-05-18
+M000043,2025-01-20,V0114,Corrective,AC System,9320.24,34.1,Completed,2025-04-29
+M001682,2025-01-20,V0040,Corrective,AC System,4502.76,23.4,Completed,2025-06-03
+M002056,2025-01-20,V0010,Corrective,Engine,7804.41,48.1,Completed,2025-05-04
+M000027,2025-01-21,V0227,Preventive,Scheduled Service,1190.41,1.5,Completed,2025-07-03
+M000445,2025-01-21,V0251,Preventive,Scheduled Service,1925.86,4.8,Completed,2025-07-09
+M001025,2025-01-21,V0137,Preventive,Scheduled Service,578.27,1.4,Completed,2025-06-03
+M001579,2025-01-21,V0272,Tires,Tire Replacement,1876.61,9.9,Completed,2025-04-06
+M001604,2025-01-21,V0226,Corrective,Engine,432.93,13.1,Completed,2025-04-10
+M000296,2025-01-22,V0090,Tires,Tire Replacement,1046.26,2.4,Completed,2025-05-01
+M000468,2025-01-22,V0182,Preventive,Scheduled Service,2015.51,5.6,Completed,2025-04-29
+M000941,2025-01-22,V0250,Preventive,Scheduled Service,2075.91,4.4,Completed,2025-06-24
+M001941,2025-01-22,V0233,Inspection,Periodic Inspection,1635.14,2.8,Completed,2025-04-11
+M001078,2025-01-23,V0169,Preventive,Oil & Filters,1893.52,7.2,Completed,2025-04-20
+M001719,2025-01-23,V0180,Corrective,Electrical,6072.16,36.5,Completed,2025-04-01
+M002012,2025-01-23,V0104,Corrective,Engine,3042.29,4.5,Completed,2025-07-06
+M000104,2025-01-24,V0284,Corrective,AC System,5855.93,63.7,Completed,2025-04-30
+M000109,2025-01-24,V0099,Corrective,Electrical,2059.11,34.4,Completed,2025-03-30
+M000446,2025-01-24,V0178,Corrective,Engine,8058.77,68.1,Completed,2025-04-17
+M001120,2025-01-24,V0080,Corrective,Brakes,4756.03,50.7,Completed,2025-04-25
+M001467,2025-01-24,V0110,Corrective,Brakes,2978.52,36.7,Completed,2025-05-12
+M001421,2025-01-25,V0090,Corrective,AC System,3974.85,56.7,Completed,2025-06-13
+M001463,2025-01-25,V0290,Preventive,Scheduled Service,820.46,4.5,Completed,2025-05-29
+M002015,2025-01-25,V0159,Corrective,AC System,2347.1,41.5,Completed,2025-04-20
+M002293,2025-01-25,V0239,Preventive,Scheduled Service,1682.49,2.2,Completed,2025-05-01
+M001446,2025-01-26,V0044,Preventive,Oil & Filters,1471.95,4.1,Completed,2025-07-24
+M002374,2025-01-26,V0269,Corrective,Brakes,1389.92,40.9,Completed,2025-03-29
+M001790,2025-01-27,V0273,Corrective,AC System,2156.91,6.8,Completed,2025-05-27
+M002385,2025-01-27,V0022,Inspection,Periodic Inspection,1774.94,4.5,Completed,2025-06-10
+M000678,2025-01-28,V0094,Corrective,Electrical,8129.28,39.9,Completed,2025-03-30
+M000800,2025-01-28,V0314,Preventive,Scheduled Service,2069.89,1.2,Completed,2025-06-29
+M001232,2025-01-28,V0066,Corrective,Engine,5727.73,55.3,Completed,2025-05-01
+M000085,2025-01-29,V0036,Inspection,Periodic Inspection,1139.51,5.1,Completed,2025-06-02
+M000236,2025-01-29,V0033,Preventive,Scheduled Service,1064.0,9.8,Completed,2025-03-31
+M001117,2025-01-29,V0052,Corrective,Electrical,2291.79,13.2,Completed,2025-04-08
+M001342,2025-01-29,V0315,Preventive,Scheduled Service,2038.94,8.8,Completed,2025-06-11
+M001348,2025-01-29,V0159,Corrective,Engine,968.76,2.5,Completed,2025-04-01
+M001522,2025-01-29,V0274,Preventive,Oil & Filters,1889.02,5.5,Completed,2025-05-31
+M001598,2025-01-29,V0297,Corrective,AC System,1419.84,34.9,Completed,2025-05-18
+M002010,2025-01-29,V0169,Corrective,AC System,3075.13,63.0,Completed,2025-04-26
+M001131,2025-01-31,V0275,Corrective,AC System,1680.45,33.8,Completed,2025-04-06
+M001704,2025-01-31,V0191,Preventive,Oil & Filters,188.15,3.9,Completed,2025-06-26
+M001822,2025-01-31,V0249,Preventive,Oil & Filters,1963.97,9.1,Completed,2025-07-05
+M000869,2025-02-01,V0268,Corrective,Engine,4381.3,31.6,Completed,2025-07-05
+M000889,2025-02-01,V0224,Corrective,Engine,4031.0,40.3,Completed,2025-05-07
+M001963,2025-02-01,V0068,Tires,Tire Replacement,341.61,6.8,Completed,2025-06-22
+M002312,2025-02-01,V0271,Tires,Tire Replacement,1564.81,9.4,Completed,2025-04-18
+M000867,2025-02-02,V0168,Corrective,AC System,1793.58,4.1,Completed,2025-05-10
+M001422,2025-02-02,V0237,Corrective,Brakes,8973.39,22.0,Completed,2025-07-02
+M001869,2025-02-02,V0132,Corrective,AC System,421.22,66.9,Completed,2025-07-01
+M001881,2025-02-02,V0207,Corrective,Electrical,1545.25,7.7,Completed,2025-04-15
+M001885,2025-02-02,V0086,Corrective,Engine,4289.76,35.7,Completed,2025-06-16
+M002169,2025-02-02,V0280,Corrective,Brakes,1135.41,25.0,In Progress,2025-06-20
+M002175,2025-02-02,V0116,Inspection,Periodic Inspection,280.88,7.2,Completed,2025-05-27
+M000264,2025-02-03,V0049,Inspection,Periodic Inspection,467.14,1.4,Completed,2025-07-22
+M000356,2025-02-03,V0051,Preventive,Oil & Filters,761.26,1.1,Completed,2025-04-12
+M000601,2025-02-03,V0174,Corrective,Engine,6297.01,71.1,Completed,2025-07-18
+M000705,2025-02-03,V0057,Tires,Tire Replacement,619.8,8.1,Completed,2025-06-05
+M001350,2025-02-03,V0053,Corrective,Electrical,5098.22,67.5,Completed,2025-04-14
+M001788,2025-02-03,V0313,Corrective,Engine,1671.56,68.3,Completed,2025-04-30
+M001801,2025-02-03,V0118,Tires,Tire Replacement,309.46,5.2,Completed,2025-04-25
+M000546,2025-02-04,V0030,Corrective,AC System,6199.11,30.6,Completed,2025-04-22
+M001539,2025-02-04,V0229,Tires,Tire Replacement,1908.92,3.7,Completed,2025-06-11
+M000288,2025-02-05,V0116,Corrective,Engine,8960.33,18.9,Completed,2025-07-26
+M001000,2025-02-05,V0176,Tires,Tire Replacement,1801.97,1.8,Completed,2025-07-25
+M002215,2025-02-05,V0017,Preventive,Oil & Filters,1465.64,8.7,Completed,2025-08-04
+M002308,2025-02-05,V0222,Corrective,Brakes,959.49,71.9,Completed,2025-06-25
+M000390,2025-02-06,V0103,Corrective,AC System,1738.19,53.4,Completed,2025-06-27
+M000998,2025-02-06,V0146,Inspection,Periodic Inspection,926.7,4.9,In Progress,2025-07-08
+M001039,2025-02-06,V0296,Inspection,Periodic Inspection,1372.12,6.1,Completed,2025-05-06
+M000336,2025-02-07,V0053,Corrective,Brakes,9289.71,19.4,Completed,2025-06-24
+M000882,2025-02-07,V0274,Corrective,Brakes,8715.01,27.8,In Progress,2025-04-30
+M001661,2025-02-07,V0276,Tires,Tire Replacement,261.76,1.5,Completed,2025-05-03
+M001275,2025-02-08,V0283,Corrective,Engine,4362.62,36.0,Completed,2025-05-06
+M001671,2025-02-08,V0278,Corrective,Electrical,1353.11,66.9,Completed,2025-05-06
+M001248,2025-02-09,V0107,Corrective,AC System,7777.8,48.0,Completed,2025-06-11
+M002261,2025-02-09,V0011,Corrective,Electrical,9098.61,30.4,Completed,2025-04-13
+M000118,2025-02-10,V0164,Preventive,Scheduled Service,251.96,2.1,Completed,2025-07-31
+M000806,2025-02-10,V0197,Preventive,Scheduled Service,2168.72,9.5,Completed,2025-04-24
+M001890,2025-02-10,V0023,Preventive,Scheduled Service,1142.58,9.3,In Progress,2025-08-07
+M001460,2025-02-11,V0154,Corrective,Electrical,5863.48,8.6,Completed,2025-05-18
+M001990,2025-02-11,V0202,Preventive,Scheduled Service,1888.54,3.2,Completed,2025-08-06
+M000637,2025-02-12,V0279,Corrective,Electrical,1395.54,50.2,Completed,2025-06-27
+M000594,2025-02-13,V0032,Inspection,Periodic Inspection,2117.06,4.1,Completed,2025-06-15
+M001134,2025-02-13,V0031,Corrective,Electrical,7274.76,21.4,Completed,2025-08-06
+M001626,2025-02-13,V0013,Tires,Tire Replacement,1265.9,2.1,Completed,2025-04-29
+M001289,2025-02-14,V0290,Tires,Tire Replacement,1235.06,5.0,Completed,2025-04-26
+M001430,2025-02-14,V0010,Corrective,AC System,1260.57,54.7,Completed,2025-08-12
+M002115,2025-02-14,V0283,Inspection,Periodic Inspection,360.24,1.5,Completed,2025-07-08
+M002151,2025-02-14,V0255,Tires,Tire Replacement,1618.64,4.6,Completed,2025-06-01
+M000477,2025-02-15,V0294,Corrective,Engine,5850.49,51.5,Completed,2025-07-17
+M000638,2025-02-15,V0114,Corrective,Electrical,3751.17,48.6,Completed,2025-05-01
+M000855,2025-02-16,V0084,Corrective,Electrical,2689.8,71.1,In Progress,2025-05-01
+M002062,2025-02-16,V0130,Corrective,Brakes,6996.75,46.5,Completed,2025-05-25
+M000598,2025-02-17,V0266,Corrective,Electrical,4652.69,46.6,Completed,2025-06-15
+M000616,2025-02-17,V0259,Corrective,AC System,4885.52,30.0,Completed,2025-05-02
+M001481,2025-02-17,V0180,Tires,Tire Replacement,287.51,7.4,Completed,2025-07-22
+M002210,2025-02-17,V0261,Corrective,Brakes,5331.92,34.3,Completed,2025-05-02
+M001355,2025-02-18,V0098,Tires,Tire Replacement,458.97,5.2,Completed,2025-06-20
+M001547,2025-02-18,V0153,Corrective,AC System,5890.81,54.1,Completed,2025-06-09
+M000188,2025-02-19,V0105,Corrective,Brakes,4206.77,62.2,Completed,2025-06-10
+M000937,2025-02-20,V0035,Tires,Tire Replacement,2060.65,3.7,Completed,2025-05-29
+M002307,2025-02-20,V0284,Preventive,Oil & Filters,1292.69,1.9,Completed,2025-07-24
+M000955,2025-02-21,V0190,Corrective,Engine,2626.22,27.2,Completed,2025-05-03
+M000735,2025-02-22,V0320,Preventive,Scheduled Service,1378.44,1.3,Completed,2025-06-27
+M001010,2025-02-22,V0028,Preventive,Oil & Filters,532.86,6.9,Completed,2025-06-10
+M001065,2025-02-22,V0226,Corrective,Brakes,3165.53,34.7,Completed,2025-07-08
+M001292,2025-02-22,V0261,Preventive,Scheduled Service,577.44,9.4,Completed,2025-05-17
+M001327,2025-02-22,V0197,Tires,Tire Replacement,982.15,5.6,Completed,2025-05-06
+M002399,2025-02-22,V0015,Corrective,AC System,6271.92,49.0,Completed,2025-07-23
+M001126,2025-02-23,V0012,Tires,Tire Replacement,2199.45,1.2,Completed,2025-08-17
+M002337,2025-02-23,V0257,Preventive,Oil & Filters,1583.9,4.6,Completed,2025-06-08
+M000926,2025-02-25,V0109,Corrective,Engine,2222.41,8.8,Completed,2025-08-12
+M001144,2025-02-25,V0212,Corrective,Engine,1771.77,46.7,Completed,2025-05-11
+M002152,2025-02-25,V0033,Tires,Tire Replacement,874.11,5.0,Completed,2025-07-30
+M001768,2025-02-26,V0003,Preventive,Oil & Filters,1446.15,3.8,Completed,2025-08-19
+M002345,2025-02-26,V0184,Corrective,Brakes,5337.68,45.2,Completed,2025-05-14
+M000024,2025-02-27,V0173,Preventive,Oil & Filters,818.33,5.9,In Progress,2025-05-16
+M000149,2025-02-27,V0307,Inspection,Periodic Inspection,769.23,8.6,Completed,2025-07-04
+M000265,2025-02-27,V0074,Preventive,Oil & Filters,521.2,2.2,Completed,2025-06-04
+M000994,2025-02-27,V0207,Corrective,Electrical,3494.26,38.1,Completed,2025-06-11
+M001055,2025-02-27,V0299,Corrective,AC System,7335.04,29.6,Completed,2025-07-10
+M001357,2025-02-27,V0044,Tires,Tire Replacement,2028.33,9.7,Completed,2025-07-28
+M001417,2025-02-27,V0157,Corrective,Engine,5970.53,2.0,Completed,2025-06-06
+M000591,2025-02-28,V0257,Corrective,Brakes,5138.92,66.4,In Progress,2025-05-18
+M001180,2025-02-28,V0242,Corrective,AC System,5311.52,43.3,Completed,2025-06-10
+M001933,2025-02-28,V0316,Tires,Tire Replacement,452.04,2.4,Completed,2025-05-12
+M002033,2025-02-28,V0131,Preventive,Scheduled Service,1534.92,7.3,Completed,2025-08-07
+M001500,2025-03-01,V0179,Corrective,Brakes,4765.95,60.4,Completed,2025-06-04
+M001826,2025-03-01,V0184,Corrective,Electrical,1467.27,4.0,Completed,2025-08-02
+M000682,2025-03-02,V0306,Corrective,Engine,5539.95,62.0,Completed,2025-07-22
+M000865,2025-03-02,V0090,Corrective,Brakes,8467.43,69.5,In Progress,2025-05-27
+M000420,2025-03-03,V0262,Corrective,Engine,3153.04,40.4,Completed,2025-06-30
+M001411,2025-03-03,V0131,Corrective,Engine,2492.26,14.6,Completed,2025-06-10
+M001749,2025-03-03,V0169,Inspection,Periodic Inspection,1550.49,6.3,Completed,2025-08-03
+M000220,2025-03-04,V0073,Preventive,Oil & Filters,1978.88,9.2,Completed,2025-05-07
+M000706,2025-03-04,V0031,Corrective,AC System,5558.51,39.1,Completed,2025-07-12
+M000781,2025-03-04,V0165,Tires,Tire Replacement,1559.09,8.7,Completed,2025-08-24
+M001836,2025-03-04,V0293,Inspection,Periodic Inspection,719.95,8.6,Completed,2025-07-09
+M000890,2025-03-05,V0017,Preventive,Oil & Filters,1100.0,8.4,In Progress,2025-08-24
+M001815,2025-03-05,V0039,Corrective,Brakes,6777.6,11.8,Completed,2025-08-15
+M001934,2025-03-05,V0189,Tires,Tire Replacement,1142.85,6.1,Completed,2025-08-31
+M001957,2025-03-05,V0166,Corrective,Electrical,2889.25,68.8,Completed,2025-06-17
+M001996,2025-03-05,V0220,Tires,Tire Replacement,1983.59,6.4,Completed,2025-06-18
+M002111,2025-03-05,V0112,Corrective,Engine,3396.64,64.5,Completed,2025-05-17
+M000487,2025-03-06,V0099,Corrective,AC System,5233.55,70.9,Completed,2025-06-19
+M000234,2025-03-07,V0226,Corrective,Electrical,6134.54,50.6,Completed,2025-07-15
+M000662,2025-03-07,V0060,Corrective,Electrical,6433.72,15.5,Completed,2025-05-24
+M000836,2025-03-07,V0133,Inspection,Periodic Inspection,2148.92,3.3,Completed,2025-08-07
+M001524,2025-03-07,V0218,Preventive,Oil & Filters,1928.39,8.1,Completed,2025-06-10
+M001542,2025-03-07,V0130,Preventive,Scheduled Service,2166.95,2.9,In Progress,2025-07-02
+M001688,2025-03-07,V0271,Corrective,AC System,661.0,17.3,Completed,2025-07-18
+M001706,2025-03-07,V0060,Corrective,Brakes,1483.37,67.2,Completed,2025-07-22
+M002131,2025-03-07,V0147,Inspection,Periodic Inspection,511.18,4.5,Completed,2025-08-07
+M000166,2025-03-08,V0190,Inspection,Periodic Inspection,1508.3,6.9,Completed,2025-07-19
+M001553,2025-03-08,V0021,Corrective,Engine,1986.65,70.2,Completed,2025-07-11
+M000060,2025-03-09,V0264,Corrective,Electrical,8066.95,6.0,Completed,2025-08-05
+M000874,2025-03-09,V0099,Corrective,Brakes,8898.65,16.0,Completed,2025-08-18
+M000972,2025-03-09,V0194,Inspection,Periodic Inspection,557.29,8.2,Completed,2025-08-27
+M001362,2025-03-09,V0096,Corrective,Electrical,1203.77,11.8,Completed,2025-07-16
+M001465,2025-03-09,V0262,Corrective,AC System,4197.07,42.2,Completed,2025-05-08
+M000563,2025-03-10,V0311,Inspection,Periodic Inspection,876.65,1.1,Completed,2025-05-28
+M000763,2025-03-10,V0278,Corrective,Brakes,1939.04,68.6,Completed,2025-08-24
+M001009,2025-03-10,V0133,Corrective,Brakes,1926.24,9.6,Completed,2025-08-07
+M001159,2025-03-10,V0240,Corrective,Electrical,8041.56,6.9,Completed,2025-05-24
+M001545,2025-03-10,V0295,Corrective,Engine,8072.38,46.6,Completed,2025-05-27
+M002144,2025-03-10,V0095,Corrective,Engine,471.61,2.4,Completed,2025-08-23
+M002207,2025-03-10,V0040,Corrective,AC System,6137.22,3.1,Completed,2025-06-08
+M000793,2025-03-11,V0001,Corrective,AC System,7002.05,8.6,Completed,2025-08-09
+M001088,2025-03-11,V0251,Preventive,Oil & Filters,1552.88,5.3,Completed,2025-05-15
+M000081,2025-03-12,V0310,Corrective,Engine,656.22,43.7,Completed,2025-07-12
+M000244,2025-03-12,V0138,Tires,Tire Replacement,975.15,5.7,Completed,2025-06-18
+M000455,2025-03-12,V0208,Tires,Tire Replacement,2127.14,9.4,Completed,2025-08-03
+M000558,2025-03-12,V0026,Corrective,AC System,7724.94,7.2,Completed,2025-06-18
+M000115,2025-03-14,V0066,Corrective,Engine,6628.45,71.1,Completed,2025-07-01
+M000572,2025-03-14,V0145,Preventive,Scheduled Service,1558.48,1.5,Completed,2025-08-07
+M000947,2025-03-14,V0277,Preventive,Scheduled Service,435.82,8.7,Completed,2025-08-07
+M000772,2025-03-15,V0186,Corrective,Electrical,8528.68,21.1,Completed,2025-06-24
+M001763,2025-03-15,V0109,Corrective,Electrical,3178.48,33.7,Completed,2025-05-31
+M001630,2025-03-16,V0223,Tires,Tire Replacement,1785.29,6.6,Completed,2025-06-29
+M001177,2025-03-17,V0313,Preventive,Scheduled Service,1711.1,4.0,Completed,2025-08-06
+M001217,2025-03-17,V0165,Tires,Tire Replacement,700.23,8.8,In Progress,2025-07-03
+M001328,2025-03-17,V0298,Corrective,Engine,4389.6,56.8,Completed,2025-09-11
+M002209,2025-03-17,V0268,Corrective,AC System,1368.94,69.4,Completed,2025-09-03
+M000001,2025-03-18,V0051,Tires,Tire Replacement,2130.3,2.1,Completed,2025-06-06
+M000588,2025-03-18,V0155,Preventive,Oil & Filters,2191.48,4.5,Completed,2025-08-25
+M001135,2025-03-18,V0088,Corrective,Brakes,1696.4,46.4,Completed,2025-07-05
+M001498,2025-03-18,V0107,Corrective,Engine,7695.45,45.6,Completed,2025-06-02
+M000021,2025-03-19,V0137,Inspection,Periodic Inspection,2015.46,3.5,Completed,2025-06-25
+M000339,2025-03-19,V0267,Corrective,AC System,9289.99,60.4,Completed,2025-06-18
+M000666,2025-03-19,V0118,Tires,Tire Replacement,225.8,9.5,Completed,2025-07-30
+M001382,2025-03-20,V0263,Corrective,AC System,4209.18,13.6,Completed,2025-07-10
+M001844,2025-03-20,V0007,Corrective,Engine,312.45,36.6,Completed,2025-07-31
+M000025,2025-03-21,V0137,Corrective,Electrical,6637.45,45.4,In Progress,2025-06-24
+M000206,2025-03-21,V0015,Corrective,Electrical,2400.98,49.7,Completed,2025-06-03
+M000328,2025-03-21,V0186,Preventive,Oil & Filters,473.77,8.2,Completed,2025-08-15
+M000413,2025-03-21,V0166,Corrective,Engine,6069.41,23.3,Completed,2025-07-12
+M000757,2025-03-21,V0270,Preventive,Oil & Filters,1428.29,9.0,Completed,2025-07-07
+M002372,2025-03-21,V0283,Corrective,Electrical,1688.19,8.5,Completed,2025-07-12
+M000152,2025-03-22,V0201,Preventive,Oil & Filters,1100.62,8.6,Completed,2025-08-26
+M001840,2025-03-22,V0198,Corrective,AC System,9303.4,46.4,Completed,2025-09-01
+M000216,2025-03-23,V0037,Tires,Tire Replacement,367.77,3.3,Completed,2025-07-11
+M002196,2025-03-23,V0215,Corrective,Electrical,7741.69,7.0,Completed,2025-09-10
+M001827,2025-03-24,V0152,Inspection,Periodic Inspection,1866.48,1.6,Completed,2025-08-19
+M000275,2025-03-25,V0104,Corrective,Engine,4764.18,69.3,Completed,2025-07-08
+M001317,2025-03-25,V0164,Corrective,AC System,2552.07,50.4,Completed,2025-06-08
+M001508,2025-03-25,V0207,Preventive,Oil & Filters,623.87,1.0,Completed,2025-06-12
+M001728,2025-03-25,V0166,Tires,Tire Replacement,2182.08,4.9,Completed,2025-08-04
+M002187,2025-03-25,V0266,Inspection,Periodic Inspection,1467.05,7.8,Completed,2025-08-28
+M001548,2025-03-26,V0202,Preventive,Oil & Filters,1984.17,4.2,In Progress,2025-05-26
+M001814,2025-03-26,V0251,Inspection,Periodic Inspection,453.9,9.8,Completed,2025-07-19
+M001870,2025-03-26,V0037,Preventive,Oil & Filters,1606.76,4.9,Completed,2025-09-08
+M002027,2025-03-26,V0053,Corrective,AC System,8338.84,55.6,Completed,2025-08-08
+M000240,2025-03-27,V0154,Corrective,Brakes,3348.63,49.3,Completed,2025-06-04
+M000722,2025-03-27,V0019,Inspection,Periodic Inspection,784.87,3.0,Completed,2025-09-14
+M000935,2025-03-27,V0255,Corrective,Electrical,2375.21,59.3,Completed,2025-09-09
+M001011,2025-03-27,V0194,Corrective,Electrical,5426.46,47.9,In Progress,2025-07-14
+M001932,2025-03-27,V0194,Corrective,Engine,5331.8,59.8,Completed,2025-09-19
+M002092,2025-03-27,V0082,Corrective,AC System,273.46,54.8,Completed,2025-06-28
+M000186,2025-03-29,V0314,Corrective,AC System,5524.63,38.1,In Progress,2025-06-10
+M000392,2025-03-29,V0262,Corrective,Engine,2418.77,29.1,Completed,2025-09-07
+M001940,2025-03-29,V0157,Preventive,Oil & Filters,1938.48,5.7,Completed,2025-05-30
+M000092,2025-03-30,V0286,Corrective,Brakes,4288.61,70.7,Completed,2025-07-09
+M001074,2025-03-30,V0234,Preventive,Scheduled Service,1734.18,3.9,Completed,2025-07-31
+M002211,2025-03-30,V0171,Inspection,Periodic Inspection,1112.04,6.6,Completed,2025-08-13
+M000677,2025-03-31,V0157,Corrective,Brakes,582.84,3.5,Completed,2025-09-02
+M000687,2025-03-31,V0149,Corrective,AC System,870.34,22.4,Completed,2025-06-10
+M000970,2025-03-31,V0055,Corrective,Brakes,414.66,34.8,Completed,2025-06-02
+M000610,2025-04-01,V0097,Preventive,Scheduled Service,1275.77,9.2,Completed,2025-07-22
+M001110,2025-04-02,V0051,Corrective,AC System,4501.57,46.0,Completed,2025-09-04
+M001192,2025-04-02,V0191,Preventive,Oil & Filters,1343.93,1.9,Completed,2025-08-19
+M001692,2025-04-02,V0298,Preventive,Oil & Filters,886.17,7.8,Completed,2025-08-04
+M000961,2025-04-03,V0161,Corrective,Brakes,6051.92,3.7,Completed,2025-08-20
+M002019,2025-04-03,V0231,Tires,Tire Replacement,827.54,9.1,In Progress,2025-06-18
+M002304,2025-04-03,V0046,Corrective,Electrical,4646.61,5.5,Completed,2025-07-10
+M001205,2025-04-04,V0158,Corrective,Brakes,3235.62,48.6,Completed,2025-07-15
+M001238,2025-04-04,V0071,Corrective,Brakes,7395.95,56.2,Completed,2025-09-07
+M001457,2025-04-04,V0236,Preventive,Oil & Filters,862.41,1.5,Completed,2025-09-07
+M000411,2025-04-05,V0076,Corrective,AC System,9068.48,11.6,Completed,2025-06-14
+M001274,2025-04-05,V0278,Preventive,Scheduled Service,183.96,4.1,Completed,2025-09-29
+M001741,2025-04-05,V0278,Inspection,Periodic Inspection,1343.94,7.8,Completed,2025-08-25
+M002186,2025-04-05,V0215,Corrective,Electrical,1827.09,30.6,Completed,2025-09-03
+M000658,2025-04-06,V0202,Corrective,Brakes,7795.56,19.3,In Progress,2025-06-20
+M001810,2025-04-06,V0177,Corrective,Electrical,2719.28,37.9,Completed,2025-07-15
+M001898,2025-04-06,V0288,Corrective,Brakes,1507.89,23.1,Completed,2025-09-15
+M002356,2025-04-06,V0216,Inspection,Periodic Inspection,1560.3,2.4,Completed,2025-09-05
+M000684,2025-04-07,V0059,Corrective,AC System,3053.22,68.5,Completed,2025-07-15
+M001775,2025-04-07,V0179,Inspection,Periodic Inspection,1360.48,7.1,Completed,2025-09-08
+M002227,2025-04-07,V0075,Tires,Tire Replacement,657.31,1.0,Completed,2025-07-11
+M000346,2025-04-08,V0248,Preventive,Scheduled Service,1821.71,3.0,Completed,2025-07-13
+M000597,2025-04-08,V0284,Corrective,Brakes,7273.31,68.5,Completed,2025-09-11
+M000718,2025-04-08,V0041,Preventive,Oil & Filters,1635.74,8.8,Completed,2025-07-18
+M000866,2025-04-08,V0226,Corrective,Brakes,6706.02,9.6,Completed,2025-09-25
+M000886,2025-04-08,V0185,Tires,Tire Replacement,1301.11,9.1,Completed,2025-08-28
+M001766,2025-04-08,V0281,Corrective,Electrical,9116.87,70.7,Completed,2025-07-25
+M000555,2025-04-09,V0007,Inspection,Periodic Inspection,1689.37,8.6,Completed,2025-09-25
+M000950,2025-04-09,V0056,Preventive,Scheduled Service,1888.9,5.1,Completed,2025-07-14
+M001036,2025-04-09,V0267,Preventive,Oil & Filters,809.1,4.4,Completed,2025-09-24
+M000826,2025-04-10,V0209,Preventive,Scheduled Service,1333.35,9.3,Completed,2025-08-02
+M001618,2025-04-10,V0150,Corrective,Electrical,2850.31,44.1,Completed,2025-09-05
+M002286,2025-04-10,V0116,Corrective,Electrical,9496.75,25.4,Completed,2025-08-07
+M000898,2025-04-11,V0115,Preventive,Scheduled Service,1837.69,8.4,Completed,2025-09-16
+M001395,2025-04-11,V0274,Corrective,AC System,2841.8,60.1,Completed,2025-08-21
+M002279,2025-04-11,V0182,Corrective,Electrical,330.92,45.4,Completed,2025-07-14
+M000283,2025-04-12,V0043,Corrective,AC System,5834.47,8.9,Completed,2025-06-18
+M000665,2025-04-13,V0105,Corrective,Engine,6473.48,61.1,Completed,2025-08-05
+M001032,2025-04-14,V0218,Inspection,Periodic Inspection,1123.87,8.9,Completed,2025-08-16
+M001992,2025-04-14,V0237,Preventive,Scheduled Service,1806.2,4.7,Completed,2025-10-08
+M000496,2025-04-15,V0048,Corrective,Brakes,1974.02,63.3,Completed,2025-09-09
+M001112,2025-04-15,V0094,Inspection,Periodic Inspection,271.62,2.4,Completed,2025-08-27
+M001528,2025-04-15,V0218,Preventive,Oil & Filters,1886.6,4.6,Completed,2025-07-16
+M002373,2025-04-15,V0160,Corrective,Electrical,6676.09,2.7,Completed,2025-07-20
+M000457,2025-04-16,V0190,Corrective,Brakes,5688.69,23.5,Completed,2025-07-04
+M000484,2025-04-16,V0227,Corrective,AC System,3507.59,5.7,Completed,2025-08-05
+M000527,2025-04-16,V0098,Tires,Tire Replacement,1219.38,4.0,Completed,2025-07-24
+M001048,2025-04-16,V0268,Corrective,Engine,7793.55,57.6,Completed,2025-10-02
+M001219,2025-04-16,V0306,Preventive,Oil & Filters,1555.63,1.1,Completed,2025-10-07
+M001621,2025-04-16,V0168,Corrective,Brakes,1844.43,38.3,Completed,2025-08-07
+M002134,2025-04-16,V0225,Tires,Tire Replacement,750.78,1.4,Completed,2025-06-23
+M002006,2025-04-17,V0292,Corrective,Engine,1428.77,34.9,Completed,2025-09-01
+M000050,2025-04-18,V0096,Corrective,Electrical,4588.07,20.8,Completed,2025-06-18
+M001851,2025-04-18,V0088,Corrective,Engine,4363.78,9.4,Completed,2025-08-24
+M000651,2025-04-19,V0129,Tires,Tire Replacement,1846.39,7.6,Completed,2025-07-20
+M001433,2025-04-19,V0031,Preventive,Oil & Filters,839.93,1.1,Completed,2025-09-26
+M000016,2025-04-20,V0064,Corrective,AC System,1477.0,34.3,Completed,2025-09-08
+M000529,2025-04-20,V0298,Corrective,Engine,1946.65,10.8,Completed,2025-09-19
+M000788,2025-04-20,V0191,Preventive,Scheduled Service,1503.55,9.6,Completed,2025-07-02
+M001432,2025-04-20,V0268,Corrective,Electrical,316.01,18.2,Completed,2025-10-16
+M001487,2025-04-20,V0057,Corrective,Electrical,7006.43,20.6,Completed,2025-07-11
+M001887,2025-04-20,V0215,Inspection,Periodic Inspection,700.2,6.7,Completed,2025-10-16
+M000375,2025-04-21,V0098,Corrective,AC System,6183.26,12.6,Completed,2025-09-20
+M002149,2025-04-21,V0039,Inspection,Periodic Inspection,1333.47,9.1,Completed,2025-08-24
+M002263,2025-04-21,V0232,Preventive,Scheduled Service,807.62,2.5,Completed,2025-07-02
+M002327,2025-04-21,V0082,Corrective,AC System,2016.23,36.7,Completed,2025-09-20
+M000158,2025-04-22,V0171,Preventive,Oil & Filters,1315.77,2.5,Completed,2025-09-30
+M000299,2025-04-22,V0109,Preventive,Scheduled Service,1219.97,5.5,Completed,2025-06-22
+M000511,2025-04-23,V0145,Corrective,Brakes,8371.24,3.6,Completed,2025-08-29
+M000537,2025-04-23,V0157,Preventive,Scheduled Service,2179.01,8.2,Completed,2025-08-25
+M002170,2025-04-23,V0022,Corrective,Electrical,829.25,3.2,Completed,2025-08-19
+M000116,2025-04-24,V0315,Corrective,Engine,6940.83,58.3,Completed,2025-07-14
+M001241,2025-04-24,V0191,Preventive,Scheduled Service,231.78,3.2,Completed,2025-10-08
+M001277,2025-04-24,V0285,Corrective,Brakes,5013.11,6.4,Completed,2025-09-02
+M000005,2025-04-25,V0244,Preventive,Scheduled Service,1368.14,7.0,Completed,2025-09-21
+M001308,2025-04-25,V0250,Corrective,Engine,6180.96,28.2,Completed,2025-08-24
+M001951,2025-04-25,V0264,Corrective,AC System,6521.15,19.0,Completed,2025-08-17
+M000129,2025-04-26,V0031,Corrective,AC System,8574.96,54.3,Completed,2025-08-23
+M001046,2025-04-26,V0178,Corrective,AC System,5580.37,46.7,Completed,2025-08-11
+M002231,2025-04-26,V0124,Preventive,Scheduled Service,1266.2,5.1,Completed,2025-09-11
+M000801,2025-04-27,V0140,Corrective,Brakes,8937.9,57.1,Completed,2025-08-28
+M002060,2025-04-27,V0298,Preventive,Scheduled Service,560.81,4.2,Completed,2025-09-25
+M000046,2025-04-28,V0139,Inspection,Periodic Inspection,233.08,1.9,Completed,2025-10-10
+M000363,2025-04-28,V0275,Preventive,Oil & Filters,1956.22,5.1,Completed,2025-08-13
+M001215,2025-04-28,V0046,Corrective,AC System,6143.27,11.0,Completed,2025-10-15
+M001297,2025-04-28,V0145,Corrective,Electrical,4427.41,32.9,Completed,2025-10-22
+M001381,2025-04-28,V0049,Inspection,Periodic Inspection,1609.04,6.3,Completed,2025-09-25
+M001038,2025-04-30,V0124,Corrective,Electrical,7652.35,59.3,Completed,2025-07-24
+M001063,2025-04-30,V0063,Preventive,Scheduled Service,1463.74,2.7,Completed,2025-07-22
+M001136,2025-04-30,V0108,Corrective,Brakes,8426.48,38.9,Completed,2025-07-03
+M000124,2025-05-01,V0219,Tires,Tire Replacement,623.54,1.2,Completed,2025-07-15
+M000509,2025-05-01,V0044,Tires,Tire Replacement,773.6,3.6,Completed,2025-10-02
+M000732,2025-05-01,V0020,Corrective,Engine,8614.05,28.9,Completed,2025-07-30
+M001839,2025-05-01,V0268,Inspection,Periodic Inspection,1707.9,1.2,Completed,2025-10-01
+M002271,2025-05-01,V0033,Preventive,Scheduled Service,1482.57,6.0,Completed,2025-07-13
+M000049,2025-05-02,V0249,Corrective,Engine,3532.41,45.9,Completed,2025-08-10
+M000161,2025-05-02,V0156,Corrective,Brakes,4379.41,50.3,Completed,2025-08-01
+M000282,2025-05-02,V0071,Preventive,Oil & Filters,417.02,5.0,Completed,2025-08-27
+M002232,2025-05-02,V0230,Preventive,Scheduled Service,207.84,2.0,Completed,2025-08-04
+M000399,2025-05-03,V0036,Tires,Tire Replacement,569.4,2.5,Completed,2025-09-14
+M000650,2025-05-03,V0312,Corrective,Engine,8914.78,5.9,Completed,2025-09-09
+M001127,2025-05-03,V0180,Inspection,Periodic Inspection,1676.36,1.4,Completed,2025-07-11
+M001298,2025-05-03,V0176,Corrective,AC System,9445.06,16.0,In Progress,2025-09-13
+M001986,2025-05-03,V0201,Corrective,Brakes,7768.39,7.8,Completed,2025-07-31
+M000140,2025-05-04,V0103,Inspection,Periodic Inspection,1884.55,5.8,Completed,2025-07-04
+M000418,2025-05-04,V0122,Corrective,AC System,5828.87,2.0,Completed,2025-07-11
+M001493,2025-05-04,V0299,Inspection,Periodic Inspection,1041.08,7.8,Completed,2025-09-23
+M000329,2025-05-05,V0262,Corrective,Electrical,8117.82,63.9,Completed,2025-11-01
+M000568,2025-05-05,V0093,Tires,Tire Replacement,888.68,9.5,Completed,2025-08-11
+M000749,2025-05-05,V0311,Inspection,Periodic Inspection,931.28,7.0,Completed,2025-07-18
+M001284,2025-05-05,V0263,Corrective,Electrical,6499.31,60.7,Completed,2025-09-26
+M001310,2025-05-05,V0260,Corrective,Brakes,9362.8,47.2,Completed,2025-10-22
+M001374,2025-05-05,V0080,Tires,Tire Replacement,1748.88,1.2,Completed,2025-09-28
+M002091,2025-05-05,V0268,Inspection,Periodic Inspection,1454.23,2.1,Completed,2025-07-28
+M000625,2025-05-06,V0217,Corrective,Electrical,5314.59,9.4,Completed,2025-09-13
+M000838,2025-05-06,V0273,Corrective,Brakes,939.04,36.0,Completed,2025-09-24
+M001971,2025-05-06,V0261,Preventive,Oil & Filters,269.45,7.0,Completed,2025-07-28
+M000073,2025-05-07,V0200,Corrective,Brakes,5539.66,48.5,Completed,2025-09-20
+M001561,2025-05-08,V0310,Preventive,Scheduled Service,1641.79,9.2,Completed,2025-09-10
+M001923,2025-05-08,V0047,Tires,Tire Replacement,1303.9,9.8,Completed,2025-09-08
+M002234,2025-05-08,V0301,Corrective,Brakes,6667.26,29.5,Completed,2025-09-21
+M000261,2025-05-09,V0102,Inspection,Periodic Inspection,573.25,8.0,Completed,2025-10-25
+M000386,2025-05-09,V0126,Preventive,Scheduled Service,2181.37,3.3,Completed,2025-08-07
+M000526,2025-05-09,V0316,Corrective,AC System,2392.66,60.5,Completed,2025-08-14
+M000714,2025-05-09,V0282,Corrective,Electrical,8892.43,50.4,Completed,2025-09-24
+M001510,2025-05-09,V0140,Preventive,Scheduled Service,1843.13,8.8,Completed,2025-09-18
+M001589,2025-05-09,V0044,Preventive,Oil & Filters,645.82,6.5,Completed,2025-10-04
+M001708,2025-05-09,V0174,Corrective,Electrical,1528.46,32.0,In Progress,2025-10-20
+M000103,2025-05-10,V0148,Corrective,AC System,5308.8,57.8,Completed,2025-08-02
+M000292,2025-05-10,V0049,Tires,Tire Replacement,1549.86,7.3,Completed,2025-08-14
+M001086,2025-05-10,V0017,Corrective,Electrical,2961.73,20.3,Completed,2025-09-21
+M000924,2025-05-11,V0158,Preventive,Scheduled Service,1539.37,9.4,Completed,2025-08-11
+M000971,2025-05-11,V0290,Tires,Tire Replacement,2080.86,4.6,In Progress,2025-09-20
+M001552,2025-05-11,V0275,Tires,Tire Replacement,1201.83,6.2,Completed,2025-09-26
+M000486,2025-05-12,V0280,Preventive,Oil & Filters,1600.45,4.2,Completed,2025-08-28
+M001657,2025-05-12,V0067,Inspection,Periodic Inspection,2079.94,6.2,Completed,2025-08-05
+M000128,2025-05-13,V0278,Inspection,Periodic Inspection,183.85,4.8,Completed,2025-08-01
+M000154,2025-05-13,V0027,Inspection,Periodic Inspection,617.72,1.9,Completed,2025-10-13
+M002078,2025-05-13,V0312,Corrective,Engine,3378.78,19.0,Completed,2025-08-18
+M002220,2025-05-13,V0172,Inspection,Periodic Inspection,276.25,3.7,Completed,2025-09-28
+M000034,2025-05-14,V0229,Inspection,Periodic Inspection,1112.57,6.0,Completed,2025-08-20
+M000739,2025-05-14,V0112,Corrective,AC System,1802.73,65.7,Completed,2025-07-24
+M000755,2025-05-14,V0291,Corrective,Engine,5241.9,52.4,Completed,2025-09-25
+M001475,2025-05-14,V0008,Corrective,AC System,7478.52,34.8,Completed,2025-09-30
+M002099,2025-05-14,V0122,Tires,Tire Replacement,1419.62,2.6,Completed,2025-08-13
+M001610,2025-05-15,V0307,Preventive,Scheduled Service,1551.55,1.6,Completed,2025-08-22
+M001160,2025-05-16,V0033,Inspection,Periodic Inspection,1938.68,7.3,Completed,2025-10-25
+M001369,2025-05-16,V0281,Corrective,Engine,581.19,13.9,Completed,2025-09-05
+M000473,2025-05-17,V0185,Corrective,Electrical,1923.94,62.3,Completed,2025-10-10
+M000602,2025-05-17,V0056,Preventive,Oil & Filters,416.2,4.0,Completed,2025-07-20
+M000351,2025-05-18,V0141,Corrective,Brakes,8751.48,31.8,Completed,2025-08-18
+M002026,2025-05-18,V0306,Corrective,Brakes,3950.9,66.0,Completed,2025-11-10
+M000192,2025-05-19,V0299,Corrective,AC System,6446.66,26.9,Completed,2025-10-12
+M000672,2025-05-19,V0032,Corrective,Brakes,2389.43,39.6,Completed,2025-08-07
+M001022,2025-05-19,V0190,Corrective,Electrical,9008.89,27.3,Completed,2025-08-07
+M001179,2025-05-19,V0147,Preventive,Oil & Filters,2061.3,4.8,Completed,2025-09-14
+M001304,2025-05-19,V0164,Inspection,Periodic Inspection,1396.19,7.0,Completed,2025-08-03
+M000285,2025-05-20,V0102,Corrective,Brakes,527.75,20.6,Completed,2025-09-17
+M000325,2025-05-20,V0049,Corrective,Engine,7039.72,50.0,Completed,2025-10-13
+M001051,2025-05-20,V0267,Corrective,Brakes,4731.52,56.8,Completed,2025-08-17
+M002132,2025-05-20,V0215,Tires,Tire Replacement,1129.4,2.2,Completed,2025-10-29
+M001352,2025-05-21,V0280,Corrective,Engine,8852.12,31.7,Completed,2025-11-10
+M001470,2025-05-21,V0196,Preventive,Oil & Filters,1460.29,9.5,Completed,2025-10-23
+M000371,2025-05-22,V0028,Preventive,Oil & Filters,2076.87,7.5,In Progress,2025-11-17
+M002216,2025-05-23,V0027,Corrective,Electrical,5560.0,15.3,Completed,2025-10-28
+M001325,2025-05-24,V0308,Corrective,AC System,7328.14,67.7,Completed,2025-11-11
+M001777,2025-05-24,V0016,Tires,Tire Replacement,353.98,7.5,Completed,2025-07-31
+M002116,2025-05-24,V0005,Preventive,Oil & Filters,557.64,3.3,Completed,2025-09-24
+M000592,2025-05-25,V0108,Preventive,Oil & Filters,1159.7,3.8,Completed,2025-09-14
+M001203,2025-05-25,V0210,Corrective,AC System,8117.99,11.4,Completed,2025-10-12
+M001687,2025-05-25,V0012,Preventive,Oil & Filters,1226.22,7.7,Completed,2025-11-19
+M000775,2025-05-26,V0120,Preventive,Oil & Filters,2165.32,8.3,Completed,2025-09-28
+M001081,2025-05-26,V0121,Inspection,Periodic Inspection,741.3,8.8,Completed,2025-11-06
+M002108,2025-05-26,V0249,Corrective,Electrical,5782.04,5.6,Completed,2025-08-27
+M000954,2025-05-27,V0183,Corrective,AC System,1147.18,67.2,Completed,2025-09-16
+M001721,2025-05-27,V0181,Corrective,Engine,4310.62,42.4,Completed,2025-11-08
+M002101,2025-05-27,V0211,Preventive,Oil & Filters,2147.22,7.9,Completed,2025-09-22
+M000304,2025-05-28,V0293,Preventive,Scheduled Service,309.22,8.2,Completed,2025-09-25
+M000398,2025-05-28,V0090,Corrective,Brakes,4311.71,31.1,Completed,2025-10-10
+M000991,2025-05-28,V0145,Corrective,Electrical,4687.75,6.2,Completed,2025-10-01
+M000607,2025-05-29,V0032,Corrective,Engine,6103.25,62.0,Completed,2025-09-29
+M001276,2025-05-29,V0011,Corrective,AC System,4597.07,26.4,Completed,2025-11-01
+M001764,2025-05-29,V0243,Preventive,Scheduled Service,324.98,5.6,Completed,2025-09-02
+M001782,2025-05-29,V0092,Corrective,AC System,9494.6,51.6,In Progress,2025-09-29
+M000067,2025-05-31,V0305,Tires,Tire Replacement,1143.73,5.2,Completed,2025-11-05
+M000113,2025-05-31,V0149,Corrective,Engine,3758.06,4.7,Completed,2025-08-17
+M000276,2025-05-31,V0148,Corrective,AC System,4766.59,50.8,Completed,2025-08-06
+M000660,2025-05-31,V0220,Corrective,Brakes,5600.44,51.7,Completed,2025-10-28
+M000761,2025-05-31,V0007,Corrective,Brakes,4347.36,13.8,Completed,2025-09-29
+M000880,2025-05-31,V0176,Tires,Tire Replacement,1374.15,5.3,Completed,2025-08-24
+M001651,2025-05-31,V0038,Corrective,Electrical,632.65,29.5,Completed,2025-09-12
+M000133,2025-06-01,V0069,Corrective,Brakes,3667.24,42.9,Completed,2025-10-11
+M000313,2025-06-01,V0249,Corrective,AC System,4296.13,32.5,Completed,2025-08-11
+M000741,2025-06-01,V0320,Corrective,AC System,9251.58,64.7,Completed,2025-10-31
+M001980,2025-06-01,V0008,Preventive,Oil & Filters,2023.66,7.5,Completed,2025-11-20
+M002326,2025-06-01,V0294,Corrective,Electrical,7612.09,38.7,Completed,2025-08-11
+M000334,2025-06-02,V0115,Inspection,Periodic Inspection,1390.62,9.9,Completed,2025-09-22
+M000977,2025-06-02,V0207,Corrective,Electrical,1445.75,22.7,Completed,2025-11-19
+M000990,2025-06-02,V0170,Corrective,AC System,8740.67,51.5,Completed,2025-09-24
+M001750,2025-06-02,V0298,Tires,Tire Replacement,1719.22,3.2,Completed,2025-08-17
+M000988,2025-06-03,V0166,Corrective,Brakes,4139.9,14.9,Completed,2025-09-19
+M001168,2025-06-03,V0263,Inspection,Periodic Inspection,1688.34,5.2,Completed,2025-09-19
+M001213,2025-06-03,V0022,Corrective,AC System,6695.36,54.3,Completed,2025-10-04
+M001486,2025-06-03,V0070,Tires,Tire Replacement,565.03,7.7,Completed,2025-10-14
+M001307,2025-06-04,V0197,Inspection,Periodic Inspection,1874.38,2.3,Completed,2025-10-25
+M001412,2025-06-04,V0279,Inspection,Periodic Inspection,1316.23,5.2,Completed,2025-11-02
+M000274,2025-06-05,V0131,Corrective,Brakes,1461.5,21.6,In Progress,2025-11-22
+M001653,2025-06-05,V0012,Corrective,Engine,8999.71,34.1,Completed,2025-09-01
+M000084,2025-06-06,V0094,Corrective,Engine,3075.06,51.1,Completed,2025-09-08
+M000667,2025-06-06,V0039,Preventive,Scheduled Service,2027.84,6.3,Completed,2025-08-14
+M001084,2025-06-06,V0288,Corrective,Brakes,4568.27,32.6,Completed,2025-08-11
+M001806,2025-06-06,V0281,Corrective,Brakes,1548.72,46.3,Completed,2025-10-21
+M002336,2025-06-06,V0044,Preventive,Scheduled Service,1827.4,2.3,Completed,2025-09-10
+M000647,2025-06-07,V0012,Corrective,AC System,3499.63,63.2,Completed,2025-09-29
+M002325,2025-06-07,V0233,Tires,Tire Replacement,753.48,1.7,Completed,2025-11-15
+M000225,2025-06-08,V0070,Corrective,AC System,1270.96,38.4,Completed,2025-11-27
+M000251,2025-06-08,V0280,Corrective,Brakes,4592.12,49.1,Completed,2025-10-10
+M000693,2025-06-08,V0289,Inspection,Periodic Inspection,626.01,2.0,Completed,2025-11-26
+M000780,2025-06-08,V0129,Inspection,Periodic Inspection,915.15,6.5,Completed,2025-08-08
+M000028,2025-06-09,V0144,Corrective,AC System,5893.76,45.8,Completed,2025-12-02
+M000253,2025-06-09,V0160,Corrective,Engine,8002.34,28.0,Completed,2025-11-14
+M000980,2025-06-09,V0150,Corrective,Brakes,859.66,23.5,Completed,2025-10-27
+M000228,2025-06-10,V0111,Preventive,Oil & Filters,1715.27,3.2,Completed,2025-11-04
+M001365,2025-06-10,V0017,Inspection,Periodic Inspection,1020.48,9.8,Completed,2025-08-29
+M001535,2025-06-10,V0086,Corrective,Electrical,1697.4,43.6,Completed,2025-10-01
+M001876,2025-06-10,V0215,Inspection,Periodic Inspection,1588.68,2.2,Completed,2025-08-18
+M001164,2025-06-11,V0081,Corrective,AC System,2086.11,45.2,Completed,2025-11-02
+M001021,2025-06-12,V0054,Corrective,AC System,5566.39,22.8,Completed,2025-09-13
+M002153,2025-06-12,V0071,Corrective,Engine,2315.48,14.9,Completed,2025-11-12
+M000685,2025-06-13,V0199,Corrective,Brakes,4748.99,30.4,Completed,2025-09-20
+M001569,2025-06-13,V0244,Inspection,Periodic Inspection,1181.0,3.6,Completed,2025-08-15
+M002319,2025-06-13,V0030,Corrective,Engine,2222.93,20.4,Completed,2025-09-10
+M000182,2025-06-14,V0096,Corrective,AC System,5835.6,68.8,Completed,2025-09-03
+M001007,2025-06-14,V0079,Corrective,Engine,6682.89,59.5,Completed,2025-09-23
+M001279,2025-06-14,V0196,Preventive,Oil & Filters,1636.34,5.2,Completed,2025-09-05
+M001315,2025-06-14,V0181,Corrective,Brakes,5481.08,55.0,Completed,2025-11-28
+M001379,2025-06-14,V0104,Preventive,Scheduled Service,1435.7,3.3,Completed,2025-09-26
+M001834,2025-06-14,V0316,Corrective,Electrical,7878.11,17.4,Completed,2025-09-21
+M001928,2025-06-14,V0139,Corrective,Engine,3782.98,17.4,Completed,2025-11-08
+M002164,2025-06-14,V0034,Preventive,Oil & Filters,814.23,4.0,Completed,2025-10-17
+M002213,2025-06-14,V0264,Tires,Tire Replacement,713.21,3.8,Completed,2025-09-14
+M001128,2025-06-15,V0050,Corrective,Engine,6882.25,65.5,Completed,2025-11-27
+M000053,2025-06-16,V0095,Inspection,Periodic Inspection,306.47,4.0,Completed,2025-10-10
+M001201,2025-06-16,V0254,Preventive,Oil & Filters,1910.5,6.4,Completed,2025-11-16
+M001254,2025-06-17,V0310,Corrective,Engine,2288.69,2.3,Completed,2025-09-26
+M001823,2025-06-17,V0175,Inspection,Periodic Inspection,1760.85,5.9,Completed,2025-08-18
+M001873,2025-06-17,V0192,Corrective,AC System,9345.87,66.6,Completed,2025-10-02
+M000559,2025-06-18,V0125,Inspection,Periodic Inspection,1216.72,1.8,Completed,2025-11-02
+M001549,2025-06-18,V0011,Corrective,Brakes,8460.27,6.4,Completed,2025-08-30
+M000163,2025-06-19,V0218,Corrective,Engine,5569.57,55.8,Completed,2025-08-19
+M000985,2025-06-19,V0154,Tires,Tire Replacement,434.88,6.5,Completed,2025-11-14
+M001210,2025-06-19,V0101,Corrective,Engine,9051.36,5.4,Completed,2025-08-22
+M001266,2025-06-19,V0050,Corrective,AC System,1172.87,60.1,Completed,2025-12-06
+M000255,2025-06-20,V0164,Corrective,AC System,724.88,25.4,Completed,2025-08-31
+M000267,2025-06-20,V0056,Preventive,Oil & Filters,698.15,9.7,Completed,2025-11-06
+M000407,2025-06-20,V0138,Corrective,Brakes,2733.25,53.0,Completed,2025-12-04
+M001089,2025-06-20,V0236,Preventive,Oil & Filters,947.91,2.5,Completed,2025-09-14
+M001482,2025-06-20,V0134,Inspection,Periodic Inspection,1311.29,9.8,Completed,2025-09-29
+M002340,2025-06-20,V0291,Preventive,Scheduled Service,1877.37,9.3,Completed,2025-09-11
+M000029,2025-06-21,V0110,Preventive,Scheduled Service,392.5,6.8,Completed,2025-10-24
+M000522,2025-06-21,V0159,Corrective,Brakes,8085.31,10.0,Completed,2025-10-08
+M000851,2025-06-21,V0016,Corrective,Electrical,2509.55,26.2,Completed,2025-10-25
+M000642,2025-06-22,V0122,Preventive,Scheduled Service,2178.81,7.1,Completed,2025-11-13
+M000856,2025-06-22,V0284,Corrective,Electrical,3092.75,69.3,Completed,2025-09-02
+M001349,2025-06-22,V0043,Preventive,Scheduled Service,566.24,8.8,Completed,2025-09-05
+M001888,2025-06-22,V0024,Inspection,Periodic Inspection,732.71,7.7,Completed,2025-11-18
+M002361,2025-06-22,V0125,Preventive,Scheduled Service,1976.88,6.3,Completed,2025-08-21
+M000817,2025-06-23,V0242,Corrective,AC System,3492.72,10.0,Completed,2025-12-13
+M001573,2025-06-23,V0236,Preventive,Oil & Filters,879.53,8.4,Completed,2025-09-05
+M001794,2025-06-23,V0077,Inspection,Periodic Inspection,688.94,2.2,Completed,2025-11-12
+M002058,2025-06-23,V0237,Corrective,Engine,3536.31,12.2,Completed,2025-09-16
+M000448,2025-06-24,V0020,Corrective,AC System,686.34,9.2,In Progress,2025-10-04
+M001820,2025-06-24,V0190,Preventive,Scheduled Service,608.27,1.9,Completed,2025-11-14
+M000896,2025-06-25,V0304,Inspection,Periodic Inspection,679.92,8.8,Completed,2025-08-28
+M001114,2025-06-25,V0023,Tires,Tire Replacement,2016.38,1.7,Completed,2025-12-02
+M001291,2025-06-25,V0283,Corrective,AC System,2480.97,66.7,Completed,2025-10-17
+M001109,2025-06-26,V0100,Corrective,Electrical,9481.17,56.1,Completed,2025-12-20
+M002291,2025-06-26,V0182,Corrective,AC System,2561.08,6.6,Completed,2025-11-10
+M000603,2025-06-27,V0235,Corrective,Brakes,9101.42,25.4,In Progress,2025-08-30
+M000982,2025-06-27,V0071,Preventive,Oil & Filters,213.63,9.1,Completed,2025-10-21
+M001516,2025-06-27,V0064,Corrective,Brakes,6342.45,48.4,Completed,2025-11-10
+M001939,2025-06-27,V0060,Corrective,Brakes,5871.29,36.3,Completed,2025-09-25
+M000415,2025-06-28,V0114,Corrective,Brakes,9453.2,27.8,Completed,2025-11-01
+M000525,2025-06-28,V0242,Corrective,Brakes,5327.37,29.4,Completed,2025-08-27
+M001442,2025-06-28,V0238,Corrective,Electrical,6102.37,31.5,Completed,2025-10-08
+M001458,2025-06-28,V0310,Preventive,Scheduled Service,1485.47,4.6,Completed,2025-10-20
+M001583,2025-06-28,V0003,Corrective,Brakes,6637.5,34.8,Completed,2025-11-14
+M001819,2025-06-28,V0276,Corrective,Brakes,3811.26,27.8,Completed,2025-08-29
+M001377,2025-06-29,V0134,Inspection,Periodic Inspection,661.77,9.3,Completed,2025-09-17
+M001698,2025-06-29,V0001,Inspection,Periodic Inspection,2168.52,4.7,Completed,2025-09-10
+M002388,2025-06-29,V0125,Corrective,Engine,8154.15,38.8,Completed,2025-12-21
+M000247,2025-06-30,V0015,Corrective,AC System,8980.63,10.0,Completed,2025-09-30
+M000431,2025-07-01,V0315,Corrective,AC System,6012.71,21.3,Completed,2025-11-03
+M000600,2025-07-01,V0300,Corrective,Electrical,873.86,15.7,Completed,2025-09-11
+M001049,2025-07-01,V0105,Corrective,Brakes,6843.31,30.1,Completed,2025-10-18
+M001091,2025-07-01,V0043,Corrective,Engine,3983.26,14.6,Completed,2025-10-06
+M002393,2025-07-01,V0110,Corrective,Brakes,6524.77,26.1,Completed,2025-09-25
+M000068,2025-07-02,V0046,Corrective,Engine,8076.8,42.6,In Progress,2025-11-17
+M000590,2025-07-02,V0293,Preventive,Oil & Filters,2042.1,3.9,Completed,2025-12-26
+M001735,2025-07-02,V0145,Inspection,Periodic Inspection,1133.93,6.9,Completed,2025-10-12
+M002208,2025-07-02,V0202,Corrective,Brakes,8831.82,66.6,Completed,2025-11-30
+M002229,2025-07-02,V0165,Corrective,Engine,4712.81,39.9,Completed,2025-10-14
+M002272,2025-07-02,V0033,Preventive,Scheduled Service,1528.96,9.5,Completed,2025-10-22
+M000350,2025-07-03,V0258,Tires,Tire Replacement,1203.28,4.4,Completed,2025-11-29
+M000404,2025-07-03,V0029,Inspection,Periodic Inspection,1358.44,6.3,Completed,2025-09-11
+M000492,2025-07-03,V0213,Inspection,Periodic Inspection,1031.21,1.8,Completed,2025-12-16
+M000999,2025-07-03,V0319,Inspection,Periodic Inspection,748.07,6.9,Completed,2025-12-26
+M000139,2025-07-04,V0289,Inspection,Periodic Inspection,525.84,4.0,Completed,2025-11-29
+M000219,2025-07-04,V0067,Corrective,Brakes,6036.87,63.2,Completed,2025-11-07
+M001146,2025-07-04,V0320,Tires,Tire Replacement,1745.16,2.6,Completed,2025-11-17
+M000126,2025-07-05,V0281,Corrective,Engine,3942.83,39.2,Completed,2025-10-20
+M000979,2025-07-05,V0183,Preventive,Oil & Filters,1800.92,9.9,Completed,2025-09-27
+M001398,2025-07-05,V0089,Corrective,Brakes,3593.69,2.5,Completed,2025-10-15
+M001879,2025-07-05,V0036,Preventive,Scheduled Service,186.33,5.6,Completed,2025-11-09
+M002317,2025-07-05,V0033,Inspection,Periodic Inspection,916.89,8.9,Completed,2025-10-11
+M000503,2025-07-06,V0312,Corrective,Electrical,8128.51,16.3,Completed,2025-11-15
+M001222,2025-07-06,V0035,Corrective,Engine,6989.86,38.8,Completed,2025-12-05
+M001478,2025-07-06,V0294,Corrective,AC System,2939.19,50.7,In Progress,2025-09-21
+M000079,2025-07-07,V0056,Inspection,Periodic Inspection,442.22,10.0,Completed,2025-11-13
+M001102,2025-07-07,V0072,Corrective,Brakes,5223.28,51.2,Completed,2025-11-27
+M002044,2025-07-07,V0109,Inspection,Periodic Inspection,1091.76,6.2,Completed,2025-09-26
+M000753,2025-07-08,V0035,Corrective,Brakes,4532.57,63.7,Completed,2025-12-02
+M000974,2025-07-08,V0211,Preventive,Scheduled Service,2175.24,4.5,Completed,2025-10-27
+M001732,2025-07-08,V0116,Preventive,Oil & Filters,1672.18,5.0,Completed,2025-10-08
+M000644,2025-07-09,V0269,Preventive,Oil & Filters,1527.99,1.2,Completed,2025-12-01
+M000645,2025-07-09,V0291,Preventive,Scheduled Service,1533.86,4.4,Completed,2025-09-15
+M000769,2025-07-09,V0179,Corrective,AC System,7809.83,14.7,Completed,2025-12-26
+M001001,2025-07-09,V0313,Corrective,Brakes,4872.63,3.3,Completed,2025-12-28
+M001920,2025-07-09,V0100,Corrective,AC System,4391.06,61.8,Completed,2025-11-06
+M000967,2025-07-10,V0132,Corrective,Electrical,809.98,16.6,Completed,2025-12-19
+M001142,2025-07-10,V0102,Corrective,Brakes,8529.83,53.0,Completed,2025-10-06
+M001468,2025-07-10,V0221,Preventive,Scheduled Service,1294.98,8.8,Completed,2025-10-04
+M001703,2025-07-10,V0297,Corrective,AC System,4455.57,52.8,In Progress,2026-01-02
+M000162,2025-07-11,V0282,Corrective,AC System,5129.24,3.8,Completed,2025-11-20
+M000550,2025-07-11,V0109,Corrective,Electrical,5181.5,51.9,Completed,2025-12-15
+M001691,2025-07-11,V0050,Corrective,Brakes,4219.24,64.6,Completed,2025-09-16
+M001856,2025-07-11,V0131,Corrective,Brakes,2038.66,9.6,Completed,2025-10-20
+M002352,2025-07-11,V0108,Preventive,Scheduled Service,275.08,3.1,Completed,2025-11-20
+M000035,2025-07-12,V0280,Preventive,Oil & Filters,1184.46,3.3,Completed,2025-12-22
+M000174,2025-07-12,V0186,Corrective,AC System,2462.66,66.6,Completed,2025-10-24
+M000885,2025-07-12,V0100,Corrective,Engine,2649.57,59.3,Completed,2025-10-10
+M001119,2025-07-12,V0117,Corrective,Brakes,4579.67,9.5,In Progress,2025-10-28
+M001830,2025-07-12,V0075,Corrective,Electrical,5619.72,18.6,In Progress,2025-10-27
+M001886,2025-07-12,V0158,Corrective,Brakes,3136.33,60.3,Completed,2025-09-24
+M001897,2025-07-12,V0060,Preventive,Scheduled Service,1190.74,4.2,Completed,2025-09-12
+M002200,2025-07-12,V0042,Tires,Tire Replacement,1104.19,3.8,Completed,2025-10-08
+M002334,2025-07-12,V0003,Inspection,Periodic Inspection,851.24,3.4,Completed,2025-11-01
+M000316,2025-07-13,V0140,Corrective,AC System,7375.43,28.8,Completed,2026-01-06
+M000565,2025-07-13,V0185,Tires,Tire Replacement,1568.97,9.6,Completed,2025-12-18
+M000717,2025-07-13,V0316,Inspection,Periodic Inspection,1309.04,8.4,Completed,2026-01-01
+M000878,2025-07-13,V0208,Corrective,AC System,7961.94,66.3,In Progress,2025-09-29
+M001689,2025-07-13,V0234,Corrective,Brakes,5097.46,7.1,Completed,2025-10-29
+M001966,2025-07-13,V0253,Corrective,Engine,8082.02,61.6,Completed,2025-09-16
+M001982,2025-07-13,V0137,Tires,Tire Replacement,537.08,4.4,Completed,2025-11-19
+M002285,2025-07-13,V0148,Corrective,AC System,476.88,13.7,Completed,2025-11-22
+M000403,2025-07-14,V0086,Tires,Tire Replacement,419.2,5.3,Completed,2025-12-20
+M000426,2025-07-14,V0136,Corrective,Brakes,7811.15,59.0,Completed,2025-10-01
+M000476,2025-07-14,V0313,Tires,Tire Replacement,1905.12,5.7,Completed,2025-12-12
+M001062,2025-07-14,V0150,Corrective,Electrical,7770.55,37.5,Completed,2025-09-15
+M001163,2025-07-14,V0151,Corrective,Brakes,8425.89,10.8,Completed,2026-01-02
+M002020,2025-07-14,V0086,Inspection,Periodic Inspection,2008.12,7.4,Completed,2025-11-19
+M000245,2025-07-15,V0103,Tires,Tire Replacement,759.72,5.6,Completed,2025-11-15
+M000250,2025-07-15,V0079,Corrective,Engine,3208.34,45.8,Completed,2025-10-29
+M000319,2025-07-15,V0318,Preventive,Oil & Filters,1508.47,1.4,Completed,2025-10-18
+M001092,2025-07-15,V0113,Corrective,Engine,5590.94,18.0,Completed,2025-11-30
+M000490,2025-07-16,V0009,Tires,Tire Replacement,1668.49,7.2,Completed,2025-10-05
+M001884,2025-07-16,V0182,Corrective,Engine,729.59,43.8,Completed,2025-12-05
+M001967,2025-07-16,V0001,Preventive,Oil & Filters,701.06,2.0,Completed,2025-09-18
+M000596,2025-07-17,V0114,Corrective,Electrical,931.49,4.3,Completed,2025-12-03
+M000981,2025-07-17,V0173,Corrective,AC System,4462.51,15.3,Completed,2025-09-29
+M001306,2025-07-17,V0114,Tires,Tire Replacement,527.7,7.9,Completed,2025-11-13
+M001779,2025-07-17,V0320,Preventive,Oil & Filters,1521.06,3.8,Completed,2025-09-26
+M001585,2025-07-18,V0089,Tires,Tire Replacement,1903.44,6.5,Completed,2026-01-07
+M000315,2025-07-20,V0192,Preventive,Oil & Filters,2146.54,4.3,In Progress,2026-01-15
+M000842,2025-07-20,V0086,Corrective,Electrical,4575.54,44.8,Completed,2026-01-07
+M001153,2025-07-20,V0030,Corrective,Electrical,5391.04,49.7,Completed,2025-09-29
+M001312,2025-07-20,V0085,Preventive,Oil & Filters,1295.07,4.8,Completed,2025-09-27
+M001554,2025-07-20,V0098,Preventive,Oil & Filters,288.41,5.9,Completed,2025-12-20
+M000501,2025-07-21,V0201,Corrective,Electrical,6773.82,37.8,Completed,2025-09-22
+M001212,2025-07-21,V0156,Preventive,Oil & Filters,807.98,4.4,Completed,2025-11-07
+M001244,2025-07-21,V0249,Preventive,Scheduled Service,1064.85,4.6,Completed,2025-12-14
+M001318,2025-07-21,V0009,Inspection,Periodic Inspection,697.17,5.3,Completed,2025-10-21
+M000020,2025-07-22,V0229,Corrective,AC System,8570.23,67.1,Completed,2025-11-21
+M001058,2025-07-22,V0145,Corrective,Engine,9331.36,64.0,Completed,2025-12-30
+M001178,2025-07-22,V0185,Corrective,Electrical,2962.83,35.7,Completed,2025-12-16
+M001778,2025-07-22,V0212,Corrective,Engine,6996.67,57.6,Completed,2025-11-12
+M000122,2025-07-23,V0253,Inspection,Periodic Inspection,352.13,8.1,Completed,2025-10-15
+M000470,2025-07-24,V0203,Corrective,Engine,3806.75,19.5,Completed,2026-01-18
+M001344,2025-07-24,V0305,Preventive,Scheduled Service,934.31,9.1,In Progress,2025-11-19
+M000362,2025-07-25,V0067,Tires,Tire Replacement,254.4,7.1,Completed,2026-01-13
+M000579,2025-07-25,V0303,Inspection,Periodic Inspection,206.12,8.9,Completed,2025-10-17
+M001534,2025-07-25,V0203,Tires,Tire Replacement,1288.35,3.5,Completed,2025-09-29
+M001880,2025-07-25,V0132,Preventive,Oil & Filters,631.21,9.3,Completed,2025-12-24
+M000347,2025-07-26,V0254,Inspection,Periodic Inspection,660.1,7.6,Completed,2025-09-29
+M001252,2025-07-26,V0178,Preventive,Oil & Filters,1577.32,2.2,Completed,2025-10-18
+M002095,2025-07-26,V0071,Inspection,Periodic Inspection,1668.99,1.3,Completed,2025-11-11
+M000914,2025-07-27,V0041,Preventive,Scheduled Service,590.65,7.2,Completed,2025-11-28
+M001449,2025-07-27,V0226,Tires,Tire Replacement,350.72,5.7,Completed,2025-10-30
+M001551,2025-07-27,V0272,Corrective,Engine,8225.45,57.3,Completed,2026-01-23
+M002163,2025-07-27,V0177,Inspection,Periodic Inspection,2039.75,1.4,In Progress,2025-11-27
+M002181,2025-07-27,V0109,Corrective,Brakes,6164.35,49.4,Completed,2026-01-18
+M000474,2025-07-28,V0072,Preventive,Scheduled Service,2099.45,4.9,Completed,2025-12-18
+M002106,2025-07-28,V0050,Inspection,Periodic Inspection,1594.33,9.3,Completed,2025-10-26
+M002182,2025-07-28,V0117,Corrective,Electrical,6283.66,20.4,Completed,2025-10-31
+M000724,2025-07-29,V0090,Corrective,Brakes,3046.86,64.0,Completed,2025-11-07
+M001652,2025-07-29,V0272,Tires,Tire Replacement,2197.17,8.2,Completed,2025-10-26
+M002059,2025-07-29,V0100,Inspection,Periodic Inspection,2162.18,3.0,Completed,2025-12-10
+M000810,2025-07-30,V0159,Preventive,Scheduled Service,1848.51,7.6,In Progress,2026-01-06
+M000966,2025-07-30,V0173,Inspection,Periodic Inspection,1233.94,8.0,Completed,2025-10-22
+M001716,2025-07-30,V0012,Corrective,Electrical,4379.9,15.5,Completed,2025-12-13
+M002159,2025-07-30,V0002,Tires,Tire Replacement,764.5,6.4,Completed,2025-12-25
+M000110,2025-07-31,V0098,Inspection,Periodic Inspection,653.37,8.3,Completed,2026-01-13
+M000271,2025-07-31,V0127,Inspection,Periodic Inspection,480.28,8.9,Completed,2025-10-06
+M000859,2025-07-31,V0067,Corrective,Engine,3896.34,57.7,Completed,2025-10-09
+M001501,2025-07-31,V0059,Corrective,Engine,4609.31,26.1,Completed,2025-10-03
+M002142,2025-07-31,V0178,Corrective,Engine,7452.56,28.7,Completed,2025-12-11
+M000577,2025-08-01,V0290,Preventive,Scheduled Service,2057.13,4.0,Completed,2025-10-23
+M001663,2025-08-01,V0229,Tires,Tire Replacement,872.41,4.1,Completed,2025-10-21
+M001731,2025-08-01,V0187,Preventive,Scheduled Service,570.25,6.2,Completed,2025-10-05
+M001845,2025-08-01,V0149,Corrective,Engine,8712.4,8.0,Completed,2025-10-07
+M002343,2025-08-01,V0165,Corrective,Engine,1345.81,21.5,Completed,2025-11-14
+M002379,2025-08-01,V0136,Corrective,AC System,2443.73,4.3,Completed,2025-11-22
+M000542,2025-08-02,V0119,Inspection,Periodic Inspection,1442.0,4.4,Completed,2025-11-13
+M001635,2025-08-02,V0284,Inspection,Periodic Inspection,1248.85,7.9,Completed,2025-11-15
+M002023,2025-08-02,V0287,Corrective,Engine,1929.83,55.1,Completed,2025-11-28
+M000037,2025-08-03,V0190,Corrective,Brakes,2633.5,48.2,Completed,2025-11-01
+M002051,2025-08-03,V0294,Corrective,Brakes,1951.17,51.3,Completed,2025-11-15
+M000795,2025-08-04,V0168,Inspection,Periodic Inspection,1813.85,4.2,Completed,2026-01-16
+M001366,2025-08-04,V0012,Preventive,Oil & Filters,1646.04,8.1,Completed,2025-11-28
+M001655,2025-08-04,V0048,Corrective,Electrical,382.91,19.4,Completed,2025-12-20
+M000223,2025-08-05,V0035,Preventive,Oil & Filters,590.12,5.7,In Progress,2025-11-14
+M000361,2025-08-05,V0118,Corrective,AC System,3629.25,55.7,Completed,2025-12-05
+M000818,2025-08-05,V0126,Preventive,Scheduled Service,1449.92,3.3,Completed,2025-10-06
+M001429,2025-08-05,V0137,Corrective,Brakes,5348.23,61.5,Completed,2026-01-07
+M002185,2025-08-05,V0045,Inspection,Periodic Inspection,1382.14,8.8,Completed,2025-12-28
+M000105,2025-08-06,V0129,Preventive,Scheduled Service,1699.45,3.0,Completed,2025-12-15
+M000796,2025-08-06,V0018,Corrective,Electrical,3966.69,43.5,Completed,2025-12-24
+M001838,2025-08-06,V0173,Preventive,Scheduled Service,1229.04,8.8,Completed,2025-12-08
+M000948,2025-08-07,V0248,Inspection,Periodic Inspection,867.96,2.5,Completed,2025-12-14
+M001558,2025-08-07,V0106,Corrective,Brakes,4258.17,3.2,Completed,2025-10-10
+M000402,2025-08-08,V0297,Inspection,Periodic Inspection,558.23,9.9,Completed,2025-12-23
+M000893,2025-08-08,V0181,Corrective,Brakes,9196.85,37.0,Completed,2026-02-04
+M001495,2025-08-08,V0209,Inspection,Periodic Inspection,2174.48,1.5,Completed,2025-11-09
+M001912,2025-08-08,V0181,Corrective,AC System,3409.83,14.9,Completed,2025-12-21
+M002042,2025-08-08,V0205,Corrective,Engine,660.44,26.7,Completed,2026-01-04
+M000184,2025-08-09,V0233,Preventive,Scheduled Service,798.96,4.2,Completed,2025-11-29
+M000652,2025-08-09,V0185,Corrective,AC System,2097.07,2.7,Completed,2025-10-31
+M001122,2025-08-09,V0292,Corrective,Brakes,2819.94,39.1,Completed,2025-11-25
+M001253,2025-08-09,V0286,Inspection,Periodic Inspection,1554.46,1.7,Completed,2025-10-16
+M001903,2025-08-09,V0001,Corrective,Electrical,6830.55,7.7,Completed,2025-10-20
+M002024,2025-08-10,V0267,Preventive,Oil & Filters,2149.74,1.5,Completed,2025-12-21
+M000238,2025-08-11,V0015,Corrective,Brakes,2057.66,60.2,Completed,2026-01-03
+M000254,2025-08-11,V0314,Preventive,Scheduled Service,1718.93,6.1,Completed,2026-01-20
+M000630,2025-08-11,V0038,Inspection,Periodic Inspection,525.63,5.1,Completed,2026-01-30
+M001323,2025-08-11,V0175,Preventive,Scheduled Service,1453.17,4.9,Completed,2025-12-11
+M001477,2025-08-11,V0210,Inspection,Periodic Inspection,2012.25,4.1,Completed,2025-10-21
+M000463,2025-08-12,V0264,Corrective,AC System,4074.88,27.0,Completed,2025-11-02
+M000575,2025-08-12,V0097,Preventive,Scheduled Service,1042.06,8.0,Completed,2025-12-18
+M000013,2025-08-13,V0163,Corrective,Electrical,6881.08,49.1,Completed,2026-01-24
+M000674,2025-08-13,V0169,Corrective,AC System,2948.02,3.8,Completed,2025-12-01
+M000812,2025-08-13,V0054,Preventive,Scheduled Service,307.28,1.1,In Progress,2025-10-22
+M000863,2025-08-13,V0281,Tires,Tire Replacement,1267.58,7.6,Completed,2026-01-06
+M000467,2025-08-14,V0110,Tires,Tire Replacement,1273.32,3.7,Completed,2025-10-22
+M000702,2025-08-14,V0039,Corrective,Electrical,1377.73,31.5,Completed,2025-12-01
+M001976,2025-08-14,V0290,Corrective,AC System,6420.86,48.6,Completed,2026-02-03
+M002070,2025-08-14,V0084,Corrective,AC System,1868.42,21.8,In Progress,2025-12-23
+M002158,2025-08-15,V0092,Tires,Tire Replacement,1976.1,4.9,Completed,2025-11-28
+M000048,2025-08-16,V0022,Preventive,Oil & Filters,711.88,9.1,Completed,2025-12-12
+M000270,2025-08-16,V0145,Preventive,Oil & Filters,870.43,7.4,Completed,2025-10-28
+M000312,2025-08-16,V0018,Corrective,AC System,2567.58,14.0,Completed,2026-02-04
+M000452,2025-08-16,V0185,Preventive,Scheduled Service,1184.78,1.7,Completed,2025-12-27
+M000777,2025-08-16,V0273,Corrective,AC System,3330.58,49.7,Completed,2026-01-28
+M001578,2025-08-17,V0195,Inspection,Periodic Inspection,815.86,5.1,Completed,2026-01-29
+M000187,2025-08-18,V0167,Corrective,AC System,666.28,70.1,Completed,2025-12-10
+M000218,2025-08-18,V0190,Corrective,Electrical,8734.94,58.5,Completed,2026-01-04
+M000834,2025-08-18,V0103,Corrective,Brakes,1048.37,63.8,Completed,2025-12-12
+M001155,2025-08-18,V0290,Corrective,Engine,1423.4,27.9,Completed,2025-12-24
+M001633,2025-08-18,V0102,Inspection,Periodic Inspection,557.78,7.2,Completed,2025-12-29
+M001960,2025-08-18,V0296,Corrective,Brakes,4249.95,48.0,Completed,2026-01-26
+M001612,2025-08-19,V0311,Preventive,Scheduled Service,1566.72,1.7,Completed,2025-12-10
+M001850,2025-08-19,V0168,Tires,Tire Replacement,830.78,3.6,Completed,2025-11-09
+M002094,2025-08-19,V0105,Tires,Tire Replacement,482.05,3.2,Completed,2026-01-01
+M001915,2025-08-20,V0248,Inspection,Periodic Inspection,1460.11,4.7,Completed,2025-12-18
+M001981,2025-08-20,V0122,Corrective,AC System,2248.09,28.7,Completed,2026-01-12
+M000036,2025-08-21,V0116,Corrective,Engine,2636.28,69.0,Completed,2026-01-12
+M000500,2025-08-21,V0025,Corrective,Brakes,9466.64,50.3,Completed,2025-12-26
+M001406,2025-08-21,V0026,Preventive,Scheduled Service,1645.87,10.0,Completed,2026-01-16
+M001454,2025-08-21,V0245,Preventive,Oil & Filters,1985.05,9.4,Completed,2025-11-06
+M001565,2025-08-21,V0174,Corrective,AC System,5613.78,39.7,Completed,2026-02-04
+M001765,2025-08-21,V0063,Corrective,Electrical,3127.7,43.6,Completed,2025-12-07
+M001961,2025-08-22,V0218,Inspection,Periodic Inspection,308.6,9.0,Completed,2025-11-22
+M002318,2025-08-22,V0166,Tires,Tire Replacement,778.77,4.5,Completed,2025-12-12
+M000813,2025-08-23,V0008,Preventive,Scheduled Service,1726.28,4.7,Completed,2025-12-16
+M001629,2025-08-23,V0032,Preventive,Oil & Filters,925.26,7.7,Completed,2025-12-21
+M001634,2025-08-23,V0034,Preventive,Scheduled Service,2145.6,4.4,Completed,2026-01-23
+M000045,2025-08-24,V0286,Corrective,AC System,2115.11,12.9,In Progress,2026-02-19
+M000343,2025-08-24,V0114,Corrective,AC System,582.1,2.9,Completed,2026-02-10
+M001401,2025-08-24,V0311,Corrective,AC System,428.2,42.7,Completed,2025-11-23
+M001647,2025-08-24,V0146,Tires,Tire Replacement,393.26,8.7,Completed,2026-02-18
+M001893,2025-08-24,V0228,Corrective,Brakes,1242.87,36.4,Completed,2025-12-27
+M002083,2025-08-25,V0050,Corrective,Electrical,8208.04,28.5,In Progress,2026-02-18
+M001174,2025-08-26,V0181,Corrective,Brakes,4489.3,32.4,Completed,2025-11-02
+M001450,2025-08-27,V0175,Corrective,AC System,5474.42,32.9,Completed,2025-12-27
+M000566,2025-08-28,V0004,Corrective,AC System,3957.85,71.8,Completed,2025-10-31
+M000737,2025-08-28,V0259,Inspection,Periodic Inspection,350.86,2.1,Completed,2026-02-21
+M000248,2025-08-29,V0031,Corrective,AC System,5835.24,69.4,Completed,2025-11-01
+M000745,2025-08-29,V0199,Corrective,Engine,6059.91,54.2,Completed,2026-01-11
+M000959,2025-08-29,V0006,Corrective,Brakes,2538.01,30.4,Completed,2025-11-25
+M001231,2025-08-29,V0110,Inspection,Periodic Inspection,2034.31,2.8,Completed,2025-12-08
+M001725,2025-08-29,V0081,Preventive,Oil & Filters,266.89,7.9,Completed,2026-01-14
+M002104,2025-08-29,V0307,Corrective,Engine,608.3,33.9,Completed,2025-12-23
+M000099,2025-08-30,V0198,Preventive,Scheduled Service,823.48,2.8,Completed,2025-11-19
+M000148,2025-08-30,V0219,Tires,Tire Replacement,967.72,1.8,Completed,2025-11-30
+M000540,2025-08-30,V0015,Inspection,Periodic Inspection,444.0,6.3,Completed,2025-12-11
+M002035,2025-08-30,V0307,Inspection,Periodic Inspection,1674.84,3.4,Completed,2026-01-02
+M000022,2025-08-31,V0022,Corrective,Engine,519.14,47.3,Completed,2026-02-07
+M000621,2025-08-31,V0059,Corrective,AC System,3634.18,6.6,Completed,2026-02-12
+M001435,2025-08-31,V0248,Inspection,Periodic Inspection,296.92,1.0,Completed,2025-11-13
+M002256,2025-08-31,V0073,Preventive,Oil & Filters,938.46,8.0,Completed,2025-11-20
+M001197,2025-09-01,V0240,Corrective,AC System,990.31,46.8,Completed,2026-01-20
+M001262,2025-09-01,V0180,Corrective,AC System,3159.69,44.5,Completed,2026-01-13
+M002218,2025-09-01,V0003,Tires,Tire Replacement,919.19,4.9,Completed,2026-01-27
+M000317,2025-09-02,V0051,Corrective,Electrical,2217.2,30.6,Completed,2026-01-04
+M000911,2025-09-02,V0189,Preventive,Oil & Filters,1559.9,1.9,Completed,2025-11-05
+M001696,2025-09-02,V0220,Inspection,Periodic Inspection,1742.84,7.0,Completed,2025-11-24
+M002061,2025-09-02,V0120,Inspection,Periodic Inspection,1994.14,6.1,Completed,2025-11-14
+M001596,2025-09-04,V0018,Corrective,Engine,250.48,12.6,Completed,2026-02-24
+M001938,2025-09-04,V0039,Corrective,AC System,8357.41,10.9,Completed,2025-11-04
+M000443,2025-09-05,V0207,Corrective,Electrical,2109.87,52.1,Completed,2026-01-11
+M001868,2025-09-05,V0022,Corrective,AC System,7005.2,58.9,Completed,2026-01-26
+M002344,2025-09-05,V0071,Corrective,Electrical,4155.8,18.0,In Progress,2025-11-04
+M002375,2025-09-05,V0211,Corrective,Electrical,6975.8,40.8,Completed,2025-12-09
+M000825,2025-09-06,V0172,Preventive,Oil & Filters,978.29,2.3,Completed,2026-01-13
+M001071,2025-09-06,V0294,Tires,Tire Replacement,2198.84,8.0,In Progress,2025-11-16
+M000213,2025-09-07,V0095,Corrective,Brakes,5124.89,50.8,Completed,2026-02-28
+M001831,2025-09-07,V0063,Inspection,Periodic Inspection,2012.95,2.7,Completed,2026-01-07
+M002290,2025-09-07,V0105,Corrective,AC System,9124.76,57.4,Completed,2025-11-26
+M000011,2025-09-08,V0034,Corrective,Brakes,597.23,63.0,Completed,2026-01-27
+M000444,2025-09-08,V0231,Tires,Tire Replacement,1815.94,5.4,Completed,2026-02-28
+M000562,2025-09-08,V0265,Corrective,Electrical,9195.84,68.8,Completed,2025-12-25
+M000683,2025-09-08,V0083,Corrective,Engine,1095.73,68.2,Completed,2026-02-13
+M000916,2025-09-08,V0165,Inspection,Periodic Inspection,1591.79,8.0,Completed,2025-12-13
+M001384,2025-09-08,V0070,Inspection,Periodic Inspection,786.67,4.9,Completed,2025-11-14
+M001332,2025-09-09,V0133,Corrective,Brakes,8402.96,11.9,Completed,2025-11-18
+M002311,2025-09-09,V0091,Corrective,AC System,3463.63,22.2,Completed,2025-12-29
+M000595,2025-09-10,V0104,Corrective,Engine,5339.27,6.5,Completed,2026-02-05
+M001053,2025-09-10,V0088,Corrective,AC System,8184.22,27.1,In Progress,2026-02-17
+M001270,2025-09-10,V0180,Preventive,Oil & Filters,378.26,5.5,Completed,2026-01-12
+M001702,2025-09-10,V0175,Corrective,Electrical,9229.64,15.7,Completed,2025-11-22
+M001393,2025-09-11,V0253,Inspection,Periodic Inspection,348.75,8.7,Completed,2025-11-16
+M001902,2025-09-11,V0116,Corrective,Engine,5426.22,15.6,Completed,2025-11-21
+M001330,2025-09-12,V0125,Corrective,Electrical,7690.51,2.2,Completed,2025-12-07
+M001874,2025-09-12,V0309,Corrective,Engine,6425.65,68.7,Completed,2026-02-22
+M002335,2025-09-12,V0269,Corrective,Brakes,9193.06,53.5,Completed,2026-01-02
+M000933,2025-09-13,V0109,Tires,Tire Replacement,752.85,3.1,In Progress,2026-01-12
+M001402,2025-09-13,V0282,Preventive,Scheduled Service,1393.74,6.2,Completed,2025-12-25
+M001571,2025-09-13,V0099,Corrective,Electrical,6352.66,9.9,Completed,2026-02-06
+M001694,2025-09-13,V0277,Preventive,Scheduled Service,1031.79,5.5,Completed,2025-12-02
+M002328,2025-09-13,V0215,Preventive,Oil & Filters,929.15,4.6,Completed,2026-02-07
+M000305,2025-09-14,V0280,Tires,Tire Replacement,1952.97,5.0,Completed,2025-12-25
+M000513,2025-09-14,V0237,Corrective,Engine,4028.42,7.0,Completed,2026-01-03
+M000872,2025-09-14,V0144,Preventive,Scheduled Service,2139.91,3.3,Completed,2025-12-20
+M001642,2025-09-14,V0295,Corrective,AC System,6470.47,36.6,Completed,2025-12-16
+M000112,2025-09-15,V0285,Corrective,Electrical,3612.44,18.4,Completed,2025-12-31
+M000324,2025-09-15,V0229,Preventive,Oil & Filters,435.41,3.4,Completed,2025-12-29
+M000465,2025-09-15,V0013,Tires,Tire Replacement,530.43,1.4,Completed,2025-12-17
+M001095,2025-09-15,V0227,Corrective,Engine,4014.38,28.4,Completed,2026-01-03
+M001862,2025-09-15,V0132,Preventive,Oil & Filters,444.23,8.1,Completed,2025-12-19
+M001905,2025-09-15,V0024,Corrective,Engine,1565.82,71.9,Completed,2025-12-20
+M002264,2025-09-15,V0091,Tires,Tire Replacement,564.02,6.2,Completed,2025-12-17
+M000432,2025-09-16,V0214,Corrective,Engine,7615.28,7.9,Completed,2026-02-15
+M001234,2025-09-16,V0162,Preventive,Scheduled Service,291.5,3.7,Completed,2026-01-02
+M002281,2025-09-16,V0023,Preventive,Oil & Filters,703.66,5.6,Completed,2025-12-14
+M000964,2025-09-18,V0129,Tires,Tire Replacement,733.23,1.1,Completed,2026-03-13
+M000239,2025-09-19,V0284,Inspection,Periodic Inspection,1602.73,6.1,In Progress,2026-02-22
+M000821,2025-09-19,V0246,Preventive,Oil & Filters,848.87,7.6,Completed,2026-01-21
+M002366,2025-09-19,V0067,Tires,Tire Replacement,2192.53,8.1,Completed,2026-02-07
+M001476,2025-09-20,V0009,Corrective,AC System,8675.95,68.7,Completed,2026-01-20
+M001617,2025-09-20,V0203,Preventive,Scheduled Service,1510.31,6.1,Completed,2026-02-09
+M001631,2025-09-20,V0156,Tires,Tire Replacement,323.65,1.2,Completed,2026-03-08
+M002076,2025-09-20,V0235,Corrective,Electrical,5985.59,46.1,Completed,2025-12-12
+M002138,2025-09-20,V0261,Corrective,Engine,8535.1,49.6,Completed,2025-11-30
+M001423,2025-09-21,V0246,Corrective,Brakes,6241.39,23.2,Completed,2025-12-14
+M000006,2025-09-22,V0292,Inspection,Periodic Inspection,1217.8,8.6,Completed,2026-01-25
+M000681,2025-09-22,V0233,Corrective,AC System,6829.75,49.2,Completed,2025-12-23
+M001466,2025-09-22,V0261,Preventive,Oil & Filters,1283.63,3.8,Completed,2025-12-22
+M002346,2025-09-22,V0058,Preventive,Scheduled Service,1732.29,9.5,Completed,2025-12-26
+M000712,2025-09-23,V0225,Corrective,Electrical,990.28,16.0,Completed,2026-02-04
+M002184,2025-09-23,V0258,Tires,Tire Replacement,605.59,3.0,In Progress,2025-12-05
+M000762,2025-09-24,V0057,Inspection,Periodic Inspection,225.0,1.8,Completed,2026-02-04
+M000419,2025-09-25,V0251,Tires,Tire Replacement,590.31,7.9,Completed,2026-01-20
+M000506,2025-09-25,V0034,Corrective,AC System,2597.83,37.1,Completed,2026-02-22
+M001371,2025-09-25,V0008,Corrective,AC System,4175.17,21.7,Completed,2025-12-07
+M002087,2025-09-25,V0222,Tires,Tire Replacement,1652.04,4.6,Completed,2026-01-14
+M002114,2025-09-25,V0094,Tires,Tire Replacement,628.7,9.0,Completed,2026-01-21
+M002370,2025-09-25,V0302,Corrective,Electrical,7915.92,38.5,Completed,2026-03-07
+M000180,2025-09-26,V0261,Corrective,Engine,7830.85,7.1,Completed,2026-03-09
+M000301,2025-09-26,V0173,Corrective,Electrical,2120.57,3.5,Completed,2026-03-10
+M000614,2025-09-26,V0124,Corrective,Engine,6068.42,65.9,Completed,2026-03-17
+M000975,2025-09-26,V0044,Tires,Tire Replacement,339.92,9.4,Completed,2025-12-22
+M001660,2025-09-26,V0124,Preventive,Scheduled Service,497.7,6.8,Completed,2026-02-08
+M002050,2025-09-26,V0139,Tires,Tire Replacement,1426.4,9.9,Completed,2025-12-13
+M000584,2025-09-27,V0291,Corrective,Engine,3482.7,42.5,Completed,2025-12-02
+M000345,2025-09-28,V0234,Corrective,Electrical,2529.93,36.5,Completed,2026-02-19
+M001662,2025-09-28,V0157,Corrective,Electrical,7854.38,34.8,Completed,2026-03-26
+M000353,2025-09-29,V0195,Tires,Tire Replacement,1335.69,1.8,Completed,2026-02-09
+M000405,2025-09-29,V0175,Inspection,Periodic Inspection,1378.16,7.7,Completed,2026-02-02
+M001415,2025-09-29,V0160,Preventive,Scheduled Service,500.76,3.5,Completed,2025-12-20
+M001786,2025-09-29,V0082,Corrective,Engine,6288.8,40.3,Completed,2025-12-04
+M002052,2025-09-29,V0274,Corrective,AC System,8923.6,9.1,Completed,2026-02-14
+M002324,2025-09-29,V0155,Corrective,AC System,1752.08,46.7,Completed,2025-12-21
+M000943,2025-09-30,V0038,Preventive,Scheduled Service,411.27,3.8,Completed,2025-12-11
+M001512,2025-09-30,V0050,Corrective,AC System,9012.46,3.9,Completed,2025-12-01
+M000333,2025-10-01,V0233,Preventive,Scheduled Service,689.04,3.7,Completed,2026-01-13
+M000358,2025-10-02,V0293,Inspection,Periodic Inspection,613.14,5.1,Completed,2026-02-04
+M000466,2025-10-02,V0144,Corrective,Engine,9156.12,17.1,Completed,2026-02-22
+M000952,2025-10-02,V0040,Corrective,AC System,8452.94,37.2,Completed,2025-12-21
+M000074,2025-10-03,V0138,Corrective,Electrical,4743.98,41.4,Completed,2025-12-27
+M000202,2025-10-03,V0223,Tires,Tire Replacement,881.53,8.1,Completed,2026-01-03
+M000042,2025-10-04,V0144,Corrective,Brakes,2287.44,45.6,Completed,2026-03-09
+M000243,2025-10-04,V0152,Preventive,Scheduled Service,1716.64,1.5,Completed,2026-02-05
+M000764,2025-10-04,V0116,Corrective,Brakes,3313.44,13.1,Completed,2026-02-03
+M000908,2025-10-04,V0194,Corrective,AC System,1046.78,11.7,Completed,2026-03-26
+M000189,2025-10-05,V0026,Preventive,Oil & Filters,1879.96,3.7,Completed,2026-01-09
+M001424,2025-10-05,V0193,Tires,Tire Replacement,267.59,9.5,Completed,2026-04-03
+M001793,2025-10-05,V0028,Corrective,Engine,1603.99,51.2,Completed,2026-01-21
+M001847,2025-10-06,V0164,Tires,Tire Replacement,1256.62,1.6,Completed,2026-02-15
+M002269,2025-10-06,V0056,Corrective,Brakes,5668.57,58.1,Completed,2026-02-11
+M000816,2025-10-07,V0187,Corrective,Engine,8270.21,13.0,Completed,2026-01-27
+M002178,2025-10-07,V0294,Corrective,Engine,1570.25,6.3,Completed,2026-01-31
+M000480,2025-10-08,V0304,Corrective,Brakes,6496.24,32.4,Completed,2026-01-05
+M001669,2025-10-08,V0096,Tires,Tire Replacement,1083.21,2.6,Completed,2025-12-16
+M001857,2025-10-08,V0208,Tires,Tire Replacement,872.19,8.4,Completed,2026-02-16
+M001956,2025-10-08,V0131,Inspection,Periodic Inspection,1440.78,9.3,Completed,2025-12-14
+M002240,2025-10-08,V0054,Corrective,AC System,8416.94,71.6,Completed,2026-02-25
+M000263,2025-10-09,V0236,Corrective,Electrical,8692.87,40.4,Completed,2026-01-28
+M000536,2025-10-09,V0058,Tires,Tire Replacement,1282.93,1.4,Completed,2026-01-11
+M000031,2025-10-10,V0085,Corrective,AC System,9462.26,61.5,Completed,2026-01-16
+M000945,2025-10-10,V0012,Preventive,Oil & Filters,1049.05,8.7,Completed,2026-01-20
+M000946,2025-10-10,V0082,Tires,Tire Replacement,1698.61,6.6,Completed,2026-02-06
+M001453,2025-10-10,V0278,Corrective,AC System,5253.31,52.5,Completed,2026-03-10
+M002055,2025-10-10,V0102,Tires,Tire Replacement,802.31,9.7,Completed,2026-04-03
+M002332,2025-10-10,V0312,Corrective,Electrical,1082.78,45.2,Completed,2026-03-04
+M001316,2025-10-11,V0190,Tires,Tire Replacement,1924.36,7.8,Completed,2025-12-22
+M000422,2025-10-12,V0201,Corrective,Engine,2111.67,37.7,In Progress,2026-03-01
+M000654,2025-10-12,V0093,Corrective,Engine,2902.84,23.1,Completed,2026-03-18
+M002395,2025-10-12,V0281,Corrective,AC System,5517.59,51.6,Completed,2025-12-15
+M000009,2025-10-13,V0043,Corrective,Brakes,1956.32,16.5,Completed,2026-03-20
+M000534,2025-10-13,V0054,Corrective,Brakes,2346.17,51.3,Completed,2026-04-09
+M001807,2025-10-13,V0179,Preventive,Scheduled Service,1497.21,1.3,Completed,2026-03-20
+M002371,2025-10-13,V0082,Corrective,Electrical,1945.5,5.0,In Progress,2026-03-29
+M000331,2025-10-14,V0130,Corrective,AC System,5924.42,30.7,Completed,2026-02-18
+M001199,2025-10-14,V0294,Corrective,AC System,3416.7,32.3,Completed,2026-01-18
+M001799,2025-10-14,V0098,Corrective,Brakes,2636.86,42.6,Completed,2026-01-10
+M000599,2025-10-15,V0133,Corrective,Engine,1643.73,20.9,Completed,2026-01-13
+M000758,2025-10-15,V0204,Tires,Tire Replacement,555.38,9.0,Completed,2025-12-30
+M001235,2025-10-15,V0301,Corrective,Engine,3180.37,55.2,Completed,2026-01-30
+M002224,2025-10-15,V0311,Inspection,Periodic Inspection,546.4,8.8,Completed,2026-03-18
+M002321,2025-10-15,V0097,Corrective,Engine,539.36,63.2,Completed,2026-01-12
+M002322,2025-10-15,V0147,Preventive,Scheduled Service,391.9,8.7,Completed,2026-03-19
+M000453,2025-10-16,V0003,Corrective,Engine,1827.09,59.0,Completed,2025-12-22
+M000692,2025-10-16,V0306,Preventive,Scheduled Service,944.65,6.9,Completed,2026-01-06
+M001638,2025-10-16,V0285,Corrective,Brakes,4084.21,16.5,Completed,2026-01-31
+M002355,2025-10-16,V0188,Preventive,Oil & Filters,1789.98,6.4,Completed,2026-03-28
+M000694,2025-10-17,V0236,Tires,Tire Replacement,1410.93,7.3,Completed,2026-02-18
+M000713,2025-10-17,V0194,Tires,Tire Replacement,1555.88,1.4,Completed,2026-04-02
+M001591,2025-10-17,V0316,Tires,Tire Replacement,823.01,2.0,In Progress,2026-02-06
+M002004,2025-10-18,V0241,Inspection,Periodic Inspection,2014.95,2.7,Completed,2026-04-12
+M002247,2025-10-18,V0265,Corrective,AC System,8875.18,55.2,In Progress,2026-02-23
+M000804,2025-10-19,V0276,Tires,Tire Replacement,1697.23,2.2,Completed,2026-02-26
+M001288,2025-10-19,V0238,Corrective,Electrical,8536.79,55.9,Completed,2026-03-30
+M001846,2025-10-19,V0241,Preventive,Oil & Filters,1887.9,1.6,Completed,2026-03-29
+M002270,2025-10-19,V0195,Tires,Tire Replacement,537.11,1.9,Completed,2026-02-04
+M000383,2025-10-20,V0187,Inspection,Periodic Inspection,1815.36,2.5,Completed,2026-01-25
+M000828,2025-10-20,V0174,Corrective,Engine,5355.26,54.2,Completed,2025-12-30
+M001059,2025-10-20,V0078,Corrective,Electrical,2739.81,36.7,Completed,2026-04-17
+M002030,2025-10-20,V0128,Inspection,Periodic Inspection,1098.98,5.3,Completed,2026-02-07
+M000326,2025-10-21,V0009,Corrective,Electrical,2195.01,54.5,Completed,2026-01-14
+M000482,2025-10-21,V0264,Corrective,Electrical,277.4,23.5,Completed,2026-03-19
+M000593,2025-10-21,V0201,Corrective,Electrical,770.22,34.3,In Progress,2025-12-23
+M002139,2025-10-21,V0081,Inspection,Periodic Inspection,1195.44,8.6,Completed,2026-03-30
+M000057,2025-10-22,V0290,Corrective,Brakes,8722.75,52.0,Completed,2026-02-16
+M000582,2025-10-22,V0220,Corrective,Engine,1715.48,61.3,Completed,2026-02-16
+M001196,2025-10-22,V0260,Corrective,Electrical,7036.66,69.7,Completed,2026-02-07
+M000200,2025-10-23,V0270,Corrective,Electrical,5144.99,41.9,Completed,2026-03-03
+M002202,2025-10-23,V0103,Corrective,Engine,497.5,12.5,Completed,2026-03-24
+M002146,2025-10-24,V0010,Preventive,Oil & Filters,1820.69,2.3,Completed,2026-01-24
+M002177,2025-10-25,V0215,Corrective,Engine,1753.89,66.7,Completed,2026-03-15
+M000157,2025-10-26,V0143,Corrective,Electrical,4218.63,42.5,Completed,2026-01-31
+M002057,2025-10-26,V0230,Corrective,Brakes,8133.34,37.8,Completed,2026-02-10
+M000364,2025-10-27,V0102,Inspection,Periodic Inspection,1774.67,7.2,Completed,2026-03-03
+M000368,2025-10-27,V0242,Corrective,Brakes,6819.67,49.1,Completed,2026-04-03
+M001070,2025-10-27,V0106,Corrective,AC System,8672.84,8.4,Completed,2026-01-16
+M001278,2025-10-27,V0107,Tires,Tire Replacement,2073.14,4.3,Completed,2026-01-16
+M000311,2025-10-28,V0178,Tires,Tire Replacement,977.3,1.6,Completed,2026-03-15
+M000461,2025-10-28,V0288,Corrective,Electrical,736.82,41.3,Completed,2026-03-05
+M002126,2025-10-28,V0083,Preventive,Oil & Filters,1820.18,5.4,Completed,2026-03-20
+M000808,2025-10-29,V0098,Tires,Tire Replacement,386.06,8.4,Completed,2026-03-04
+M000256,2025-10-30,V0184,Corrective,Engine,5090.38,46.4,Completed,2026-02-08
+M000408,2025-10-30,V0282,Corrective,Electrical,8069.94,56.7,Completed,2025-12-29
+M000791,2025-11-01,V0264,Inspection,Periodic Inspection,1015.56,2.2,Completed,2026-01-20
+M000181,2025-11-02,V0160,Corrective,Electrical,4992.69,53.0,Completed,2026-03-23
+M000965,2025-11-02,V0239,Corrective,Engine,933.17,65.6,Completed,2026-03-21
+M000835,2025-11-03,V0231,Corrective,AC System,7562.48,47.3,Completed,2026-04-17
+M001068,2025-11-03,V0017,Inspection,Periodic Inspection,1831.7,2.4,Completed,2026-04-05
+M001166,2025-11-03,V0073,Corrective,Brakes,4068.03,39.0,Completed,2026-03-23
+M002025,2025-11-03,V0188,Tires,Tire Replacement,480.9,4.7,Completed,2026-01-15
+M002080,2025-11-03,V0107,Preventive,Oil & Filters,1687.02,4.9,Completed,2026-03-12
+M002338,2025-11-03,V0094,Inspection,Periodic Inspection,474.83,7.6,Completed,2026-01-02
+M000373,2025-11-04,V0316,Inspection,Periodic Inspection,1950.87,7.8,Completed,2026-01-27
+M000715,2025-11-04,V0164,Corrective,AC System,4696.75,22.3,Completed,2026-04-23
+M000921,2025-11-04,V0134,Preventive,Oil & Filters,184.73,9.3,Completed,2026-04-17
+M001171,2025-11-04,V0177,Preventive,Scheduled Service,249.74,2.6,Completed,2026-03-20
+M000646,2025-11-05,V0245,Inspection,Periodic Inspection,796.58,3.1,Completed,2026-03-07
+M001353,2025-11-05,V0149,Inspection,Periodic Inspection,1328.17,9.5,Completed,2026-04-09
+M001849,2025-11-05,V0071,Corrective,Engine,9006.4,20.9,Completed,2026-01-18
+M000953,2025-11-06,V0063,Corrective,AC System,7650.11,24.1,Completed,2026-05-02
+M001004,2025-11-06,V0066,Corrective,Electrical,778.65,16.1,Completed,2026-02-10
+M001656,2025-11-07,V0080,Inspection,Periodic Inspection,2073.23,6.4,Completed,2026-01-28
+M002157,2025-11-07,V0135,Preventive,Oil & Filters,897.09,3.3,Completed,2026-02-11
+M000397,2025-11-08,V0245,Corrective,AC System,9357.82,53.1,Completed,2026-03-13
+M001650,2025-11-08,V0061,Corrective,AC System,5805.57,13.4,Completed,2026-03-24
+M001079,2025-11-09,V0104,Preventive,Oil & Filters,1537.12,4.7,Completed,2026-05-05
+M000401,2025-11-10,V0207,Corrective,Engine,2324.47,42.8,Completed,2026-02-16
+M000853,2025-11-10,V0266,Corrective,Brakes,883.36,49.8,Completed,2026-04-07
+M001003,2025-11-10,V0196,Corrective,Brakes,5949.31,62.1,Completed,2026-04-11
+M001124,2025-11-10,V0171,Corrective,Engine,8605.24,13.2,Completed,2026-04-28
+M001125,2025-11-10,V0172,Preventive,Scheduled Service,1031.86,8.2,Completed,2026-04-06
+M001531,2025-11-10,V0108,Corrective,Brakes,5293.76,18.3,Completed,2026-02-21
+M000845,2025-11-11,V0042,Corrective,AC System,7914.1,69.8,Completed,2026-02-23
+M000919,2025-11-11,V0303,Corrective,AC System,5050.25,64.2,Completed,2026-02-18
+M001045,2025-11-11,V0183,Preventive,Oil & Filters,1407.96,8.6,In Progress,2026-01-24
+M000731,2025-11-12,V0131,Corrective,Electrical,1754.34,48.5,Completed,2026-03-26
+M000751,2025-11-12,V0118,Tires,Tire Replacement,1217.72,1.2,Completed,2026-01-31
+M000790,2025-11-12,V0165,Corrective,Engine,5567.86,6.2,In Progress,2026-01-11
+M001410,2025-11-12,V0319,Corrective,Brakes,8551.24,36.1,Completed,2026-04-04
+M001803,2025-11-12,V0307,Preventive,Oil & Filters,578.84,4.6,Completed,2026-03-05
+M000389,2025-11-13,V0226,Corrective,AC System,3650.64,52.4,Completed,2026-05-04
+M000726,2025-11-13,V0103,Corrective,Brakes,4507.12,14.7,Completed,2026-04-19
+M002072,2025-11-13,V0210,Inspection,Periodic Inspection,615.72,5.7,Completed,2026-04-01
+M001861,2025-11-14,V0171,Preventive,Oil & Filters,266.91,9.6,Completed,2026-01-13
+M000414,2025-11-16,V0056,Corrective,Electrical,1984.79,20.9,Completed,2026-03-21
+M001326,2025-11-16,V0176,Preventive,Oil & Filters,1922.44,3.6,Completed,2026-01-27
+M001359,2025-11-16,V0057,Corrective,Electrical,1187.27,52.9,Completed,2026-01-16
+M001525,2025-11-16,V0059,Inspection,Periodic Inspection,2054.06,3.1,Completed,2026-04-02
+M001602,2025-11-16,V0030,Corrective,Brakes,7749.87,45.9,Completed,2026-01-19
+M000203,2025-11-17,V0087,Preventive,Scheduled Service,313.3,3.7,Completed,2026-02-24
+M001040,2025-11-17,V0019,Tires,Tire Replacement,1318.29,6.0,Completed,2026-05-03
+M002005,2025-11-17,V0183,Tires,Tire Replacement,1418.03,6.9,Completed,2026-04-13
+M002262,2025-11-17,V0191,Corrective,Brakes,3522.65,66.7,Completed,2026-03-09
+M000044,2025-11-18,V0010,Corrective,Electrical,6047.32,49.9,Completed,2026-03-07
+M000196,2025-11-18,V0096,Inspection,Periodic Inspection,1294.7,4.5,Completed,2026-01-27
+M000570,2025-11-18,V0286,Corrective,Engine,5190.05,17.2,Completed,2026-03-28
+M001105,2025-11-18,V0129,Inspection,Periodic Inspection,549.32,5.1,Completed,2026-02-02
+M000709,2025-11-19,V0140,Preventive,Scheduled Service,1357.01,4.5,Completed,2026-01-27
+M000774,2025-11-19,V0202,Corrective,Brakes,8934.71,26.5,Completed,2026-04-09
+M001139,2025-11-20,V0317,Corrective,Electrical,6509.2,5.8,Completed,2026-02-02
+M001582,2025-11-20,V0199,Inspection,Periodic Inspection,1465.53,4.9,Completed,2026-03-01
+M002298,2025-11-20,V0106,Corrective,Electrical,7217.77,26.0,In Progress,2026-04-25
+M002122,2025-11-22,V0037,Corrective,Engine,8312.28,37.7,Completed,2026-01-30
+M000273,2025-11-23,V0132,Preventive,Scheduled Service,339.2,9.9,Completed,2026-01-29
+M000532,2025-11-23,V0121,Tires,Tire Replacement,543.18,9.2,Completed,2026-04-25
+M001290,2025-11-23,V0039,Preventive,Oil & Filters,804.82,3.3,Completed,2026-02-04
+M001930,2025-11-23,V0084,Tires,Tire Replacement,617.27,8.9,In Progress,2026-02-28
+M001190,2025-11-24,V0219,Corrective,Brakes,1743.21,8.9,Completed,2026-04-04
+M001753,2025-11-24,V0234,Corrective,Engine,1973.53,32.9,Completed,2026-02-15
+M000207,2025-11-25,V0054,Preventive,Scheduled Service,244.14,7.1,Completed,2026-01-30
+M000348,2025-11-25,V0039,Corrective,Engine,4921.37,12.4,Completed,2026-05-15
+M000352,2025-11-25,V0233,Preventive,Scheduled Service,281.21,5.1,In Progress,2026-02-23
+M000517,2025-11-25,V0077,Tires,Tire Replacement,1303.08,9.0,Completed,2026-04-02
+M000833,2025-11-25,V0271,Preventive,Oil & Filters,2103.17,3.4,Completed,2026-03-30
+M002192,2025-11-25,V0165,Preventive,Scheduled Service,1829.9,8.8,Completed,2026-02-11
+M002300,2025-11-25,V0166,Corrective,Electrical,708.43,71.8,Completed,2026-03-19
+M000171,2025-11-26,V0132,Inspection,Periodic Inspection,1630.24,4.1,Completed,2026-04-25
+M000393,2025-11-26,V0304,Corrective,Engine,5833.17,5.7,Completed,2026-03-29
+M001075,2025-11-26,V0153,Corrective,AC System,5360.04,58.6,Completed,2026-03-23
+M001995,2025-11-26,V0020,Corrective,Brakes,5812.39,66.2,Completed,2026-01-27
+M002047,2025-11-26,V0223,Corrective,Brakes,3946.13,6.4,Completed,2026-03-05
+M002396,2025-11-26,V0307,Corrective,AC System,801.75,5.6,Completed,2026-05-19
+M001474,2025-11-27,V0006,Corrective,Engine,7602.29,35.3,Completed,2026-02-01
+M002292,2025-11-28,V0052,Corrective,Brakes,831.8,6.3,Completed,2026-03-05
+M001740,2025-11-29,V0253,Inspection,Periodic Inspection,2053.47,4.2,Completed,2026-03-15
+M001664,2025-11-30,V0315,Corrective,Electrical,6091.71,15.3,Completed,2026-02-21
+M002017,2025-11-30,V0056,Corrective,Electrical,6367.55,65.2,Completed,2026-02-10
+M000860,2025-12-01,V0130,Tires,Tire Replacement,602.99,4.0,Completed,2026-04-12
+M000894,2025-12-01,V0210,Corrective,Engine,9102.77,48.0,Completed,2026-04-16
+M001305,2025-12-01,V0305,Inspection,Periodic Inspection,244.0,2.1,Completed,2026-03-26
+M001472,2025-12-01,V0200,Corrective,AC System,2181.45,27.5,Completed,2026-05-21
+M001568,2025-12-01,V0214,Corrective,AC System,5277.65,65.7,In Progress,2026-05-30
+M001720,2025-12-01,V0189,Tires,Tire Replacement,1238.8,2.4,Completed,2026-05-23
+M001991,2025-12-01,V0069,Tires,Tire Replacement,406.34,9.6,Completed,2026-05-24
+M000493,2025-12-02,V0162,Corrective,AC System,3326.78,57.0,Completed,2026-03-09
+M000686,2025-12-02,V0207,Corrective,Electrical,7001.22,65.5,In Progress,2026-05-28
+M001825,2025-12-02,V0140,Preventive,Scheduled Service,316.55,1.9,Completed,2026-05-17
+M000168,2025-12-04,V0049,Corrective,Engine,8344.33,28.8,Completed,2026-05-14
+M000556,2025-12-04,V0216,Corrective,Brakes,2398.75,20.6,Completed,2026-02-27
+M000901,2025-12-04,V0214,Corrective,Engine,7473.91,25.9,Completed,2026-02-18
+M001860,2025-12-04,V0292,Corrective,Brakes,8296.77,46.2,Completed,2026-05-14
+M002268,2025-12-04,V0179,Inspection,Periodic Inspection,461.55,4.6,Completed,2026-05-21
+M001076,2025-12-05,V0021,Corrective,Electrical,1990.72,11.0,Completed,2026-05-01
+M002212,2025-12-05,V0177,Inspection,Periodic Inspection,585.01,8.3,In Progress,2026-04-07
+M002376,2025-12-05,V0070,Preventive,Oil & Filters,1816.76,1.3,Completed,2026-04-04
+M000640,2025-12-06,V0169,Tires,Tire Replacement,1521.12,4.4,Completed,2026-04-30
+M000957,2025-12-06,V0040,Corrective,Engine,2599.39,42.6,Completed,2026-02-08
+M002331,2025-12-06,V0068,Preventive,Oil & Filters,932.03,5.0,Completed,2026-03-29
+M001173,2025-12-07,V0087,Corrective,Brakes,628.58,43.8,Completed,2026-04-19
+M002171,2025-12-07,V0238,Preventive,Scheduled Service,599.59,1.1,Completed,2026-04-11
+M002239,2025-12-07,V0080,Preventive,Oil & Filters,1855.12,6.1,Completed,2026-03-25
+M000185,2025-12-08,V0156,Preventive,Scheduled Service,1289.79,3.4,Completed,2026-02-13
+M001140,2025-12-08,V0222,Preventive,Scheduled Service,281.12,5.5,Completed,2026-02-13
+M001420,2025-12-09,V0257,Preventive,Scheduled Service,1152.52,5.3,Completed,2026-04-12
+M000440,2025-12-10,V0159,Corrective,Engine,6963.61,9.1,In Progress,2026-06-06
+M000907,2025-12-10,V0113,Corrective,AC System,2923.38,18.7,Completed,2026-04-24
+M000927,2025-12-10,V0224,Corrective,Electrical,714.41,35.5,Completed,2026-03-02
+M001259,2025-12-10,V0202,Tires,Tire Replacement,1795.29,1.3,Completed,2026-02-19
+M001299,2025-12-10,V0181,Corrective,Electrical,7685.26,44.2,Completed,2026-05-28
+M001469,2025-12-12,V0034,Preventive,Scheduled Service,815.39,2.1,Completed,2026-03-08
+M000327,2025-12-13,V0248,Inspection,Periodic Inspection,1734.99,7.7,Completed,2026-03-17
+M000543,2025-12-13,V0155,Corrective,Electrical,5083.89,17.5,Completed,2026-04-14
+M001451,2025-12-13,V0233,Preventive,Oil & Filters,1951.84,9.0,Completed,2026-03-19
+M001683,2025-12-13,V0185,Corrective,AC System,1825.24,44.0,Completed,2026-04-23
+M001969,2025-12-13,V0312,Tires,Tire Replacement,309.97,1.5,Completed,2026-05-10
+M000054,2025-12-14,V0131,Corrective,AC System,7831.45,65.5,Completed,2026-03-13
+M000252,2025-12-14,V0175,Inspection,Periodic Inspection,535.14,2.8,Completed,2026-05-02
+M000628,2025-12-14,V0077,Preventive,Scheduled Service,1141.85,3.3,Completed,2026-04-02
+M001523,2025-12-14,V0261,Tires,Tire Replacement,1288.82,3.0,Completed,2026-05-22
+M001675,2025-12-14,V0134,Corrective,AC System,1951.53,26.0,Completed,2026-02-19
+M001774,2025-12-14,V0025,Inspection,Periodic Inspection,799.04,1.2,Completed,2026-05-14
+M002130,2025-12-14,V0227,Corrective,Brakes,5980.59,18.6,Completed,2026-02-19
+M000704,2025-12-15,V0221,Corrective,AC System,813.23,49.7,In Progress,2026-03-05
+M000729,2025-12-15,V0049,Corrective,Engine,7819.95,2.1,Completed,2026-05-01
+M000770,2025-12-16,V0006,Tires,Tire Replacement,1682.42,3.3,Completed,2026-05-08
+M001186,2025-12-16,V0161,Tires,Tire Replacement,296.36,3.1,Completed,2026-03-26
+M001842,2025-12-16,V0148,Corrective,Brakes,1841.17,28.5,Completed,2026-04-01
+M001281,2025-12-17,V0291,Preventive,Scheduled Service,1785.37,2.8,Completed,2026-04-11
+M001904,2025-12-17,V0027,Corrective,AC System,8289.76,9.1,Completed,2026-05-10
+M000012,2025-12-18,V0219,Tires,Tire Replacement,234.33,3.5,Completed,2026-04-10
+M000080,2025-12-18,V0053,Tires,Tire Replacement,1510.81,4.5,In Progress,2026-05-08
+M000744,2025-12-18,V0097,Corrective,Brakes,9442.6,19.4,Completed,2026-03-27
+M001161,2025-12-18,V0138,Preventive,Scheduled Service,481.29,9.7,Completed,2026-05-26
+M000736,2025-12-19,V0250,Tires,Tire Replacement,191.12,3.4,Completed,2026-06-12
+M002074,2025-12-19,V0276,Corrective,Electrical,4591.86,59.0,Completed,2026-05-18
+M000177,2025-12-20,V0056,Tires,Tire Replacement,1064.58,6.2,Completed,2026-04-03
+M000360,2025-12-20,V0278,Tires,Tire Replacement,1550.35,6.0,Completed,2026-04-08
+M001620,2025-12-20,V0124,Corrective,AC System,1676.26,19.0,Completed,2026-03-26
+M000260,2025-12-21,V0009,Preventive,Scheduled Service,1276.53,7.0,Completed,2026-05-25
+M000366,2025-12-21,V0009,Corrective,Engine,8883.25,29.0,Completed,2026-03-19
+M001722,2025-12-21,V0220,Preventive,Oil & Filters,644.08,8.2,Completed,2026-04-11
+M002323,2025-12-21,V0081,Corrective,AC System,9002.39,2.4,Completed,2026-03-10
+M000098,2025-12-22,V0151,Preventive,Scheduled Service,1321.45,8.9,Completed,2026-06-05
+M000232,2025-12-22,V0027,Corrective,Brakes,9358.1,21.7,Completed,2026-05-13
+M001584,2025-12-22,V0051,Tires,Tire Replacement,449.73,2.1,Completed,2026-06-15
+M000524,2025-12-23,V0085,Corrective,Electrical,5140.54,30.3,Completed,2026-03-25
+M000557,2025-12-23,V0101,Corrective,Engine,582.8,43.0,Completed,2026-02-28
+M000820,2025-12-23,V0188,Inspection,Periodic Inspection,1893.71,9.6,Completed,2026-06-16
+M001329,2025-12-23,V0101,Preventive,Scheduled Service,2162.8,4.4,Completed,2026-06-06
+M001709,2025-12-23,V0150,Inspection,Periodic Inspection,582.46,6.4,Completed,2026-06-13
+M002021,2025-12-23,V0252,Preventive,Oil & Filters,1273.52,4.9,Completed,2026-03-30
+M000771,2025-12-24,V0071,Corrective,Engine,8315.21,36.9,Completed,2026-02-24
+M001367,2025-12-24,V0025,Corrective,Electrical,8030.75,56.1,Completed,2026-04-30
+M001701,2025-12-24,V0018,Corrective,Brakes,1641.2,12.6,Completed,2026-02-28
+M000379,2025-12-25,V0244,Tires,Tire Replacement,231.11,3.0,Completed,2026-04-27
+M001006,2025-12-25,V0060,Preventive,Oil & Filters,1521.48,9.8,Completed,2026-03-02
+M001313,2025-12-25,V0174,Preventive,Oil & Filters,1332.86,3.8,Completed,2026-04-09
+M002112,2025-12-25,V0137,Inspection,Periodic Inspection,388.45,4.8,Completed,2026-03-31
+M002128,2025-12-25,V0067,Corrective,Electrical,4704.87,3.5,Completed,2026-04-21
+M002306,2025-12-25,V0026,Corrective,Electrical,7898.92,48.6,Completed,2026-04-29
+M000217,2025-12-26,V0022,Corrective,Electrical,1574.13,47.6,Completed,2026-04-18
+M001607,2025-12-26,V0068,Corrective,AC System,6149.01,45.6,Completed,2026-04-24
+M000302,2025-12-27,V0313,Inspection,Periodic Inspection,874.62,1.1,Completed,2026-04-10
+M000485,2025-12-27,V0276,Corrective,Brakes,7794.28,13.4,Completed,2026-03-09
+M000675,2025-12-27,V0108,Corrective,Brakes,8252.24,25.5,Completed,2026-05-26
+M000750,2025-12-27,V0288,Corrective,AC System,1884.39,62.5,Completed,2026-03-26
+M001762,2025-12-27,V0084,Corrective,Engine,9168.67,24.7,Completed,2026-05-27
+M002274,2025-12-27,V0025,Inspection,Periodic Inspection,690.07,6.9,Completed,2026-04-27
+M002390,2025-12-28,V0113,Corrective,Electrical,2414.62,29.3,Completed,2026-06-25
+M002183,2025-12-29,V0230,Corrective,AC System,7337.78,18.3,Completed,2026-05-17
+M000072,2025-12-30,V0108,Inspection,Periodic Inspection,1713.69,2.4,Completed,2026-04-16
+M001188,2025-12-30,V0289,Inspection,Periodic Inspection,1356.48,5.5,Completed,2026-05-11
+M001577,2025-12-30,V0218,Corrective,Electrical,5134.5,37.2,Completed,2026-04-12
+M001767,2025-12-30,V0148,Preventive,Oil & Filters,1313.6,4.2,Completed,2026-04-05
+M002199,2025-12-30,V0061,Corrective,Brakes,8355.11,58.3,Completed,2026-05-03
+M001426,2025-12-31,V0060,Inspection,Periodic Inspection,1062.5,2.7,Completed,2026-06-22
+M001540,2025-12-31,V0242,Preventive,Scheduled Service,210.6,6.6,Completed,2026-05-19
+M000472,2026-01-01,V0082,Inspection,Periodic Inspection,1771.75,1.3,Completed,2026-05-02
+M000703,2026-01-01,V0077,Corrective,AC System,1720.13,51.8,Completed,2026-03-18
+M000018,2026-01-02,V0245,Corrective,AC System,5720.6,29.9,Completed,2026-06-03
+M000093,2026-01-02,V0053,Inspection,Periodic Inspection,528.52,7.8,Completed,2026-03-29
+M001619,2026-01-02,V0220,Corrective,AC System,5190.58,10.1,Completed,2026-05-05
+M002036,2026-01-02,V0175,Tires,Tire Replacement,773.13,6.8,Completed,2026-04-16
+M000156,2026-01-03,V0262,Corrective,AC System,1418.75,47.9,Completed,2026-03-05
+M001224,2026-01-03,V0281,Inspection,Periodic Inspection,730.94,10.0,Completed,2026-03-05
+M002079,2026-01-03,V0293,Inspection,Periodic Inspection,1257.42,8.7,Completed,2026-04-23
+M000538,2026-01-05,V0216,Corrective,Electrical,3057.64,9.3,Completed,2026-04-18
+M000272,2026-01-06,V0259,Corrective,Electrical,2251.66,37.9,Completed,2026-04-23
+M001580,2026-01-06,V0066,Preventive,Scheduled Service,2197.94,9.3,Completed,2026-04-02
+M002251,2026-01-07,V0110,Inspection,Periodic Inspection,740.05,1.2,Completed,2026-05-17
+M000609,2026-01-08,V0163,Corrective,AC System,2537.07,9.3,Completed,2026-05-24
+M001193,2026-01-08,V0206,Preventive,Oil & Filters,1779.65,5.3,Completed,2026-05-28
+M001490,2026-01-08,V0315,Inspection,Periodic Inspection,1916.95,2.7,Completed,2026-03-27
+M001499,2026-01-08,V0287,Corrective,Engine,2955.13,25.9,Completed,2026-04-09
+M001751,2026-01-08,V0152,Corrective,Engine,8496.66,32.3,Completed,2026-05-11
+M000259,2026-01-09,V0077,Corrective,AC System,4286.67,55.7,Completed,2026-05-06
+M000895,2026-01-09,V0310,Corrective,Brakes,1404.12,42.5,Completed,2026-03-28
+M001738,2026-01-09,V0033,Corrective,AC System,8765.65,10.2,Completed,2026-05-09
+M001848,2026-01-09,V0243,Preventive,Oil & Filters,1225.18,1.1,Completed,2026-03-23
+M002166,2026-01-09,V0031,Preventive,Scheduled Service,934.2,7.7,Completed,2026-06-10
+M000307,2026-01-10,V0206,Preventive,Oil & Filters,365.93,8.9,Completed,2026-06-27
+M000442,2026-01-10,V0082,Tires,Tire Replacement,194.92,9.2,Completed,2026-06-21
+M000608,2026-01-10,V0069,Inspection,Periodic Inspection,636.06,3.1,Completed,2026-07-01
+M001875,2026-01-10,V0313,Preventive,Scheduled Service,1166.59,1.3,Completed,2026-07-04
+M002043,2026-01-10,V0179,Preventive,Oil & Filters,450.08,7.9,Completed,2026-03-31
+M001505,2026-01-11,V0306,Inspection,Periodic Inspection,450.37,5.2,Completed,2026-05-27
+M001994,2026-01-11,V0317,Corrective,Engine,5626.36,23.8,Completed,2026-07-06
+M000384,2026-01-12,V0050,Corrective,Engine,6011.6,58.3,Completed,2026-05-19
+M000489,2026-01-12,V0159,Preventive,Scheduled Service,1772.26,6.0,Completed,2026-07-11
+M000721,2026-01-12,V0285,Corrective,Brakes,5996.01,18.6,Completed,2026-05-16
+M001518,2026-01-12,V0031,Inspection,Periodic Inspection,1632.84,7.5,Completed,2026-06-09
+M001950,2026-01-13,V0266,Corrective,Brakes,2643.72,47.0,Completed,2026-05-30
+M002049,2026-01-13,V0225,Preventive,Scheduled Service,885.51,3.1,Completed,2026-05-30
+M000268,2026-01-14,V0190,Corrective,Electrical,6628.83,41.5,Completed,2026-07-02
+M001686,2026-01-14,V0052,Preventive,Oil & Filters,338.99,5.9,Completed,2026-06-11
+M000409,2026-01-15,V0112,Corrective,Brakes,7845.67,64.4,Completed,2026-05-28
+M000410,2026-01-15,V0045,Corrective,Electrical,3563.95,36.1,Completed,2026-07-08
+M000649,2026-01-15,V0149,Corrective,Brakes,5569.14,36.1,Completed,2026-05-27
+M002364,2026-01-15,V0282,Preventive,Oil & Filters,1821.38,7.6,Completed,2026-05-30
+M001504,2026-01-16,V0159,Tires,Tire Replacement,1716.18,4.5,Completed,2026-05-18
+M000846,2026-01-17,V0087,Preventive,Scheduled Service,1510.64,8.6,Completed,2026-07-03
+M000996,2026-01-17,V0191,Corrective,AC System,6689.45,58.3,Completed,2026-06-29
+M001336,2026-01-17,V0138,Preventive,Oil & Filters,1983.04,8.4,Completed,2026-03-24
+M001632,2026-01-17,V0113,Inspection,Periodic Inspection,960.99,2.2,Completed,2026-06-29
+M002392,2026-01-17,V0082,Preventive,Scheduled Service,584.39,6.2,Completed,2026-05-03
+M000797,2026-01-18,V0063,Inspection,Periodic Inspection,648.44,7.2,Completed,2026-05-14
+M001783,2026-01-18,V0169,Preventive,Scheduled Service,1161.27,4.7,Completed,2026-06-15
+M000030,2026-01-19,V0023,Corrective,AC System,1269.05,69.9,Completed,2026-06-15
+M001736,2026-01-19,V0030,Corrective,Brakes,3686.46,52.0,Completed,2026-03-26
+M001758,2026-01-19,V0283,Inspection,Periodic Inspection,844.75,8.9,Completed,2026-06-02
+M000117,2026-01-20,V0007,Corrective,Brakes,1401.1,25.2,Completed,2026-03-24
+M000571,2026-01-20,V0094,Corrective,Electrical,3781.93,2.5,Completed,2026-07-02
+M000906,2026-01-20,V0146,Corrective,Electrical,3215.53,42.8,Completed,2026-07-10
+M001665,2026-01-20,V0053,Corrective,Brakes,9063.09,57.2,Completed,2026-06-07
+M001346,2026-01-21,V0086,Preventive,Oil & Filters,1217.83,5.5,Completed,2026-05-25
+M001854,2026-01-21,V0057,Inspection,Periodic Inspection,1009.17,8.5,Completed,2026-04-01
+M001865,2026-01-21,V0012,Inspection,Periodic Inspection,517.96,4.7,Completed,2026-04-17
+M000876,2026-01-22,V0097,Inspection,Periodic Inspection,1890.32,4.0,Completed,2026-05-29
+M000984,2026-01-22,V0187,Preventive,Oil & Filters,1706.6,4.2,Completed,2026-07-05
+M001191,2026-01-22,V0016,Corrective,Electrical,4122.18,5.6,In Progress,2026-04-24
+M001452,2026-01-22,V0192,Corrective,Brakes,4850.82,69.6,Completed,2026-03-28
+M001685,2026-01-22,V0068,Corrective,AC System,5848.63,67.0,Completed,2026-06-29
+M001743,2026-01-24,V0145,Corrective,Brakes,9331.88,17.0,Completed,2026-04-22
+M002063,2026-01-24,V0102,Corrective,AC System,9161.18,50.6,Completed,2026-07-11
+M000214,2026-01-25,V0065,Inspection,Periodic Inspection,399.16,6.4,Completed,2026-07-05
+M001130,2026-01-25,V0146,Corrective,AC System,6961.1,6.2,Completed,2026-06-08
+M001311,2026-01-25,V0008,Corrective,Brakes,5184.8,9.0,In Progress,2026-07-23
+M001082,2026-01-26,V0262,Corrective,Engine,3250.33,39.1,Completed,2026-05-03
+M001286,2026-01-26,V0254,Tires,Tire Replacement,313.07,6.4,Completed,2026-04-16
+M001503,2026-01-26,V0222,Corrective,Brakes,5474.61,48.2,Completed,2026-05-19
+M000918,2026-01-27,V0170,Preventive,Oil & Filters,409.37,9.5,Completed,2026-06-10
+M001405,2026-01-27,V0180,Corrective,Electrical,759.57,70.2,Completed,2026-07-10
+M000077,2026-01-28,V0098,Preventive,Oil & Filters,797.31,7.6,Completed,2026-07-07
+M000269,2026-01-28,V0098,Corrective,Engine,421.24,48.4,Completed,2026-04-22
+M000629,2026-01-28,V0045,Tires,Tire Replacement,1510.73,8.3,Completed,2026-04-20
+M001255,2026-01-28,V0075,Corrective,Electrical,1947.55,47.2,Completed,2026-05-02
+M002225,2026-01-28,V0201,Preventive,Oil & Filters,1529.57,7.5,Completed,2026-07-17
+M001303,2026-01-29,V0151,Corrective,Electrical,4373.39,15.1,Completed,2026-07-27
+M000425,2026-01-30,V0005,Tires,Tire Replacement,691.04,6.9,Completed,2026-05-01
+M001443,2026-01-30,V0150,Corrective,Brakes,8418.68,38.7,Completed,2026-04-03
+M001667,2026-01-30,V0278,Corrective,AC System,8101.23,71.6,Completed,2026-06-14
+M002084,2026-01-30,V0049,Corrective,Engine,2957.39,45.3,Completed,2026-05-16
+M001133,2026-01-31,V0106,Preventive,Oil & Filters,1618.09,7.0,Completed,2026-04-10
+M000699,2026-02-01,V0003,Corrective,Engine,682.48,7.6,Completed,2026-07-23
+M000903,2026-02-01,V0041,Preventive,Scheduled Service,200.67,9.1,Completed,2026-07-15
+M001832,2026-02-01,V0015,Corrective,Brakes,967.63,50.0,Completed,2026-04-13
+M000471,2026-02-02,V0085,Corrective,AC System,5248.66,36.2,Completed,2026-05-27
+M001185,2026-02-02,V0256,Preventive,Scheduled Service,1394.35,3.2,Completed,2026-05-03
+M001748,2026-02-02,V0166,Corrective,AC System,2707.42,65.3,Completed,2026-05-13
+M002226,2026-02-02,V0232,Inspection,Periodic Inspection,495.74,2.7,Completed,2026-04-18
+M002248,2026-02-02,V0226,Preventive,Oil & Filters,276.78,2.9,Completed,2026-07-17
+M000875,2026-02-03,V0109,Corrective,Electrical,4088.0,4.8,Completed,2026-05-07
+M002088,2026-02-03,V0159,Corrective,Engine,8003.54,42.1,Completed,2026-07-14
+M002190,2026-02-03,V0310,Corrective,Brakes,6643.01,45.2,Completed,2026-06-13
+M002386,2026-02-03,V0112,Corrective,Brakes,2028.12,14.3,Completed,2026-07-14
+M000716,2026-02-04,V0093,Preventive,Scheduled Service,1554.24,9.5,Completed,2026-07-05
+M000505,2026-02-05,V0214,Preventive,Oil & Filters,1387.69,9.8,In Progress,2026-06-22
+M000531,2026-02-05,V0159,Inspection,Periodic Inspection,1246.27,3.2,Completed,2026-05-02
+M001654,2026-02-05,V0309,Corrective,Engine,1230.73,25.9,Completed,2026-05-12
+M001921,2026-02-05,V0048,Corrective,Engine,4597.75,6.8,Completed,2026-05-12
+M000008,2026-02-06,V0017,Inspection,Periodic Inspection,504.42,4.5,Completed,2026-07-18
+M000222,2026-02-06,V0129,Inspection,Periodic Inspection,1012.29,7.7,Completed,2026-06-02
+M000235,2026-02-06,V0006,Preventive,Scheduled Service,1307.39,7.5,Completed,2026-07-04
+M001061,2026-02-06,V0067,Corrective,Electrical,9392.14,64.3,Completed,2026-05-10
+M001550,2026-02-06,V0012,Tires,Tire Replacement,782.02,2.9,Completed,2026-06-12
+M001681,2026-02-06,V0086,Corrective,Engine,1994.65,67.6,Completed,2026-06-20
+M000279,2026-02-07,V0149,Preventive,Scheduled Service,308.66,2.1,Completed,2026-05-03
+M000852,2026-02-07,V0113,Corrective,Brakes,3534.77,18.9,Completed,2026-07-07
+M002180,2026-02-07,V0260,Corrective,Brakes,7374.29,52.6,Completed,2026-05-27
+M000321,2026-02-08,V0263,Corrective,Brakes,4805.73,36.8,Completed,2026-05-26
+M000481,2026-02-08,V0132,Preventive,Scheduled Service,725.63,5.2,Completed,2026-05-09
+M000740,2026-02-08,V0071,Preventive,Scheduled Service,358.18,1.5,Completed,2026-07-24
+M000695,2026-02-09,V0112,Preventive,Scheduled Service,227.31,6.0,Completed,2026-06-10
+M001356,2026-02-09,V0275,Inspection,Periodic Inspection,342.46,7.6,Completed,2026-06-02
+M000636,2026-02-10,V0114,Preventive,Scheduled Service,302.6,9.4,Completed,2026-07-09
+M000891,2026-02-10,V0118,Corrective,AC System,349.23,48.3,Completed,2026-07-08
+M000986,2026-02-10,V0102,Corrective,Engine,2851.37,13.8,Completed,2026-07-01
+M002046,2026-02-10,V0023,Preventive,Oil & Filters,1449.53,6.8,Completed,2026-07-07
+M000286,2026-02-12,V0072,Inspection,Periodic Inspection,281.63,2.0,Completed,2026-06-03
+M001515,2026-02-12,V0305,Inspection,Periodic Inspection,1962.01,7.1,Completed,2026-06-13
+M002351,2026-02-12,V0150,Inspection,Periodic Inspection,1462.69,3.6,Completed,2026-06-30
+M000639,2026-02-13,V0190,Corrective,AC System,1486.78,65.0,Completed,2026-08-06
+M001425,2026-02-13,V0112,Corrective,Brakes,8937.26,69.5,Completed,2026-05-07
+M001600,2026-02-13,V0132,Corrective,Engine,4589.44,25.8,Completed,2026-04-18
+M000341,2026-02-14,V0148,Corrective,Engine,8271.68,20.4,Completed,2026-04-24
+M000752,2026-02-14,V0174,Corrective,AC System,8729.78,42.7,Completed,2026-04-26
+M000847,2026-02-14,V0302,Inspection,Periodic Inspection,704.69,7.7,Completed,2026-07-07
+M000963,2026-02-14,V0320,Corrective,Engine,3657.19,25.3,Completed,2026-06-24
+M001809,2026-02-14,V0199,Inspection,Periodic Inspection,2106.85,3.9,Completed,2026-07-11
+M002172,2026-02-14,V0151,Inspection,Periodic Inspection,789.11,8.2,Completed,2026-05-29
+M000544,2026-02-15,V0070,Tires,Tire Replacement,1602.96,8.7,Completed,2026-07-09
+M001167,2026-02-15,V0041,Corrective,Engine,1224.21,41.0,Completed,2026-04-24
+M000441,2026-02-16,V0298,Corrective,Engine,7149.64,11.1,Completed,2026-05-19
+M001285,2026-02-16,V0173,Corrective,Electrical,5965.44,53.5,Completed,2026-07-09
+M001387,2026-02-16,V0278,Corrective,Brakes,4110.39,11.9,Completed,2026-05-17
+M002204,2026-02-16,V0049,Inspection,Periodic Inspection,830.48,1.3,Completed,2026-08-10
+M001008,2026-02-17,V0006,Preventive,Oil & Filters,1325.46,3.2,Completed,2026-06-17
+M002045,2026-02-17,V0292,Tires,Tire Replacement,2141.29,6.6,Completed,2026-05-12
+M002195,2026-02-17,V0170,Corrective,AC System,5305.74,32.3,Completed,2026-04-29
+M000293,2026-02-18,V0167,Corrective,Brakes,6799.65,12.5,Completed,2026-04-27
+M000664,2026-02-18,V0232,Tires,Tire Replacement,987.32,6.7,Completed,2026-07-27
+M001162,2026-02-18,V0298,Corrective,AC System,5675.99,58.6,In Progress,2026-07-11
+M001613,2026-02-18,V0280,Inspection,Periodic Inspection,426.85,4.1,Completed,2026-04-26
+M000944,2026-02-19,V0167,Corrective,AC System,9358.37,44.5,Completed,2026-06-17
+M000583,2026-02-20,V0208,Corrective,AC System,4653.68,62.4,Completed,2026-06-28
+M000738,2026-02-20,V0129,Inspection,Periodic Inspection,1247.24,2.0,Completed,2026-06-16
+M002040,2026-02-20,V0055,Preventive,Oil & Filters,1092.13,6.7,Completed,2026-04-22
+M000688,2026-02-21,V0043,Corrective,Engine,6988.4,50.5,Completed,2026-06-14
+M002065,2026-02-21,V0201,Corrective,Engine,1456.96,50.7,Completed,2026-08-08
+M000075,2026-02-22,V0089,Corrective,AC System,7148.63,13.7,Completed,2026-06-18
+M000083,2026-02-22,V0054,Preventive,Scheduled Service,2173.92,6.8,Completed,2026-05-26
+M000395,2026-02-22,V0201,Preventive,Oil & Filters,1591.23,3.6,Completed,2026-07-24
+M000314,2026-02-23,V0061,Preventive,Scheduled Service,1853.82,8.3,Completed,2026-05-13
+M000382,2026-02-23,V0264,Inspection,Periodic Inspection,836.94,4.5,Completed,2026-06-07
+M001242,2026-02-23,V0218,Corrective,Brakes,8811.18,51.4,Completed,2026-06-02
+M001529,2026-02-23,V0189,Corrective,Engine,429.33,36.7,Completed,2026-04-28
+M001911,2026-02-23,V0040,Inspection,Periodic Inspection,736.32,3.7,Completed,2026-08-05
+M002315,2026-02-23,V0208,Corrective,Engine,3431.44,18.7,Completed,2026-06-11
+M000033,2026-02-24,V0060,Corrective,Engine,3668.56,46.6,Completed,2026-05-19
+M000257,2026-02-24,V0096,Tires,Tire Replacement,839.97,1.3,Completed,2026-07-19
+M000539,2026-02-24,V0230,Tires,Tire Replacement,592.66,7.1,Completed,2026-04-26
+M000831,2026-02-24,V0108,Corrective,Electrical,8614.42,41.7,Completed,2026-06-11
+M001727,2026-02-24,V0104,Corrective,AC System,6514.95,14.6,Completed,2026-08-12
+M002165,2026-02-24,V0019,Preventive,Oil & Filters,1581.54,9.7,Completed,2026-07-21
+M002277,2026-02-24,V0165,Tires,Tire Replacement,2164.61,8.4,Completed,2026-06-24
+M000355,2026-02-25,V0143,Corrective,Electrical,7543.61,55.2,Completed,2026-05-20
+M000689,2026-02-25,V0293,Preventive,Oil & Filters,1005.03,6.7,Completed,2026-05-30
+M000767,2026-02-25,V0054,Preventive,Scheduled Service,1888.81,5.8,Completed,2026-07-06
+M001555,2026-02-25,V0182,Inspection,Periodic Inspection,1119.85,3.0,Completed,2026-06-25
+M001712,2026-02-25,V0012,Corrective,Brakes,6846.28,69.4,Completed,2026-07-15
+M001891,2026-02-25,V0154,Preventive,Scheduled Service,1303.06,1.6,Completed,2026-06-20
+M000070,2026-02-26,V0173,Corrective,AC System,8008.5,46.4,Completed,2026-06-26
+M001625,2026-02-26,V0045,Corrective,Electrical,7658.67,15.9,Completed,2026-05-05
+M001900,2026-02-26,V0294,Corrective,Engine,8806.12,14.0,Completed,2026-07-07
+M002238,2026-02-26,V0034,Preventive,Oil & Filters,578.94,4.2,Completed,2026-06-10
+M001077,2026-02-27,V0278,Corrective,AC System,3039.38,38.2,Completed,2026-08-11
+M001111,2026-02-27,V0196,Corrective,Electrical,4410.8,13.7,Completed,2026-07-26
+M001646,2026-02-27,V0237,Corrective,AC System,1630.58,27.7,Completed,2026-08-10
+M001863,2026-02-27,V0105,Preventive,Oil & Filters,2139.82,9.7,Completed,2026-06-20
+M001895,2026-02-27,V0091,Corrective,Engine,710.56,19.9,Completed,2026-08-08
+M000504,2026-02-28,V0283,Corrective,Engine,4962.26,48.5,Completed,2026-08-12
+M000789,2026-02-28,V0228,Corrective,Electrical,9018.1,35.4,Completed,2026-06-30
+M001354,2026-02-28,V0286,Corrective,Electrical,4896.47,38.6,Completed,2026-05-01
+M001441,2026-02-28,V0203,Preventive,Oil & Filters,342.53,2.1,Completed,2026-05-15
+M001560,2026-02-28,V0174,Inspection,Periodic Inspection,507.7,6.8,Completed,2026-07-16
+M001771,2026-02-28,V0181,Preventive,Scheduled Service,729.18,3.5,Completed,2026-07-06
+M002176,2026-02-28,V0195,Corrective,Engine,824.65,38.7,Completed,2026-07-28
+M000754,2026-03-01,V0003,Corrective,Engine,8511.57,37.3,Completed,2026-08-07
+M001378,2026-03-01,V0064,Tires,Tire Replacement,972.58,1.5,Completed,2026-05-20
+M002222,2026-03-01,V0135,Tires,Tire Replacement,579.16,6.1,Completed,2026-06-27
+M000553,2026-03-02,V0080,Corrective,Brakes,3205.04,32.2,Completed,2026-06-04
+M001800,2026-03-03,V0112,Preventive,Scheduled Service,2074.42,4.6,In Progress,2026-05-05
+M001943,2026-03-03,V0037,Inspection,Periodic Inspection,1546.68,4.1,Completed,2026-07-23
+M000221,2026-03-04,V0194,Inspection,Periodic Inspection,1438.72,5.3,Completed,2026-06-19
+M001616,2026-03-04,V0010,Corrective,Electrical,4904.85,52.4,Completed,2026-08-06
+M002133,2026-03-04,V0069,Preventive,Oil & Filters,1547.45,4.9,Completed,2026-08-30
+M000381,2026-03-05,V0228,Corrective,Brakes,7069.39,32.3,Completed,2026-06-12
+M000535,2026-03-05,V0202,Corrective,Engine,1919.51,47.9,Completed,2026-08-26
+M001267,2026-03-05,V0283,Preventive,Oil & Filters,1345.67,6.8,Completed,2026-07-16
+M001509,2026-03-05,V0284,Corrective,Brakes,9494.54,51.0,Completed,2026-08-27
+M001713,2026-03-05,V0074,Corrective,AC System,552.44,14.7,Completed,2026-05-05
+M000102,2026-03-06,V0278,Tires,Tire Replacement,1640.05,9.3,Completed,2026-08-20
+M000212,2026-03-06,V0184,Tires,Tire Replacement,520.37,6.7,Completed,2026-05-13
+M000233,2026-03-06,V0239,Corrective,Electrical,5581.45,40.9,Completed,2026-05-14
+M000475,2026-03-06,V0288,Inspection,Periodic Inspection,1013.88,9.0,Completed,2026-09-02
+M000574,2026-03-06,V0095,Inspection,Periodic Inspection,1212.33,5.5,Completed,2026-06-12
+M001718,2026-03-06,V0020,Tires,Tire Replacement,1460.09,3.0,Completed,2026-07-29
+M001795,2026-03-06,V0185,Preventive,Scheduled Service,1670.67,4.9,Completed,2026-08-31
+M000108,2026-03-07,V0310,Corrective,Electrical,8577.98,11.5,Completed,2026-08-31
+M000298,2026-03-07,V0043,Preventive,Oil & Filters,1495.83,3.7,Completed,2026-06-22
+M000344,2026-03-07,V0318,Corrective,Engine,3020.43,39.1,Completed,2026-07-24
+M000815,2026-03-07,V0033,Corrective,Engine,9141.3,28.8,Completed,2026-08-21
+M001041,2026-03-07,V0100,Corrective,AC System,6786.09,57.2,Completed,2026-09-03
+M002309,2026-03-07,V0238,Preventive,Scheduled Service,1759.08,6.6,Completed,2026-05-22
+M002389,2026-03-07,V0263,Preventive,Scheduled Service,878.68,7.6,Completed,2026-07-21
+M000843,2026-03-08,V0079,Corrective,AC System,4558.75,53.5,Completed,2026-08-16
+M001066,2026-03-08,V0244,Corrective,AC System,4591.74,57.2,Completed,2026-06-10
+M001214,2026-03-08,V0006,Preventive,Oil & Filters,1533.3,1.4,Completed,2026-06-12
+M002098,2026-03-08,V0074,Corrective,Engine,9258.84,62.5,Completed,2026-05-31
+M002214,2026-03-08,V0180,Tires,Tire Replacement,181.5,7.2,Completed,2026-08-22
+M002246,2026-03-08,V0289,Corrective,Electrical,8063.11,3.8,Completed,2026-05-13
+M000294,2026-03-09,V0312,Corrective,AC System,4885.56,52.7,Completed,2026-05-19
+M001925,2026-03-09,V0123,Corrective,Engine,9126.91,57.6,Completed,2026-06-10
+M000552,2026-03-10,V0197,Tires,Tire Replacement,1369.03,9.2,Completed,2026-07-14
+M000697,2026-03-10,V0283,Corrective,AC System,8160.81,24.5,Completed,2026-06-15
+M001172,2026-03-10,V0288,Corrective,Brakes,3896.59,62.6,Completed,2026-05-10
+M001700,2026-03-10,V0307,Tires,Tire Replacement,743.9,2.7,Completed,2026-06-28
+M002067,2026-03-10,V0077,Corrective,Brakes,3787.43,9.1,Completed,2026-07-19
+M000661,2026-03-11,V0313,Corrective,Engine,7157.03,22.0,Completed,2026-08-04
+M000854,2026-03-11,V0152,Inspection,Periodic Inspection,1274.36,6.8,Completed,2026-07-10
+M000870,2026-03-11,V0157,Tires,Tire Replacement,2074.83,1.4,Completed,2026-05-16
+M000909,2026-03-11,V0226,Corrective,Engine,8841.09,23.5,Completed,2026-06-09
+M000782,2026-03-13,V0118,Corrective,Electrical,5898.27,66.4,Completed,2026-08-03
+M001989,2026-03-13,V0093,Corrective,AC System,9291.48,23.2,Completed,2026-06-18
+M002235,2026-03-13,V0196,Preventive,Oil & Filters,2024.24,1.9,Completed,2026-09-04
+M001733,2026-03-14,V0233,Corrective,Engine,1482.48,56.4,Completed,2026-06-16
+M000589,2026-03-15,V0017,Inspection,Periodic Inspection,1160.58,2.4,Completed,2026-06-05
+M000877,2026-03-15,V0240,Corrective,AC System,6290.41,68.5,Completed,2026-08-07
+M001343,2026-03-15,V0139,Corrective,AC System,6311.03,46.7,Completed,2026-08-10
+M001678,2026-03-15,V0270,Corrective,Electrical,6451.86,26.5,Completed,2026-06-18
+M001802,2026-03-15,V0098,Corrective,Engine,2001.84,40.1,Completed,2026-09-02
+M001864,2026-03-15,V0275,Corrective,AC System,8890.42,15.0,Completed,2026-08-19
+M000064,2026-03-16,V0207,Preventive,Scheduled Service,327.32,1.8,Completed,2026-07-13
+M000193,2026-03-16,V0039,Inspection,Periodic Inspection,1076.06,8.8,Completed,2026-09-01
+M000743,2026-03-16,V0079,Corrective,Engine,3716.3,31.0,Completed,2026-07-26
+M001805,2026-03-16,V0102,Preventive,Scheduled Service,1133.94,3.7,Completed,2026-05-21
+M001899,2026-03-16,V0111,Corrective,Electrical,1970.45,64.4,Completed,2026-06-10
+M001918,2026-03-16,V0148,Corrective,Electrical,2999.02,46.6,Completed,2026-08-09
+M002301,2026-03-16,V0088,Corrective,Electrical,8538.37,70.7,Completed,2026-09-02
+M000766,2026-03-17,V0189,Corrective,AC System,6625.24,59.4,Completed,2026-07-27
+M001581,2026-03-17,V0053,Tires,Tire Replacement,1586.92,9.4,Completed,2026-06-06
+M002064,2026-03-17,V0294,Preventive,Oil & Filters,1455.87,4.5,Completed,2026-05-25
+M000653,2026-03-18,V0318,Corrective,Brakes,1646.61,39.1,Completed,2026-07-24
+M001643,2026-03-18,V0109,Inspection,Periodic Inspection,557.22,4.5,Completed,2026-08-24
+M002360,2026-03-18,V0291,Tires,Tire Replacement,2123.67,2.1,In Progress,2026-08-11
+M001843,2026-03-19,V0015,Preventive,Oil & Filters,522.12,9.1,Completed,2026-06-08
+M000479,2026-03-20,V0058,Corrective,Brakes,6406.94,19.7,Completed,2026-08-22
+M000309,2026-03-21,V0058,Preventive,Scheduled Service,837.82,4.3,Completed,2026-07-08
+M000310,2026-03-21,V0091,Inspection,Periodic Inspection,1832.11,8.9,Completed,2026-06-03
+M001028,2026-03-21,V0078,Corrective,Brakes,6902.92,9.3,Completed,2026-08-16
+M001439,2026-03-21,V0122,Corrective,Engine,8091.54,69.2,Completed,2026-07-21
+M001730,2026-03-21,V0282,Tires,Tire Replacement,325.66,10.0,Completed,2026-08-22
+M001414,2026-03-22,V0017,Corrective,Brakes,6849.07,4.7,Completed,2026-08-27
+M001520,2026-03-22,V0274,Preventive,Oil & Filters,2049.52,5.3,Completed,2026-07-31
+M002347,2026-03-22,V0128,Corrective,Brakes,4618.61,70.2,Completed,2026-08-31
+M000230,2026-03-23,V0236,Corrective,AC System,659.08,35.8,Completed,2026-05-23
+M001243,2026-03-23,V0246,Tires,Tire Replacement,1290.36,3.7,Completed,2026-07-12
+M002250,2026-03-23,V0052,Corrective,Electrical,7527.18,15.2,Completed,2026-06-28
+M001121,2026-03-24,V0015,Corrective,Electrical,1899.85,23.1,Completed,2026-09-05
+M001590,2026-03-24,V0314,Preventive,Scheduled Service,1570.0,1.0,Completed,2026-07-22
+M001773,2026-03-24,V0064,Tires,Tire Replacement,1657.51,2.2,In Progress,2026-08-05
+M002330,2026-03-24,V0049,Corrective,AC System,6954.09,44.1,Completed,2026-07-20
+M001533,2026-03-25,V0034,Corrective,Engine,2911.24,6.8,Completed,2026-09-21
+M000387,2026-03-26,V0250,Corrective,Engine,1401.5,47.0,Completed,2026-08-22
+M000499,2026-03-26,V0135,Corrective,AC System,8641.59,9.7,Completed,2026-06-01
+M001496,2026-03-26,V0217,Inspection,Periodic Inspection,1846.05,2.5,In Progress,2026-06-01
+M002119,2026-03-26,V0069,Tires,Tire Replacement,949.63,3.6,Completed,2026-08-20
+M002380,2026-03-26,V0202,Preventive,Oil & Filters,2192.95,3.5,Completed,2026-09-09
+M000844,2026-03-27,V0191,Tires,Tire Replacement,1173.55,1.9,Completed,2026-07-16
+M001052,2026-03-27,V0175,Corrective,Engine,5472.01,33.1,Completed,2026-06-18
+M001333,2026-03-27,V0187,Inspection,Periodic Inspection,1188.15,3.9,Completed,2026-07-05
+M002105,2026-03-27,V0256,Preventive,Scheduled Service,773.47,9.2,Completed,2026-06-16
+M001755,2026-03-28,V0163,Corrective,Brakes,5518.54,34.7,Completed,2026-07-08
+M000289,2026-03-29,V0065,Preventive,Scheduled Service,1119.8,3.1,Completed,2026-09-23
+M000510,2026-03-29,V0198,Corrective,AC System,827.87,38.7,In Progress,2026-08-24
+M000920,2026-03-29,V0291,Corrective,Engine,638.8,60.3,Completed,2026-06-06
+M001080,2026-03-29,V0254,Preventive,Scheduled Service,1860.02,3.1,Completed,2026-07-15
+M001674,2026-03-29,V0115,Corrective,Electrical,824.06,22.9,Completed,2026-08-03
+M002071,2026-03-29,V0222,Corrective,Electrical,3430.02,12.2,Completed,2026-08-11
+M001072,2026-03-30,V0301,Inspection,Periodic Inspection,1572.18,6.2,Completed,2026-06-24
+M001497,2026-03-30,V0155,Corrective,Brakes,3030.6,20.6,Completed,2026-08-07
+M001013,2026-03-31,V0153,Corrective,Electrical,8992.1,50.6,Completed,2026-08-02
+M002201,2026-03-31,V0213,Preventive,Oil & Filters,199.97,4.9,Completed,2026-07-23
+M000003,2026-04-01,V0022,Preventive,Scheduled Service,779.69,9.9,Completed,2026-06-17
+M000071,2026-04-01,V0210,Corrective,Engine,4975.59,6.5,Completed,2026-09-03
+M000987,2026-04-02,V0294,Corrective,AC System,9017.91,64.8,Completed,2026-07-03
+M000913,2026-04-03,V0035,Preventive,Scheduled Service,797.86,8.6,Completed,2026-06-14
+M001744,2026-04-03,V0298,Corrective,Brakes,8330.58,14.6,Completed,2026-09-27
+M001770,2026-04-03,V0210,Corrective,Engine,3987.15,18.4,Completed,2026-09-06
+M000280,2026-04-04,V0192,Preventive,Oil & Filters,762.23,8.3,Completed,2026-07-25
+M000779,2026-04-04,V0268,Inspection,Periodic Inspection,601.89,3.9,Completed,2026-07-25
+M000679,2026-04-05,V0137,Inspection,Periodic Inspection,1805.01,3.5,Completed,2026-08-31
+M001456,2026-04-05,V0254,Corrective,Brakes,9033.7,71.4,Completed,2026-09-07
+M002294,2026-04-06,V0091,Corrective,Electrical,2977.71,40.7,Completed,2026-09-11
+M000287,2026-04-07,V0046,Corrective,AC System,6516.61,24.7,Completed,2026-06-26
+M000668,2026-04-07,V0184,Corrective,Electrical,6653.25,32.5,Completed,2026-06-08
+M000728,2026-04-07,V0249,Corrective,Electrical,9213.27,12.0,Completed,2026-09-20
+M001194,2026-04-07,V0200,Inspection,Periodic Inspection,1267.67,3.0,Completed,2026-08-26
+M002162,2026-04-07,V0254,Corrective,AC System,6525.76,58.5,Completed,2026-09-20
+M001034,2026-04-08,V0218,Preventive,Scheduled Service,2002.82,7.4,Completed,2026-09-13
+M001973,2026-04-08,V0028,Preventive,Oil & Filters,1847.19,2.6,Completed,2026-08-13
+M002018,2026-04-08,V0245,Corrective,Engine,8502.21,60.2,Completed,2026-09-20
+M001246,2026-04-09,V0309,Tires,Tire Replacement,894.08,4.2,Completed,2026-08-09
+M001044,2026-04-10,V0285,Corrective,AC System,1678.03,50.5,Completed,2026-07-20
+M001230,2026-04-10,V0124,Corrective,Brakes,2526.1,27.9,Completed,2026-08-28
+M001473,2026-04-10,V0160,Corrective,Brakes,3118.6,47.5,Completed,2026-06-19
+M002029,2026-04-10,V0183,Corrective,Electrical,688.67,36.6,Completed,2026-08-26
+M002053,2026-04-10,V0047,Corrective,AC System,8933.45,31.9,Completed,2026-10-07
+M001181,2026-04-11,V0307,Tires,Tire Replacement,2087.25,6.8,Completed,2026-08-27
+M002003,2026-04-11,V0089,Corrective,Brakes,5041.44,34.2,Completed,2026-07-27
+M000349,2026-04-12,V0214,Corrective,Brakes,335.99,12.4,Completed,2026-09-19
+M000900,2026-04-12,V0096,Inspection,Periodic Inspection,181.17,6.3,Completed,2026-06-14
+M001705,2026-04-12,V0281,Corrective,Engine,4627.78,34.5,Completed,2026-06-30
+M001916,2026-04-12,V0051,Inspection,Periodic Inspection,376.44,5.1,Completed,2026-09-07
+M000502,2026-04-13,V0148,Corrective,Electrical,527.33,58.5,Completed,2026-06-18
+M001207,2026-04-13,V0118,Corrective,AC System,1683.14,2.8,Completed,2026-09-21
+M001927,2026-04-13,V0156,Corrective,Electrical,4803.61,53.1,Completed,2026-08-16
+M000160,2026-04-14,V0144,Preventive,Scheduled Service,1200.6,7.8,Completed,2026-09-19
+M000548,2026-04-14,V0296,Inspection,Periodic Inspection,1509.29,2.5,Completed,2026-09-11
+M000925,2026-04-14,V0221,Corrective,Engine,496.84,4.2,Completed,2026-09-08
+M000125,2026-04-15,V0252,Corrective,Engine,5536.5,52.5,In Progress,2026-06-30
+M000669,2026-04-15,V0199,Preventive,Scheduled Service,461.44,2.9,In Progress,2026-06-17
+M001056,2026-04-15,V0238,Corrective,Brakes,2818.04,20.3,Completed,2026-09-18
+M001176,2026-04-15,V0283,Preventive,Scheduled Service,1533.58,6.5,In Progress,2026-08-18
+M001444,2026-04-16,V0217,Tires,Tire Replacement,1966.69,8.9,Completed,2026-10-06
+M001615,2026-04-16,V0070,Preventive,Oil & Filters,1099.07,9.2,Completed,2026-08-16
+M001872,2026-04-16,V0156,Corrective,AC System,1769.22,36.6,Completed,2026-08-28
+M002031,2026-04-16,V0274,Preventive,Oil & Filters,433.37,2.0,Completed,2026-06-27
+M001494,2026-04-17,V0151,Inspection,Periodic Inspection,1849.85,4.5,In Progress,2026-08-22
+M001622,2026-04-17,V0217,Preventive,Oil & Filters,1937.36,6.5,Completed,2026-09-19
+M002203,2026-04-17,V0032,Corrective,Brakes,4433.65,43.8,Completed,2026-07-26
+M000014,2026-04-18,V0031,Inspection,Periodic Inspection,1301.57,9.5,Completed,2026-10-01
+M000224,2026-04-18,V0048,Preventive,Scheduled Service,1946.02,5.1,Completed,2026-08-10
+M000400,2026-04-18,V0020,Corrective,Electrical,7336.04,56.7,Completed,2026-09-12
+M000146,2026-04-19,V0320,Inspection,Periodic Inspection,356.85,9.5,Completed,2026-10-06
+M001769,2026-04-19,V0089,Inspection,Periodic Inspection,2153.31,6.1,Completed,2026-08-19
+M002016,2026-04-19,V0116,Inspection,Periodic Inspection,1505.74,7.7,Completed,2026-07-03
+M002237,2026-04-19,V0054,Inspection,Periodic Inspection,1615.51,1.1,Completed,2026-08-20
+M000153,2026-04-20,V0149,Corrective,Electrical,6240.39,40.6,Completed,2026-09-22
+M000394,2026-04-21,V0230,Preventive,Scheduled Service,1028.68,9.2,In Progress,2026-10-17
+M000696,2026-04-21,V0122,Preventive,Scheduled Service,2007.25,5.3,Completed,2026-08-29
+M001240,2026-04-21,V0279,Inspection,Periodic Inspection,866.22,6.9,Completed,2026-06-29
+M002034,2026-04-21,V0169,Corrective,Brakes,4768.57,70.9,Completed,2026-09-23
+M002197,2026-04-21,V0267,Corrective,Engine,8164.07,35.9,Completed,2026-06-20
+M002223,2026-04-21,V0065,Corrective,Brakes,6849.54,39.9,Completed,2026-09-05
+M000619,2026-04-22,V0177,Preventive,Oil & Filters,1062.42,9.0,Completed,2026-09-01
+M001399,2026-04-22,V0002,Preventive,Oil & Filters,1598.46,6.8,Completed,2026-10-15
+M001507,2026-04-22,V0121,Corrective,Electrical,823.93,56.2,Completed,2026-10-18
+M000507,2026-04-23,V0153,Corrective,AC System,5408.94,41.7,Completed,2026-06-24
+M001033,2026-04-23,V0150,Corrective,AC System,9461.27,32.5,Completed,2026-07-12
+M001948,2026-04-23,V0053,Corrective,Electrical,5255.45,3.7,Completed,2026-08-23
+M000338,2026-04-24,V0051,Tires,Tire Replacement,2081.82,8.8,Completed,2026-07-18
+M000376,2026-04-24,V0308,Tires,Tire Replacement,1986.48,3.5,Completed,2026-10-17
+M001137,2026-04-24,V0244,Corrective,Electrical,2545.63,33.3,Completed,2026-08-06
+M001337,2026-04-24,V0127,Corrective,Engine,7067.31,15.5,Completed,2026-07-08
+M001711,2026-04-24,V0020,Preventive,Oil & Filters,1141.0,9.8,Completed,2026-10-11
+M001206,2026-04-25,V0216,Corrective,Electrical,407.42,43.3,Completed,2026-07-07
+M001511,2026-04-25,V0072,Inspection,Periodic Inspection,2014.17,4.8,Completed,2026-07-12
+M002302,2026-04-25,V0270,Preventive,Scheduled Service,1436.9,4.0,Completed,2026-09-06
+M000516,2026-04-26,V0214,Corrective,Engine,2498.28,12.2,Completed,2026-08-02
+M001670,2026-04-26,V0258,Tires,Tire Replacement,1775.42,5.7,Completed,2026-09-12
+M000023,2026-04-27,V0037,Preventive,Scheduled Service,801.91,2.5,Completed,2026-08-25
+M002125,2026-04-27,V0311,Inspection,Periodic Inspection,1677.63,6.0,Completed,2026-09-16
+M002398,2026-04-27,V0172,Tires,Tire Replacement,1374.55,8.5,Completed,2026-07-11
+M000798,2026-04-28,V0275,Corrective,Electrical,2366.62,9.5,Completed,2026-10-10
+M001060,2026-04-28,V0187,Corrective,AC System,6370.61,39.7,Completed,2026-07-05
+M001256,2026-04-28,V0076,Corrective,Engine,2892.66,30.9,Completed,2026-09-24
+M001271,2026-04-28,V0170,Corrective,Engine,3589.79,51.9,Completed,2026-08-30
+M002107,2026-04-28,V0044,Corrective,Engine,6477.29,55.5,Completed,2026-10-24
+M000082,2026-04-29,V0224,Tires,Tire Replacement,1375.49,8.4,Completed,2026-08-09
+M000939,2026-04-29,V0111,Corrective,Electrical,5521.46,68.7,Completed,2026-10-14
+M001811,2026-04-29,V0066,Preventive,Scheduled Service,206.78,4.4,Completed,2026-09-03
+M001608,2026-04-30,V0051,Tires,Tire Replacement,1686.53,3.9,Completed,2026-09-22
+M001659,2026-04-30,V0165,Corrective,Engine,7047.14,38.4,Completed,2026-08-02
+M001954,2026-04-30,V0092,Preventive,Oil & Filters,794.59,7.2,Completed,2026-07-15
+M002378,2026-04-30,V0068,Corrective,AC System,6122.75,52.6,Completed,2026-08-01
+M000460,2026-05-01,V0089,Corrective,AC System,7089.31,61.7,Completed,2026-08-11
+M000136,2026-05-02,V0008,Corrective,AC System,664.6,63.4,Completed,2026-08-11
+M000378,2026-05-02,V0012,Corrective,AC System,1665.13,10.5,Completed,2026-09-26
+M000641,2026-05-02,V0290,Inspection,Periodic Inspection,265.39,4.9,Completed,2026-10-13
+M000784,2026-05-02,V0034,Corrective,Engine,8126.71,2.2,Completed,2026-08-30
+M000841,2026-05-02,V0306,Corrective,Brakes,4538.2,53.1,Completed,2026-10-01
+M000873,2026-05-02,V0041,Corrective,Brakes,8054.63,20.0,Completed,2026-08-01
+M001588,2026-05-02,V0304,Tires,Tire Replacement,263.73,8.9,Completed,2026-09-07
+M000007,2026-05-03,V0249,Corrective,Engine,6938.62,49.4,Completed,2026-07-06
+M000173,2026-05-03,V0171,Corrective,AC System,6174.02,64.6,Completed,2026-10-09
+M001601,2026-05-03,V0260,Corrective,Brakes,1321.03,33.8,Completed,2026-09-14
+M001829,2026-05-03,V0146,Inspection,Periodic Inspection,953.79,3.7,Completed,2026-09-14
+M002198,2026-05-03,V0008,Corrective,Brakes,722.45,70.0,In Progress,2026-07-09
+M000624,2026-05-04,V0175,Corrective,Engine,1822.41,12.1,Completed,2026-08-18
+M001209,2026-05-04,V0140,Corrective,Engine,2789.19,54.0,Completed,2026-08-19
+M001341,2026-05-04,V0176,Corrective,Engine,1061.63,3.3,Completed,2026-07-21
+M001388,2026-05-04,V0208,Corrective,Electrical,3226.01,26.3,Completed,2026-09-19
+M001394,2026-05-04,V0029,Corrective,Engine,3423.64,58.4,Completed,2026-08-24
+M001679,2026-05-04,V0295,Inspection,Periodic Inspection,952.58,6.6,Completed,2026-10-03
+M002066,2026-05-04,V0074,Preventive,Scheduled Service,914.23,3.0,Completed,2026-09-15
+M000888,2026-05-05,V0255,Preventive,Scheduled Service,927.48,7.8,Completed,2026-10-14
+M001108,2026-05-05,V0276,Inspection,Periodic Inspection,1964.68,4.4,Completed,2026-09-09
+M001756,2026-05-05,V0071,Corrective,AC System,3763.37,41.2,Completed,2026-09-09
+M001988,2026-05-05,V0241,Preventive,Oil & Filters,1109.14,3.4,Completed,2026-09-03
+M000676,2026-05-06,V0274,Corrective,Electrical,3792.16,27.9,Completed,2026-09-27
+M001641,2026-05-06,V0124,Preventive,Scheduled Service,362.27,7.0,Completed,2026-07-18
+M000087,2026-05-07,V0236,Tires,Tire Replacement,1816.72,2.6,In Progress,2026-07-30
+M000634,2026-05-07,V0128,Preventive,Oil & Filters,1066.71,2.6,Completed,2026-09-18
+M000958,2026-05-07,V0160,Inspection,Periodic Inspection,1251.73,4.8,Completed,2026-09-09
+M001016,2026-05-07,V0177,Corrective,Electrical,6146.87,54.4,Completed,2026-10-25
+M001113,2026-05-08,V0180,Corrective,Electrical,7522.21,26.9,Completed,2026-09-21
+M001609,2026-05-08,V0098,Corrective,Engine,1199.04,2.5,Completed,2026-09-20
+M002008,2026-05-08,V0162,Corrective,Brakes,7291.22,37.1,Completed,2026-07-23
+M000227,2026-05-09,V0211,Tires,Tire Replacement,1679.22,4.3,Completed,2026-07-25
+M000491,2026-05-09,V0165,Corrective,Brakes,3575.33,25.7,Completed,2026-09-10
+M000710,2026-05-09,V0254,Preventive,Oil & Filters,614.79,1.2,Completed,2026-07-21
+M000848,2026-05-09,V0287,Preventive,Oil & Filters,514.36,8.9,Completed,2026-10-30
+M001324,2026-05-09,V0085,Preventive,Oil & Filters,210.75,6.3,Completed,2026-09-11
+M001593,2026-05-09,V0320,Inspection,Periodic Inspection,285.65,8.8,Completed,2026-10-05
+M002287,2026-05-09,V0179,Preventive,Oil & Filters,292.33,8.7,Completed,2026-09-14
+M000144,2026-05-10,V0098,Corrective,Brakes,1076.23,32.6,Completed,2026-09-09
+M000787,2026-05-10,V0131,Preventive,Oil & Filters,1162.64,1.4,Completed,2026-08-30
+M001195,2026-05-10,V0118,Inspection,Periodic Inspection,1146.84,3.6,Completed,2026-08-08
+M001488,2026-05-10,V0034,Preventive,Oil & Filters,1427.01,4.8,In Progress,2026-10-14
+M001592,2026-05-10,V0120,Inspection,Periodic Inspection,938.57,7.2,Completed,2026-10-31
+M001789,2026-05-10,V0163,Preventive,Scheduled Service,1932.88,9.8,Completed,2026-10-07
+M002001,2026-05-10,V0252,Preventive,Oil & Filters,2032.53,7.1,Completed,2026-08-06
+M002102,2026-05-10,V0050,Corrective,Brakes,7043.73,50.1,Completed,2026-09-08
+M000748,2026-05-11,V0062,Corrective,Brakes,3448.63,56.6,Completed,2026-08-30
+M002154,2026-05-11,V0137,Corrective,Engine,2773.26,37.5,Completed,2026-08-16
+M001338,2026-05-12,V0221,Corrective,Brakes,8533.4,29.6,Completed,2026-10-05
+M001623,2026-05-12,V0096,Preventive,Scheduled Service,1992.73,9.9,Completed,2026-08-17
+M002245,2026-05-12,V0284,Corrective,Engine,6358.74,47.0,Completed,2026-10-28
+M000211,2026-05-13,V0287,Preventive,Oil & Filters,1565.23,2.8,Completed,2026-09-26
+M000635,2026-05-13,V0174,Tires,Tire Replacement,214.3,6.8,Completed,2026-09-12
+M001223,2026-05-13,V0317,Corrective,AC System,3754.0,54.0,Completed,2026-09-15
+M002011,2026-05-13,V0207,Corrective,Brakes,2640.34,7.9,Completed,2026-07-27
+M002013,2026-05-13,V0303,Preventive,Oil & Filters,2054.17,5.5,Completed,2026-08-28
+M002140,2026-05-13,V0147,Corrective,Engine,7706.02,14.1,Completed,2026-09-25
+M000101,2026-05-14,V0064,Corrective,Engine,8641.6,32.4,Completed,2026-09-02
+M001335,2026-05-14,V0117,Corrective,Engine,3275.29,19.6,Completed,2026-10-02
+M000210,2026-05-16,V0186,Corrective,AC System,2726.79,42.6,Completed,2026-09-18
+M000277,2026-05-16,V0290,Tires,Tire Replacement,1468.16,2.1,Completed,2026-09-29
+M000910,2026-05-16,V0219,Corrective,Engine,4297.37,20.4,Completed,2026-07-31
+M001434,2026-05-16,V0052,Inspection,Periodic Inspection,1412.18,7.8,Completed,2026-10-03
+M001314,2026-05-17,V0240,Corrective,AC System,6303.96,9.2,Completed,2026-09-14
+M001852,2026-05-17,V0296,Inspection,Periodic Inspection,663.99,5.1,Completed,2026-08-25
+M001853,2026-05-17,V0140,Preventive,Oil & Filters,762.13,1.8,Completed,2026-09-02
+M000528,2026-05-18,V0087,Tires,Tire Replacement,1812.76,6.3,Completed,2026-10-25
+M001014,2026-05-18,V0038,Preventive,Scheduled Service,1903.75,2.6,Completed,2026-07-31
+M002077,2026-05-18,V0278,Tires,Tire Replacement,278.94,7.8,Completed,2026-07-20
+M000545,2026-05-19,V0276,Corrective,AC System,8587.9,7.4,Completed,2026-09-25
+M001104,2026-05-19,V0252,Corrective,Brakes,8633.3,25.3,Completed,2026-10-15
+M000145,2026-05-20,V0275,Preventive,Oil & Filters,2137.85,9.4,Completed,2026-08-16
+M001485,2026-05-20,V0264,Preventive,Oil & Filters,1307.87,7.3,Completed,2026-09-05
+M000340,2026-05-21,V0074,Corrective,Engine,7187.33,63.0,Completed,2026-09-05
+M001536,2026-05-21,V0080,Tires,Tire Replacement,1865.0,5.9,Completed,2026-10-04
+M000004,2026-05-22,V0208,Preventive,Oil & Filters,1143.32,1.3,Completed,2026-08-08
+M000178,2026-05-22,V0026,Corrective,Brakes,8562.18,12.1,Completed,2026-10-15
+M000370,2026-05-22,V0276,Preventive,Scheduled Service,1634.56,9.5,Completed,2026-10-26
+M000983,2026-05-22,V0018,Preventive,Oil & Filters,581.58,4.7,Completed,2026-07-23
+M001532,2026-05-22,V0302,Corrective,Engine,7526.73,6.3,In Progress,2026-11-08
+M001937,2026-05-22,V0250,Preventive,Oil & Filters,1391.13,7.1,Completed,2026-10-02
+M002007,2026-05-22,V0035,Corrective,AC System,8419.85,16.4,Completed,2026-10-18
+M000026,2026-05-23,V0239,Corrective,Engine,8368.11,11.7,Completed,2026-08-12
+M000172,2026-05-23,V0211,Corrective,AC System,1623.07,53.0,Completed,2026-09-02
+M000430,2026-05-23,V0031,Tires,Tire Replacement,1547.12,3.2,Completed,2026-10-03
+M000519,2026-05-23,V0123,Tires,Tire Replacement,1816.31,1.3,Completed,2026-10-17
+M000827,2026-05-23,V0029,Preventive,Oil & Filters,656.45,5.1,Completed,2026-09-30
+M000956,2026-05-23,V0171,Corrective,Electrical,297.65,2.1,Completed,2026-10-06
+M001268,2026-05-23,V0244,Tires,Tire Replacement,1358.75,9.8,Completed,2026-07-31
+M002359,2026-05-23,V0171,Preventive,Scheduled Service,1222.55,1.5,Completed,2026-08-18
+M001005,2026-05-24,V0249,Corrective,AC System,2028.29,64.2,Completed,2026-09-21
+M002221,2026-05-24,V0284,Tires,Tire Replacement,2157.51,5.2,Completed,2026-07-25
+M000374,2026-05-25,V0068,Corrective,Brakes,6122.35,69.2,Completed,2026-10-29
+M000632,2026-05-25,V0085,Corrective,Engine,3091.88,70.1,Completed,2026-10-12
+M002241,2026-05-25,V0134,Preventive,Oil & Filters,1230.56,7.3,Completed,2026-11-11
+M000134,2026-05-26,V0095,Inspection,Periodic Inspection,1711.04,1.3,Completed,2026-08-15
+M001543,2026-05-27,V0107,Tires,Tire Replacement,1867.98,1.3,Completed,2026-11-03
+M002110,2026-05-27,V0260,Preventive,Oil & Filters,715.4,4.8,Completed,2026-09-16
+M000359,2026-05-28,V0292,Corrective,Brakes,7250.11,6.2,Completed,2026-10-06
+M000871,2026-05-28,V0155,Preventive,Scheduled Service,1934.56,8.9,Completed,2026-08-02
+M001910,2026-05-28,V0201,Corrective,AC System,6383.14,34.1,Completed,2026-09-10
+M001942,2026-05-28,V0036,Tires,Tire Replacement,1485.75,2.7,Completed,2026-10-28
+M000100,2026-05-30,V0269,Corrective,Electrical,6391.89,59.5,Completed,2026-09-29
+M000720,2026-05-30,V0161,Corrective,AC System,5201.12,62.1,Completed,2026-11-02
+M000932,2026-05-30,V0052,Preventive,Scheduled Service,1271.01,2.3,Completed,2026-10-18
+M001294,2026-05-30,V0001,Inspection,Periodic Inspection,1513.06,5.4,Completed,2026-08-18
+M001645,2026-05-30,V0130,Corrective,Brakes,7959.22,44.6,In Progress,2026-08-02
+M002282,2026-05-30,V0176,Corrective,Engine,1908.52,17.6,In Progress,2026-08-16
+M000019,2026-05-31,V0293,Corrective,Electrical,2424.88,57.2,Completed,2026-08-30
+M000076,2026-05-31,V0153,Preventive,Oil & Filters,1209.6,8.5,Completed,2026-09-14
+M000249,2026-06-01,V0166,Corrective,AC System,8068.56,33.3,Completed,2026-10-20
+M001715,2026-06-01,V0019,Tires,Tire Replacement,1056.16,5.9,Completed,2026-10-18
+M000483,2026-06-02,V0067,Corrective,Electrical,2079.23,60.1,Completed,2026-08-26
+M001143,2026-06-02,V0022,Corrective,AC System,9457.36,22.5,Completed,2026-09-15
+M001717,2026-06-02,V0166,Corrective,Brakes,9323.0,23.6,Completed,2026-10-20
+M000096,2026-06-03,V0057,Corrective,Electrical,8563.19,59.9,Completed,2026-08-20
+M001295,2026-06-03,V0121,Corrective,Brakes,3448.74,47.3,In Progress,2026-10-18
+M001427,2026-06-03,V0240,Corrective,Brakes,2629.8,5.2,Completed,2026-10-25
+M001672,2026-06-03,V0143,Corrective,Engine,2140.99,38.1,Completed,2026-08-09
+M001707,2026-06-03,V0212,Corrective,Engine,5400.24,22.2,Completed,2026-08-11
+M002299,2026-06-03,V0052,Tires,Tire Replacement,269.76,8.0,Completed,2026-11-14
+M000417,2026-06-04,V0258,Corrective,Brakes,4945.98,65.3,Completed,2026-08-22
+M000495,2026-06-04,V0016,Preventive,Oil & Filters,413.55,4.9,Completed,2026-11-12
+M001817,2026-06-04,V0237,Corrective,Brakes,6970.42,58.9,Completed,2026-10-24
+M000357,2026-06-05,V0269,Tires,Tire Replacement,1785.61,7.4,Completed,2026-12-02
+M001099,2026-06-05,V0098,Preventive,Scheduled Service,679.38,4.9,Completed,2026-10-05
+M001233,2026-06-06,V0029,Corrective,Electrical,6152.13,33.8,Completed,2026-10-17
+M001471,2026-06-06,V0119,Tires,Tire Replacement,1055.96,2.4,Completed,2026-10-31
+M000424,2026-06-07,V0151,Inspection,Periodic Inspection,875.61,4.4,Completed,2026-08-11
+M001263,2026-06-07,V0281,Preventive,Scheduled Service,1445.6,6.8,Completed,2026-08-22
+M001479,2026-06-07,V0153,Preventive,Oil & Filters,1466.69,6.5,Completed,2026-11-08
+M001668,2026-06-07,V0068,Preventive,Oil & Filters,1062.43,6.9,Completed,2026-09-03
+M002096,2026-06-07,V0100,Preventive,Oil & Filters,215.44,9.4,Completed,2026-08-15
+M002259,2026-06-07,V0195,Inspection,Periodic Inspection,1316.04,4.8,Completed,2026-11-07
+M000809,2026-06-08,V0135,Corrective,Electrical,3064.61,35.9,Completed,2026-11-16
+M001699,2026-06-08,V0050,Preventive,Oil & Filters,484.02,5.6,Completed,2026-11-16
+M000041,2026-06-09,V0135,Corrective,Electrical,4086.7,66.0,Completed,2026-11-19
+M000824,2026-06-09,V0167,Preventive,Oil & Filters,895.35,3.2,Completed,2026-10-19
+M001239,2026-06-09,V0074,Corrective,Electrical,1171.98,40.2,Completed,2026-10-06
+M001445,2026-06-09,V0025,Corrective,Electrical,3762.6,48.7,Completed,2026-11-06
+M001983,2026-06-09,V0061,Corrective,Engine,5653.65,61.1,Completed,2026-09-13
+M001236,2026-06-10,V0252,Preventive,Oil & Filters,1580.82,6.5,Completed,2026-11-02
+M001644,2026-06-10,V0152,Corrective,Engine,753.49,4.6,Completed,2026-11-15
+M002242,2026-06-10,V0239,Corrective,Brakes,5703.06,59.1,Completed,2026-08-31
+M000707,2026-06-11,V0219,Corrective,Engine,5223.38,24.7,Completed,2026-08-19
+M000746,2026-06-11,V0253,Corrective,Electrical,7397.45,66.1,Completed,2026-08-20
+M001375,2026-06-11,V0167,Corrective,Brakes,9303.29,7.0,Completed,2026-11-02
+M002249,2026-06-11,V0107,Corrective,Engine,4959.05,3.7,Completed,2026-11-08
+M000242,2026-06-12,V0112,Inspection,Periodic Inspection,2155.45,9.3,Completed,2026-10-16
+M000290,2026-06-12,V0051,Inspection,Periodic Inspection,377.0,9.9,Completed,2026-09-22
+M000478,2026-06-12,V0179,Corrective,AC System,5183.74,16.7,Completed,2026-11-08
+M001054,2026-06-12,V0015,Corrective,AC System,8620.61,40.0,Completed,2026-12-06
+M002329,2026-06-12,V0091,Preventive,Oil & Filters,188.4,6.0,Completed,2026-11-14
+M002384,2026-06-12,V0083,Corrective,Engine,5058.55,9.0,Completed,2026-09-06
+M000884,2026-06-14,V0090,Corrective,Engine,3085.62,50.1,Completed,2026-09-04
+M001483,2026-06-14,V0085,Preventive,Scheduled Service,310.28,6.7,Completed,2026-10-08
+M001978,2026-06-14,V0189,Corrective,Engine,9113.22,33.7,Completed,2026-09-10
+M000231,2026-06-15,V0210,Preventive,Scheduled Service,413.2,4.4,Completed,2026-11-24
+M000554,2026-06-15,V0210,Tires,Tire Replacement,954.02,1.0,Completed,2026-11-04
+M000785,2026-06-15,V0307,Corrective,Engine,5389.01,27.9,Completed,2026-08-30
+M000830,2026-06-15,V0025,Corrective,Engine,5377.47,20.8,Completed,2026-09-08
+M000969,2026-06-15,V0259,Preventive,Oil & Filters,1713.36,4.4,Completed,2026-09-24
+M001300,2026-06-15,V0239,Tires,Tire Replacement,440.52,1.7,Completed,2026-11-06
+M001383,2026-06-15,V0230,Corrective,Electrical,3555.73,47.9,Completed,2026-09-20
+M001970,2026-06-15,V0017,Inspection,Periodic Inspection,643.86,8.1,Completed,2026-10-11
+M002265,2026-06-15,V0305,Corrective,Electrical,9023.76,34.2,Completed,2026-12-01
+M000159,2026-06-16,V0282,Corrective,Brakes,2060.53,49.4,Completed,2026-10-15
+M000372,2026-06-16,V0271,Corrective,Engine,1805.66,14.2,Completed,2026-12-06
+M002150,2026-06-17,V0241,Corrective,Brakes,7415.88,71.8,Completed,2026-10-01
+M002205,2026-06-17,V0294,Corrective,Electrical,5827.98,51.3,Completed,2026-10-27
+M001436,2026-06-19,V0190,Corrective,Electrical,8165.62,71.6,Completed,2026-10-19
+M001796,2026-06-19,V0050,Corrective,Engine,1670.85,3.4,Completed,2026-11-20
+M001945,2026-06-19,V0136,Tires,Tire Replacement,1021.36,4.4,Completed,2026-09-25
+M000047,2026-06-20,V0141,Inspection,Periodic Inspection,2060.8,3.9,Completed,2026-09-21
+M001376,2026-06-20,V0021,Preventive,Scheduled Service,2184.96,8.5,Completed,2026-08-21
+M001319,2026-06-21,V0187,Preventive,Oil & Filters,1471.4,4.6,Completed,2026-10-09
+M001640,2026-06-21,V0016,Preventive,Scheduled Service,237.36,5.4,Completed,2026-11-05
+M001673,2026-06-22,V0143,Inspection,Periodic Inspection,1582.87,3.8,Completed,2026-10-05
+M000215,2026-06-23,V0019,Corrective,AC System,2633.94,2.2,Completed,2026-10-10
+M001780,2026-06-23,V0109,Corrective,Brakes,2729.05,14.8,Completed,2026-12-05
+M001901,2026-06-23,V0228,Inspection,Periodic Inspection,206.55,9.1,Completed,2026-11-01
+M002194,2026-06-23,V0154,Corrective,AC System,9442.63,30.6,Completed,2026-11-19
+M001586,2026-06-24,V0215,Preventive,Oil & Filters,1146.25,4.4,In Progress,2026-12-06
+M000069,2026-06-25,V0156,Tires,Tire Replacement,566.14,6.3,Completed,2026-10-19
+M000451,2026-06-25,V0015,Preventive,Scheduled Service,854.58,2.1,Completed,2026-09-30
+M000547,2026-06-25,V0185,Corrective,AC System,7462.08,70.5,Completed,2026-08-30
+M001837,2026-06-25,V0188,Preventive,Scheduled Service,1601.85,4.4,Completed,2026-10-23
+M001977,2026-06-25,V0053,Tires,Tire Replacement,1448.6,8.5,Completed,2026-11-09
+M001418,2026-06-26,V0149,Corrective,Engine,5149.61,26.6,In Progress,2026-11-09
+M002310,2026-06-26,V0247,Preventive,Oil & Filters,499.67,6.6,Completed,2026-09-13
+M000434,2026-06-27,V0318,Preventive,Oil & Filters,1782.82,8.3,Completed,2026-12-05
+M001087,2026-06-27,V0024,Tires,Tire Replacement,1193.62,8.1,Completed,2026-10-21
+M001264,2026-06-27,V0195,Corrective,Electrical,2594.78,66.4,Completed,2026-08-27
+M002305,2026-06-27,V0020,Corrective,AC System,6575.02,58.2,In Progress,2026-10-22
+M001017,2026-06-28,V0192,Corrective,Electrical,4477.85,23.0,Completed,2026-11-17
+M001147,2026-06-28,V0235,Corrective,AC System,742.99,33.0,Completed,2026-09-13
+M001204,2026-06-28,V0286,Tires,Tire Replacement,1839.72,7.9,Completed,2026-12-11
+M001936,2026-06-28,V0275,Corrective,Brakes,6295.64,4.0,Completed,2026-12-08
+M002145,2026-06-28,V0147,Corrective,Electrical,2896.2,52.8,In Progress,2026-12-13
+M001249,2026-06-29,V0140,Corrective,Engine,3612.83,42.9,Completed,2026-09-26
+M001855,2026-06-29,V0111,Corrective,AC System,9364.24,41.5,Completed,2026-09-29
+M001258,2026-06-30,V0249,Corrective,Electrical,7397.06,52.7,In Progress,2026-12-13
+M001459,2026-06-30,V0236,Corrective,Brakes,8209.16,4.2,Completed,2026-12-15
+M000237,2026-07-01,V0319,Tires,Tire Replacement,902.59,4.8,Completed,2026-09-24
+M001157,2026-07-01,V0115,Inspection,Periodic Inspection,1951.34,4.0,Completed,2026-12-09
+M000197,2026-07-02,V0219,Corrective,Electrical,3053.44,2.3,In Progress,2026-12-23
+M001334,2026-07-02,V0053,Tires,Tire Replacement,1944.83,7.3,Completed,2026-11-06
+M000258,2026-07-03,V0241,Corrective,Brakes,4401.14,8.5,Completed,2026-12-26
+M000308,2026-07-03,V0182,Corrective,Engine,4495.32,23.1,Completed,2026-11-22
+M000829,2026-07-03,V0274,Corrective,Brakes,2069.65,7.0,Completed,2026-11-14
+M000297,2026-07-04,V0283,Corrective,AC System,4156.79,46.4,Completed,2026-09-12
+M000454,2026-07-04,V0101,Corrective,Electrical,6545.97,56.9,Completed,2026-12-22
+M000611,2026-07-04,V0241,Inspection,Periodic Inspection,1750.36,6.9,Completed,2026-10-04
+M001302,2026-07-04,V0231,Preventive,Oil & Filters,2079.97,8.7,Completed,2026-10-16
+M002120,2026-07-04,V0031,Corrective,Engine,2132.9,27.4,Completed,2026-09-30
+M002244,2026-07-04,V0082,Preventive,Scheduled Service,700.26,7.1,Completed,2026-10-27
+M000617,2026-07-05,V0154,Preventive,Scheduled Service,1628.13,4.4,Completed,2026-10-31
+M001858,2026-07-05,V0132,Inspection,Periodic Inspection,2039.03,9.7,Completed,2026-09-21
+M000066,2026-07-06,V0177,Tires,Tire Replacement,614.72,6.8,Completed,2026-10-30
+M000648,2026-07-06,V0210,Corrective,Electrical,2688.66,57.5,Completed,2026-09-16
+M000742,2026-07-06,V0291,Corrective,AC System,3284.92,45.3,Completed,2026-11-17
+M001816,2026-07-06,V0043,Corrective,Brakes,3219.21,37.0,Completed,2026-10-23
+M002367,2026-07-06,V0111,Tires,Tire Replacement,722.5,2.0,Completed,2026-12-17
+M001784,2026-07-07,V0096,Preventive,Oil & Filters,949.89,7.4,Completed,2026-10-26
+M000040,2026-07-08,V0305,Corrective,AC System,818.08,36.5,Completed,2026-10-10
+M000514,2026-07-08,V0212,Tires,Tire Replacement,2127.41,1.3,Completed,2026-11-16
+M000690,2026-07-08,V0047,Corrective,Electrical,581.41,69.1,Completed,2026-12-13
+M001347,2026-07-08,V0152,Corrective,AC System,438.55,59.1,Completed,2026-10-25
+M000354,2026-07-09,V0216,Corrective,Engine,3442.69,20.7,Completed,2026-10-01
+M001042,2026-07-09,V0066,Corrective,Electrical,2175.23,40.7,Completed,2026-10-24
+M000671,2026-07-10,V0109,Preventive,Scheduled Service,2028.12,5.3,Completed,2026-11-22
+M001391,2026-07-10,V0049,Corrective,AC System,4879.99,9.3,Completed,2026-11-16
+M000320,2026-07-11,V0241,Corrective,Engine,7038.75,11.3,Completed,2026-11-13
+M002353,2026-07-11,V0254,Corrective,Engine,5580.12,4.1,Completed,2026-09-17
+M000032,2026-07-12,V0206,Tires,Tire Replacement,469.32,1.4,In Progress,2026-11-01
+M000063,2026-07-12,V0147,Corrective,Electrical,2118.74,64.3,Completed,2026-10-16
+M001821,2026-07-12,V0026,Tires,Tire Replacement,2115.71,5.8,Completed,2026-12-28
+M000086,2026-07-13,V0303,Preventive,Oil & Filters,503.79,6.9,Completed,2026-10-09
+M000962,2026-07-13,V0006,Corrective,Brakes,6604.86,51.2,Completed,2026-09-19
+M001985,2026-07-13,V0318,Corrective,Brakes,3101.32,43.2,Completed,2026-11-17
+M000680,2026-07-14,V0236,Tires,Tire Replacement,769.93,1.1,Completed,2026-12-04
+M001797,2026-07-14,V0088,Corrective,Engine,7474.38,46.1,Completed,2026-11-08
+M000226,2026-07-15,V0144,Corrective,Electrical,1962.21,53.1,Completed,2026-10-14
+M001093,2026-07-15,V0082,Tires,Tire Replacement,723.82,1.7,Completed,2026-09-26
+M001781,2026-07-15,V0084,Corrective,Brakes,5907.26,43.3,Completed,2026-11-15
+M001002,2026-07-16,V0190,Preventive,Scheduled Service,1539.94,1.9,Completed,2026-11-24
+M001340,2026-07-16,V0155,Tires,Tire Replacement,1470.47,6.6,Completed,2026-11-18
+M001595,2026-07-16,V0059,Corrective,Electrical,8357.23,3.9,Completed,2026-11-08
+M002369,2026-07-16,V0019,Corrective,Brakes,8413.68,70.6,Completed,2026-11-01
+M000626,2026-07-17,V0049,Corrective,Brakes,1340.95,35.2,Completed,2026-10-03
+M000887,2026-07-17,V0159,Corrective,AC System,6675.7,56.4,Completed,2026-12-11
+M002350,2026-07-17,V0186,Corrective,Electrical,547.49,19.5,Completed,2026-11-15
+M000061,2026-07-18,V0073,Tires,Tire Replacement,1406.39,2.8,Completed,2026-11-16
+M000832,2026-07-18,V0196,Corrective,Brakes,5865.32,8.7,Completed,2027-01-05
+M000902,2026-07-18,V0218,Tires,Tire Replacement,206.43,1.7,Completed,2027-01-11
+M000923,2026-07-18,V0233,Preventive,Oil & Filters,425.85,1.6,Completed,2026-11-13
+M002032,2026-07-18,V0273,Corrective,Electrical,1925.48,33.3,Completed,2026-09-23
+M002313,2026-07-18,V0103,Inspection,Periodic Inspection,1856.48,4.4,Completed,2026-11-03
+M001480,2026-07-19,V0019,Preventive,Oil & Filters,853.61,5.6,Completed,2026-11-04
+M001909,2026-07-19,V0042,Corrective,Electrical,7189.64,3.1,Completed,2026-12-25
+M002014,2026-07-19,V0262,Corrective,Electrical,2403.61,69.3,Completed,2026-10-11
+M001563,2026-07-20,V0029,Inspection,Periodic Inspection,2002.82,4.9,Completed,2026-11-29
+M001952,2026-07-20,V0128,Corrective,Engine,3285.93,36.7,Completed,2026-12-09
+M002148,2026-07-20,V0315,Inspection,Periodic Inspection,686.16,8.5,Completed,2026-11-04
+M002363,2026-07-20,V0113,Corrective,Engine,7344.79,51.6,Completed,2026-09-30
+M000938,2026-07-21,V0019,Corrective,AC System,6983.38,56.9,Completed,2026-11-17
+M002349,2026-07-21,V0225,Inspection,Periodic Inspection,1442.95,3.4,Completed,2026-12-06
+M000936,2026-07-22,V0018,Preventive,Oil & Filters,232.44,9.1,Completed,2026-10-14
+M001227,2026-07-22,V0250,Corrective,Brakes,2491.65,36.6,Completed,2026-10-16
+M001351,2026-07-22,V0054,Inspection,Periodic Inspection,518.67,9.6,Completed,2026-12-31
+M001514,2026-07-22,V0295,Corrective,Engine,8835.08,46.2,Completed,2026-11-18
+M001729,2026-07-22,V0239,Corrective,Brakes,3749.12,36.1,Completed,2026-12-17
+M002236,2026-07-22,V0114,Corrective,AC System,384.0,64.6,Completed,2026-12-02
+M002365,2026-07-22,V0155,Tires,Tire Replacement,1250.64,2.4,Completed,2026-11-23
+M000759,2026-07-23,V0082,Preventive,Scheduled Service,762.5,9.9,Completed,2027-01-17
+M001594,2026-07-23,V0114,Preventive,Oil & Filters,1024.34,4.9,Completed,2026-11-12
+M000058,2026-07-24,V0062,Corrective,AC System,7722.37,30.8,Completed,2026-10-15
+M000520,2026-07-24,V0129,Preventive,Oil & Filters,374.52,4.9,Completed,2027-01-03
+M001984,2026-07-24,V0130,Tires,Tire Replacement,1126.75,3.8,Completed,2026-12-10
+M002394,2026-07-24,V0131,Corrective,Brakes,8756.21,18.0,Completed,2026-12-20
+M000151,2026-07-25,V0109,Preventive,Oil & Filters,1263.97,8.9,Completed,2026-12-08
+M000700,2026-07-25,V0132,Inspection,Periodic Inspection,1616.46,2.3,Completed,2026-12-16
+M001069,2026-07-25,V0163,Corrective,Engine,558.95,15.4,Completed,2026-10-22
+M001345,2026-07-25,V0165,Corrective,AC System,2546.66,35.6,In Progress,2026-12-01
+M002368,2026-07-25,V0054,Corrective,Brakes,933.14,52.2,Completed,2027-01-14
+M000121,2026-07-26,V0104,Corrective,AC System,939.55,47.3,Completed,2026-10-01
+M001409,2026-07-26,V0260,Corrective,AC System,3316.86,64.2,In Progress,2026-11-24
+M000786,2026-07-27,V0130,Inspection,Periodic Inspection,704.36,6.3,Completed,2026-10-29
+M001396,2026-07-27,V0107,Corrective,Engine,2318.81,4.0,Completed,2026-11-01
+M001597,2026-07-27,V0092,Corrective,Engine,9230.08,27.7,Completed,2026-10-08
+M001723,2026-07-27,V0245,Corrective,Electrical,2480.33,7.4,Completed,2027-01-06
+M000190,2026-07-29,V0133,Inspection,Periodic Inspection,1839.37,8.8,Completed,2026-12-02
+M000194,2026-07-29,V0130,Corrective,Electrical,8951.63,54.3,Completed,2026-10-05
+M001791,2026-07-29,V0134,Preventive,Oil & Filters,428.07,7.6,Completed,2026-10-03
+M002135,2026-07-29,V0167,Corrective,AC System,3048.75,49.3,Completed,2026-09-29
+M000010,2026-07-30,V0309,Corrective,Engine,8881.11,14.3,Completed,2027-01-02
+M000805,2026-07-30,V0004,Preventive,Oil & Filters,1155.24,5.0,Completed,2026-10-19
+M000997,2026-07-30,V0003,Corrective,Engine,3154.85,19.1,Completed,2026-10-31
+M001154,2026-07-30,V0188,Inspection,Periodic Inspection,636.0,3.2,Completed,2026-11-13
+M001492,2026-07-30,V0223,Tires,Tire Replacement,1766.55,1.9,Completed,2026-10-05
+M000038,2026-07-31,V0109,Corrective,Brakes,3943.22,64.7,Completed,2026-11-23
+M000931,2026-07-31,V0147,Preventive,Oil & Filters,859.77,6.0,In Progress,2026-11-10
+M001546,2026-07-31,V0214,Corrective,Brakes,5553.02,59.0,Completed,2026-11-13
+M002174,2026-07-31,V0167,Preventive,Oil & Filters,989.89,3.5,Completed,2026-10-21
+M002383,2026-07-31,V0125,Corrective,AC System,4900.96,42.7,Completed,2026-10-14
+M000439,2026-08-01,V0236,Corrective,Brakes,5377.44,18.6,Completed,2027-01-02
+M002100,2026-08-01,V0183,Inspection,Periodic Inspection,1549.77,9.6,Completed,2026-11-22
+M001403,2026-08-02,V0276,Tires,Tire Replacement,815.5,2.7,Completed,2027-01-14
+M001603,2026-08-02,V0303,Preventive,Scheduled Service,1575.17,7.0,Completed,2026-10-02
+M002189,2026-08-02,V0316,Tires,Tire Replacement,860.92,2.3,Completed,2026-12-07
+M002193,2026-08-02,V0212,Corrective,AC System,3287.3,16.0,Completed,2026-10-26
+M000195,2026-08-03,V0158,Preventive,Oil & Filters,785.51,8.1,Completed,2026-10-11
+M000989,2026-08-03,V0073,Preventive,Scheduled Service,641.48,6.3,Completed,2026-10-31
+M001269,2026-08-03,V0129,Inspection,Periodic Inspection,2186.01,3.4,Completed,2026-12-12
+M000917,2026-08-04,V0023,Corrective,Brakes,5999.47,63.2,Completed,2026-12-18
+M001158,2026-08-04,V0004,Corrective,Brakes,8473.86,46.0,In Progress,2027-01-17
+M000377,2026-08-05,V0199,Inspection,Periodic Inspection,1744.81,3.4,Completed,2026-10-12
+M001156,2026-08-05,V0196,Inspection,Periodic Inspection,695.49,10.0,Completed,2027-01-11
+M001944,2026-08-05,V0273,Corrective,Electrical,3235.5,18.6,Completed,2026-12-26
+M000089,2026-08-06,V0313,Tires,Tire Replacement,863.44,7.3,Completed,2026-11-04
+M000284,2026-08-06,V0104,Corrective,AC System,7804.31,26.5,Completed,2027-01-03
+M000799,2026-08-06,V0006,Tires,Tire Replacement,1333.84,6.0,In Progress,2026-10-11
+M001141,2026-08-06,V0112,Preventive,Oil & Filters,1240.95,5.6,Completed,2026-10-15
+M001975,2026-08-06,V0175,Corrective,Electrical,6218.14,4.2,Completed,2027-02-02
+M000322,2026-08-07,V0052,Corrective,Brakes,7406.01,51.6,Completed,2026-10-27
+M001183,2026-08-07,V0195,Preventive,Oil & Filters,310.96,1.6,Completed,2027-01-20
+M002243,2026-08-07,V0020,Preventive,Oil & Filters,2193.12,4.6,Completed,2027-01-06
+M002358,2026-08-07,V0280,Tires,Tire Replacement,589.63,8.4,Completed,2026-11-15
+M000015,2026-08-08,V0296,Corrective,AC System,9337.82,71.2,Completed,2026-10-13
+M000521,2026-08-08,V0142,Corrective,AC System,6336.43,2.3,Completed,2027-02-02
+M002156,2026-08-08,V0088,Corrective,Brakes,6420.83,51.0,Completed,2026-12-22
+M000088,2026-08-09,V0108,Inspection,Periodic Inspection,680.33,6.6,Completed,2026-10-11
+M001392,2026-08-09,V0002,Corrective,Engine,4604.27,15.2,Completed,2026-11-20
+M001739,2026-08-09,V0177,Preventive,Oil & Filters,274.5,2.9,In Progress,2026-12-15
+M001132,2026-08-10,V0301,Inspection,Periodic Inspection,443.1,6.2,Completed,2027-01-06
+M001562,2026-08-10,V0123,Corrective,Electrical,2289.59,27.8,Completed,2026-12-09
+M001745,2026-08-10,V0028,Corrective,Electrical,8909.26,17.1,Completed,2026-10-19
+M001972,2026-08-10,V0073,Corrective,Engine,3779.4,33.0,Completed,2026-11-12
+M000427,2026-08-11,V0173,Preventive,Oil & Filters,749.08,4.0,Completed,2027-01-02
+M001107,2026-08-11,V0264,Corrective,Brakes,4226.36,64.3,Completed,2027-01-31
+M001464,2026-08-11,V0111,Preventive,Oil & Filters,814.47,4.0,Completed,2026-12-16
+M001639,2026-08-11,V0077,Preventive,Scheduled Service,552.48,6.8,Completed,2026-10-27
+M000056,2026-08-12,V0153,Preventive,Oil & Filters,1447.22,4.1,Completed,2027-01-15
+M001250,2026-08-13,V0041,Preventive,Scheduled Service,1148.41,5.7,Completed,2026-12-05
+M001752,2026-08-13,V0113,Tires,Tire Replacement,1342.13,5.7,Completed,2027-01-24
+M002048,2026-08-13,V0063,Corrective,Engine,8451.34,5.7,Completed,2026-11-24
+M000447,2026-08-14,V0206,Inspection,Periodic Inspection,1274.87,4.0,Completed,2026-10-18
+M000723,2026-08-14,V0303,Preventive,Oil & Filters,416.87,9.7,Completed,2026-11-17
+M000776,2026-08-14,V0066,Corrective,Electrical,6407.13,46.1,Completed,2026-11-28
+M001187,2026-08-14,V0150,Preventive,Oil & Filters,510.35,7.1,Completed,2026-12-17
+M001611,2026-08-14,V0123,Corrective,Electrical,6104.22,61.3,Completed,2026-10-23
+M000150,2026-08-15,V0035,Corrective,Brakes,6255.51,34.9,Completed,2026-11-06
+M000209,2026-08-15,V0077,Corrective,Brakes,4197.08,6.1,In Progress,2027-01-31
+M000323,2026-08-15,V0032,Inspection,Periodic Inspection,2152.09,9.7,Completed,2026-12-14
+M000498,2026-08-15,V0001,Corrective,Brakes,6110.95,67.0,Completed,2026-12-29
+M000606,2026-08-15,V0181,Inspection,Periodic Inspection,1988.18,9.3,In Progress,2026-11-30
+M000719,2026-08-15,V0135,Corrective,Engine,7709.32,3.4,Completed,2027-02-11
+M000778,2026-08-15,V0106,Corrective,Electrical,5864.37,49.3,In Progress,2027-01-02
+M001118,2026-08-15,V0175,Preventive,Scheduled Service,892.45,3.3,Completed,2026-12-03
+M001798,2026-08-15,V0092,Corrective,Brakes,5107.66,29.8,Completed,2027-01-24
+M001965,2026-08-15,V0304,Corrective,AC System,1790.07,69.1,Completed,2026-12-12
+M001987,2026-08-15,V0250,Preventive,Scheduled Service,458.13,2.2,Completed,2027-02-10
+M002147,2026-08-15,V0289,Tires,Tire Replacement,1096.34,6.0,Completed,2027-02-03
+M000929,2026-08-16,V0047,Tires,Tire Replacement,442.63,9.1,Completed,2026-12-15
+M001363,2026-08-16,V0120,Inspection,Periodic Inspection,1330.09,7.9,Completed,2026-11-28
+M001519,2026-08-16,V0135,Corrective,Brakes,5700.72,32.4,Completed,2026-11-08
+M001386,2026-08-17,V0070,Preventive,Oil & Filters,2182.09,9.8,Completed,2026-12-04
+M000733,2026-08-18,V0041,Corrective,Engine,5114.57,44.8,Completed,2026-12-10
+M001440,2026-08-18,V0132,Corrective,Electrical,1970.09,65.0,Completed,2026-11-10
+M001676,2026-08-18,V0259,Corrective,AC System,4043.36,48.7,Completed,2027-01-19
+M001931,2026-08-18,V0068,Corrective,Electrical,3325.51,51.6,Completed,2026-11-12
+M001958,2026-08-18,V0041,Corrective,AC System,8421.84,15.6,Completed,2026-11-20
+M000701,2026-08-19,V0171,Corrective,AC System,9063.9,49.3,Completed,2026-11-14
+M001237,2026-08-19,V0121,Tires,Tire Replacement,807.36,5.6,In Progress,2026-11-18
+M001390,2026-08-19,V0253,Preventive,Oil & Filters,1483.28,1.9,Completed,2026-11-30
+M002348,2026-08-19,V0288,Corrective,Electrical,8113.79,33.9,Completed,2027-01-05
+M002381,2026-08-19,V0121,Corrective,Brakes,7509.57,49.1,Completed,2026-11-05
+M002075,2026-08-20,V0061,Corrective,Electrical,8722.32,51.0,Completed,2026-12-09
+M000123,2026-08-21,V0052,Preventive,Oil & Filters,2172.27,7.3,Completed,2027-02-13
+M000337,2026-08-21,V0078,Tires,Tire Replacement,874.68,6.9,Completed,2027-01-04
+M001416,2026-08-21,V0047,Corrective,AC System,419.1,46.4,Completed,2026-10-20
+M001575,2026-08-21,V0116,Tires,Tire Replacement,1886.26,2.5,Completed,2026-11-11
+M000569,2026-08-22,V0294,Preventive,Oil & Filters,2102.91,4.4,Completed,2027-01-31
+M002136,2026-08-22,V0055,Corrective,Brakes,6461.0,66.2,Completed,2026-10-23
+M000164,2026-08-23,V0057,Corrective,AC System,252.17,36.5,Completed,2026-12-03
+M002362,2026-08-24,V0318,Inspection,Periodic Inspection,549.82,3.4,Completed,2026-10-30
+M000365,2026-08-25,V0013,Corrective,AC System,9019.75,21.8,Completed,2026-12-30
+M000727,2026-08-26,V0319,Corrective,Brakes,250.29,37.9,Completed,2026-10-29
+M002266,2026-08-26,V0219,Corrective,Brakes,8352.74,55.4,Completed,2026-12-04
+M000385,2026-08-27,V0238,Preventive,Scheduled Service,1890.63,3.9,Completed,2027-02-08
+M000922,2026-08-27,V0232,Corrective,Electrical,3219.51,51.0,Completed,2027-02-01
+M001050,2026-08-27,V0247,Corrective,AC System,6416.83,28.2,In Progress,2027-01-23
+M001293,2026-08-27,V0246,Inspection,Periodic Inspection,2061.38,2.6,Completed,2027-02-18
+M001724,2026-08-27,V0161,Corrective,Brakes,5170.02,54.0,Completed,2026-12-12
+M000059,2026-08-28,V0229,Corrective,AC System,3855.18,22.5,Completed,2026-12-02
+M000541,2026-08-28,V0219,Tires,Tire Replacement,1265.23,7.0,Completed,2027-02-11
+M000581,2026-08-28,V0069,Corrective,AC System,8923.53,56.0,Completed,2026-12-09
+M000620,2026-08-28,V0176,Preventive,Scheduled Service,313.05,7.4,Completed,2026-11-12
+M000822,2026-08-28,V0106,Inspection,Periodic Inspection,1835.74,1.9,Completed,2026-12-14
+M000949,2026-08-28,V0234,Corrective,Engine,296.65,38.9,Completed,2027-02-14
+M001272,2026-08-28,V0121,Preventive,Scheduled Service,1634.0,7.3,Completed,2027-01-24
+M001841,2026-08-28,V0076,Corrective,AC System,2597.91,23.3,Completed,2026-11-01
+M002255,2026-08-29,V0288,Preventive,Scheduled Service,1254.09,1.3,Completed,2026-12-04
+M000097,2026-08-30,V0269,Corrective,Electrical,308.18,4.4,In Progress,2026-10-31
+M001202,2026-08-30,V0084,Corrective,AC System,2609.89,27.2,Completed,2026-11-07
+M001247,2026-08-30,V0007,Inspection,Periodic Inspection,1438.12,1.9,Completed,2026-12-04
+M001714,2026-08-30,V0172,Corrective,Electrical,4418.9,70.9,Completed,2027-01-27
+M001919,2026-08-30,V0290,Tires,Tire Replacement,1008.71,8.1,Completed,2026-11-14
+M000412,2026-08-31,V0045,Preventive,Scheduled Service,1997.82,1.3,Completed,2027-01-10
+M000995,2026-08-31,V0103,Corrective,AC System,1504.34,16.0,Completed,2026-12-04
+M001684,2026-09-01,V0172,Corrective,AC System,8332.49,14.9,Completed,2027-01-30
+M002069,2026-09-01,V0257,Preventive,Scheduled Service,1641.26,2.8,Completed,2026-12-08
+M001100,2026-09-02,V0011,Inspection,Periodic Inspection,2055.1,5.7,Completed,2027-01-27
+M000725,2026-09-03,V0161,Preventive,Oil & Filters,678.95,8.0,Completed,2027-02-18
+M001907,2026-09-03,V0085,Tires,Tire Replacement,1020.78,7.8,In Progress,2026-12-15
+M000811,2026-09-04,V0283,Corrective,Brakes,6943.89,21.5,Completed,2026-12-22
+M001029,2026-09-04,V0182,Tires,Tire Replacement,1164.13,6.9,Completed,2026-12-10
+M001358,2026-09-04,V0319,Preventive,Oil & Filters,2129.96,7.6,Completed,2027-01-24
+M002081,2026-09-04,V0086,Corrective,AC System,8088.91,27.6,Completed,2026-12-26
+M001491,2026-09-05,V0100,Corrective,Engine,8955.7,58.7,In Progress,2027-01-21
+M002252,2026-09-05,V0186,Corrective,Brakes,304.26,36.2,Completed,2026-11-19
+M000456,2026-09-06,V0242,Corrective,AC System,1942.3,28.1,Completed,2027-01-30
+M001296,2026-09-06,V0181,Corrective,Engine,8539.7,40.8,Completed,2027-02-10
+M002342,2026-09-06,V0013,Preventive,Oil & Filters,755.25,2.2,In Progress,2026-11-26
+M000127,2026-09-07,V0191,Corrective,Electrical,2989.53,17.9,Completed,2027-01-11
+M002267,2026-09-07,V0297,Inspection,Periodic Inspection,669.67,9.4,Completed,2026-12-01
+M001949,2026-09-08,V0120,Corrective,AC System,5699.03,52.6,Completed,2027-01-08
+M002127,2026-09-08,V0048,Corrective,AC System,348.59,12.5,Completed,2026-11-12
+M001261,2026-09-09,V0099,Corrective,Brakes,8123.88,66.3,Completed,2026-11-18
+M002228,2026-09-09,V0088,Corrective,Engine,3948.86,38.4,Completed,2027-02-04
+M000576,2026-09-10,V0147,Corrective,Engine,7337.36,31.6,Completed,2027-02-17
+M000883,2026-09-10,V0128,Tires,Tire Replacement,1231.74,5.0,Completed,2027-01-05
+M001867,2026-09-10,V0019,Preventive,Oil & Filters,761.22,9.6,Completed,2027-02-01
+M001208,2026-09-11,V0145,Inspection,Periodic Inspection,927.61,3.8,Completed,2027-02-10
+M002117,2026-09-11,V0270,Corrective,Electrical,9099.53,62.9,Completed,2027-02-10
+M000406,2026-09-12,V0274,Preventive,Scheduled Service,191.02,5.1,Completed,2027-02-28
+M001587,2026-09-12,V0132,Inspection,Periodic Inspection,372.93,8.7,Completed,2026-12-14
+M002188,2026-09-12,V0290,Corrective,Engine,7485.69,63.7,Completed,2027-01-02
+M000090,2026-09-13,V0188,Preventive,Oil & Filters,209.71,6.0,Completed,2027-01-06
+M001896,2026-09-13,V0043,Tires,Tire Replacement,788.57,2.1,Completed,2027-01-14
+M002082,2026-09-13,V0278,Corrective,Brakes,8548.44,69.7,In Progress,2027-02-22
+M002217,2026-09-13,V0099,Preventive,Scheduled Service,1749.33,9.4,Completed,2027-01-28
+M002303,2026-09-13,V0109,Inspection,Periodic Inspection,655.68,3.9,Completed,2026-11-28
+M000078,2026-09-14,V0199,Tires,Tire Replacement,293.39,1.8,Completed,2026-12-11
+M000132,2026-09-14,V0184,Corrective,AC System,8878.12,46.0,Completed,2027-03-06
+M000512,2026-09-15,V0050,Corrective,AC System,908.7,8.8,Completed,2027-01-18
+M000643,2026-09-15,V0312,Corrective,Brakes,7760.68,62.1,Completed,2026-12-22
+M001360,2026-09-15,V0030,Corrective,Electrical,7774.5,59.0,Completed,2027-02-09
+M001090,2026-09-16,V0016,Corrective,Electrical,6374.97,57.9,Completed,2027-02-11
+M002320,2026-09-16,V0024,Preventive,Oil & Filters,334.87,8.7,Completed,2026-12-11
+M002382,2026-09-16,V0293,Corrective,Brakes,2786.08,42.0,Completed,2026-12-02
+M000147,2026-09-17,V0245,Preventive,Oil & Filters,814.7,4.2,In Progress,2027-03-09
+M001073,2026-09-17,V0291,Corrective,Engine,4081.01,11.8,Completed,2026-12-31
+M002296,2026-09-17,V0080,Preventive,Scheduled Service,248.29,1.8,Completed,2027-02-02
+M000438,2026-09-18,V0290,Preventive,Scheduled Service,926.11,1.5,Completed,2027-03-13
+M001151,2026-09-18,V0090,Corrective,Electrical,9471.72,9.4,Completed,2026-11-24
+M001419,2026-09-18,V0113,Inspection,Periodic Inspection,2010.93,1.7,Completed,2027-01-20
+M001757,2026-09-18,V0059,Preventive,Oil & Filters,1602.61,3.6,Completed,2026-12-06
+M000604,2026-09-19,V0113,Corrective,AC System,1162.91,16.5,Completed,2027-03-12
+M000747,2026-09-19,V0221,Tires,Tire Replacement,829.14,1.5,Completed,2027-01-22
+M000819,2026-09-19,V0262,Corrective,Electrical,3871.97,49.8,Completed,2027-02-01
+M001792,2026-09-19,V0075,Inspection,Periodic Inspection,1321.83,5.5,Completed,2027-02-07
+M001962,2026-09-20,V0130,Corrective,Brakes,1517.67,36.8,Completed,2027-03-19
+M001979,2026-09-20,V0102,Corrective,Electrical,2647.41,56.4,Completed,2027-02-09
+M000183,2026-09-21,V0074,Tires,Tire Replacement,2049.97,7.6,Completed,2027-02-01
+M000262,2026-09-21,V0258,Inspection,Periodic Inspection,1083.0,5.0,Completed,2027-02-09
+M000840,2026-09-21,V0029,Preventive,Oil & Filters,996.68,7.4,Completed,2027-01-26
+M001280,2026-09-21,V0313,Preventive,Oil & Filters,223.39,7.1,Completed,2027-02-02
+M001301,2026-09-21,V0124,Corrective,Brakes,4149.82,51.2,Completed,2027-02-08
+M000586,2026-09-22,V0147,Corrective,Electrical,7242.06,7.5,Completed,2027-02-19
+M001372,2026-09-22,V0017,Corrective,Brakes,2986.72,26.5,Completed,2027-03-11
+M001484,2026-09-23,V0079,Preventive,Scheduled Service,1311.25,1.8,Completed,2026-12-02
+M000459,2026-09-24,V0234,Preventive,Oil & Filters,1680.85,7.9,Completed,2027-01-12
+M000549,2026-09-24,V0310,Corrective,Engine,4025.02,15.7,Completed,2027-03-22
+M000633,2026-09-24,V0082,Preventive,Scheduled Service,683.86,3.0,Completed,2026-12-24
+M002002,2026-09-24,V0056,Corrective,AC System,1506.88,59.4,Completed,2027-03-22
+M002054,2026-09-24,V0022,Preventive,Oil & Filters,579.22,2.1,Completed,2027-02-26
+M002118,2026-09-24,V0160,Tires,Tire Replacement,211.8,8.7,Completed,2026-11-23
+M000052,2026-09-25,V0074,Inspection,Periodic Inspection,1051.21,8.0,Completed,2027-01-28
+M001018,2026-09-25,V0177,Corrective,AC System,7102.15,43.5,Completed,2027-03-06
+M001184,2026-09-25,V0111,Preventive,Scheduled Service,1875.43,2.7,Completed,2026-11-29
+M001322,2026-09-25,V0109,Preventive,Scheduled Service,956.88,7.0,Completed,2026-12-06
+M001361,2026-09-25,V0173,Preventive,Scheduled Service,687.23,1.1,Completed,2027-02-28
+M001339,2026-09-26,V0187,Corrective,Engine,5490.65,68.3,Completed,2027-01-20
+M001364,2026-09-26,V0271,Corrective,Electrical,5166.53,27.8,Completed,2027-02-24
+M001998,2026-09-26,V0220,Corrective,Brakes,7779.88,14.4,Completed,2027-03-13
+M001785,2026-09-27,V0291,Corrective,Brakes,3137.5,67.9,Completed,2026-12-22
+M002137,2026-09-27,V0011,Corrective,AC System,333.41,35.1,Completed,2026-12-29
+M000229,2026-09-28,V0319,Corrective,AC System,8566.03,11.4,Completed,2026-12-20
+M001138,2026-09-28,V0049,Corrective,AC System,5847.24,52.4,Completed,2027-01-03
+M001407,2026-09-28,V0277,Preventive,Oil & Filters,487.25,7.2,Completed,2026-11-29
+M001636,2026-09-28,V0232,Corrective,AC System,7124.07,39.5,Completed,2026-12-07
+M001953,2026-09-28,V0065,Corrective,Electrical,2491.07,14.7,Completed,2026-12-05
+M001959,2026-09-28,V0194,Preventive,Oil & Filters,1196.78,7.7,Completed,2027-01-21
+M000992,2026-09-29,V0220,Tires,Tire Replacement,813.69,7.2,Completed,2027-03-22
+M001913,2026-09-29,V0063,Corrective,Electrical,4149.77,27.1,Completed,2027-02-05
+M001922,2026-09-29,V0138,Tires,Tire Replacement,1942.29,4.7,Completed,2026-12-01
+M000062,2026-09-30,V0177,Preventive,Scheduled Service,2187.1,2.7,Completed,2027-03-20
+M000111,2026-09-30,V0195,Corrective,Brakes,743.26,20.6,Completed,2027-03-09
+M000794,2026-09-30,V0177,Preventive,Scheduled Service,1133.08,3.7,Completed,2026-12-29
+M000940,2026-09-30,V0088,Corrective,Engine,4708.97,28.3,Completed,2026-12-21
+M001599,2026-09-30,V0088,Inspection,Periodic Inspection,1085.38,5.1,Completed,2027-03-23
+M002339,2026-09-30,V0318,Tires,Tire Replacement,530.47,2.7,Completed,2027-02-14
+M001169,2026-10-01,V0289,Corrective,AC System,1381.12,27.9,Completed,2027-03-29
+M002097,2026-10-01,V0271,Preventive,Oil & Filters,810.77,4.2,Completed,2027-01-18
+M002258,2026-10-01,V0210,Corrective,AC System,3993.25,17.3,Completed,2026-12-30
+M000807,2026-10-02,V0232,Preventive,Scheduled Service,1882.17,1.1,Completed,2027-03-13
+M001200,2026-10-02,V0178,Corrective,Electrical,1909.7,15.4,Completed,2027-03-31
+M001527,2026-10-02,V0131,Corrective,Electrical,6781.28,21.1,Completed,2027-03-11
+M002155,2026-10-02,V0248,Corrective,Electrical,3175.95,13.5,Completed,2026-12-06
+M000464,2026-10-03,V0113,Corrective,Engine,5495.53,54.5,Completed,2027-03-18
+M002129,2026-10-03,V0171,Corrective,Electrical,6859.17,38.6,Completed,2026-12-28
+M000204,2026-10-04,V0019,Inspection,Periodic Inspection,2110.45,9.2,In Progress,2027-03-29
+M000734,2026-10-05,V0154,Tires,Tire Replacement,1913.25,8.4,Completed,2027-01-24
+M001257,2026-10-05,V0171,Preventive,Oil & Filters,876.43,3.7,Completed,2027-03-21
+M001320,2026-10-05,V0187,Corrective,Electrical,6044.71,35.3,Completed,2027-02-18
+M001541,2026-10-05,V0123,Corrective,Electrical,3155.09,9.0,Completed,2026-12-18
+M002219,2026-10-05,V0221,Preventive,Scheduled Service,563.15,1.1,Completed,2027-03-18
+M000131,2026-10-06,V0186,Corrective,Engine,1512.05,63.9,Completed,2027-01-26
+M000670,2026-10-06,V0171,Corrective,Electrical,8229.5,70.9,Completed,2027-03-11
+M001693,2026-10-06,V0106,Corrective,Engine,2568.4,55.6,Completed,2026-12-22
+M001761,2026-10-06,V0231,Inspection,Periodic Inspection,1043.84,7.5,Completed,2027-02-04
+M000861,2026-10-07,V0242,Inspection,Periodic Inspection,1790.39,6.1,Completed,2026-12-08
+M001015,2026-10-07,V0098,Corrective,Electrical,354.89,50.9,Completed,2026-12-12
+M001462,2026-10-07,V0074,Corrective,Engine,1852.91,20.3,Completed,2027-01-30
+M001649,2026-10-07,V0251,Corrective,AC System,7163.23,13.8,Completed,2027-01-30
+M000281,2026-10-08,V0218,Preventive,Oil & Filters,1114.33,6.0,Completed,2027-02-16
+M000436,2026-10-08,V0208,Inspection,Periodic Inspection,907.51,8.2,Completed,2027-04-02
+M000450,2026-10-08,V0312,Corrective,Electrical,2140.32,46.7,Completed,2027-03-28
+M001031,2026-10-08,V0121,Preventive,Oil & Filters,1685.17,5.5,Completed,2027-04-04
+M001287,2026-10-08,V0186,Tires,Tire Replacement,1878.41,9.9,Completed,2027-03-20
+M001947,2026-10-08,V0270,Tires,Tire Replacement,734.48,8.3,Completed,2027-02-01
+M001067,2026-10-09,V0031,Inspection,Periodic Inspection,2046.99,6.9,Completed,2027-03-13
+M001282,2026-10-09,V0110,Inspection,Periodic Inspection,849.54,8.4,Completed,2027-01-04
+M001530,2026-10-09,V0053,Corrective,Brakes,4995.96,4.7,Completed,2027-03-23
+M000120,2026-10-10,V0095,Corrective,Brakes,8630.36,46.3,Completed,2027-03-30
+M000143,2026-10-10,V0087,Tires,Tire Replacement,831.38,4.9,Completed,2027-01-25
+M001964,2026-10-10,V0024,Tires,Tire Replacement,963.55,2.4,Completed,2027-03-29
+M000673,2026-10-11,V0081,Corrective,Engine,7327.08,23.0,Completed,2027-01-31
+M000881,2026-10-11,V0297,Preventive,Scheduled Service,197.23,1.4,Completed,2027-01-14
+M001389,2026-10-11,V0071,Preventive,Scheduled Service,280.14,4.6,In Progress,2027-01-17
+M001833,2026-10-11,V0250,Preventive,Scheduled Service,2156.69,3.7,Completed,2027-03-14
+M000106,2026-10-12,V0252,Corrective,Electrical,8178.74,40.2,Completed,2027-01-13
+M000904,2026-10-12,V0093,Corrective,AC System,3092.88,66.8,Completed,2027-03-24
+M001538,2026-10-12,V0127,Tires,Tire Replacement,1896.29,9.0,Completed,2026-12-25
+M001813,2026-10-12,V0064,Corrective,Engine,7476.26,27.0,Completed,2027-02-21
+M002124,2026-10-12,V0151,Tires,Tire Replacement,1395.97,6.3,Completed,2027-03-08
+M001024,2026-10-13,V0201,Tires,Tire Replacement,504.66,6.7,Completed,2026-12-18
+M001373,2026-10-13,V0118,Inspection,Periodic Inspection,900.47,4.6,Completed,2027-01-13
+M001517,2026-10-13,V0069,Tires,Tire Replacement,1177.66,9.6,Completed,2027-04-06
+M002093,2026-10-13,V0180,Preventive,Scheduled Service,2192.28,9.9,In Progress,2027-04-11
+M000017,2026-10-14,V0056,Corrective,Brakes,5136.08,40.2,Completed,2027-02-16
+M000515,2026-10-14,V0080,Inspection,Periodic Inspection,521.62,7.5,Completed,2027-01-29
+M001123,2026-10-14,V0020,Corrective,Electrical,9229.15,37.0,Completed,2027-02-21
+M001182,2026-10-14,V0080,Tires,Tire Replacement,1395.68,5.2,Completed,2027-04-11
+M001606,2026-10-14,V0158,Corrective,AC System,4000.65,23.5,Completed,2027-03-18
+M001734,2026-10-14,V0272,Preventive,Oil & Filters,1411.21,5.1,Completed,2027-04-11
+M001812,2026-10-14,V0218,Corrective,AC System,1159.42,31.2,Completed,2026-12-31
+M000179,2026-10-15,V0167,Corrective,AC System,8294.48,18.7,Completed,2027-02-02
+M000708,2026-10-15,V0071,Tires,Tire Replacement,1875.37,1.9,Completed,2027-02-23
+M001273,2026-10-15,V0218,Inspection,Periodic Inspection,1856.46,9.1,Completed,2026-12-16
+M001877,2026-10-15,V0215,Corrective,Brakes,5505.61,30.4,Completed,2026-12-17
+M001935,2026-10-15,V0002,Preventive,Scheduled Service,928.53,4.1,Completed,2027-03-09
+M002009,2026-10-15,V0064,Corrective,Brakes,9320.95,69.6,Completed,2027-01-23
+M002141,2026-10-15,V0003,Corrective,Electrical,8967.12,55.9,Completed,2027-03-05
+M000303,2026-10-16,V0268,Inspection,Periodic Inspection,1952.47,5.9,Completed,2027-02-18
+M002253,2026-10-16,V0001,Corrective,AC System,6840.16,46.1,Completed,2026-12-20
+M002295,2026-10-16,V0049,Corrective,Electrical,5051.81,31.6,Completed,2026-12-25
+M000051,2026-10-18,V0240,Corrective,Brakes,7882.41,68.1,Completed,2027-02-09
+M000561,2026-10-18,V0159,Corrective,Engine,2735.08,30.8,Completed,2027-04-07
+M001742,2026-10-18,V0296,Corrective,Brakes,6642.27,40.3,Completed,2027-02-02
+M000396,2026-10-19,V0155,Preventive,Oil & Filters,1827.42,4.1,Completed,2027-01-20
+M000615,2026-10-19,V0074,Inspection,Periodic Inspection,1783.89,2.0,Completed,2027-01-28
+M001057,2026-10-19,V0169,Preventive,Scheduled Service,676.55,6.8,Completed,2027-04-09
+M000605,2026-10-20,V0069,Preventive,Oil & Filters,2173.73,5.8,Completed,2027-02-03
+M002397,2026-10-20,V0184,Corrective,Electrical,8984.78,58.1,In Progress,2027-02-25
+M000175,2026-10-21,V0100,Corrective,Brakes,2810.46,7.0,Completed,2026-12-26
+M001037,2026-10-21,V0311,Preventive,Oil & Filters,584.7,1.2,Completed,2026-12-30
+M001283,2026-10-21,V0017,Corrective,Engine,715.29,36.9,Completed,2027-01-03
+M001521,2026-10-21,V0025,Corrective,Engine,1478.37,29.0,Completed,2027-01-04
+M001572,2026-10-21,V0055,Inspection,Periodic Inspection,641.44,2.4,Completed,2027-03-30
+M000318,2026-10-22,V0224,Inspection,Periodic Inspection,755.39,2.2,Completed,2027-01-15
+M000380,2026-10-22,V0229,Preventive,Oil & Filters,1958.38,3.2,Completed,2027-03-11
+M001012,2026-10-22,V0253,Preventive,Scheduled Service,1620.25,3.1,Completed,2027-03-23
+M001437,2026-10-22,V0130,Corrective,Brakes,1254.81,37.4,Completed,2027-04-11
+M001892,2026-10-22,V0204,Tires,Tire Replacement,560.69,8.9,Completed,2027-03-23
+M001926,2026-10-22,V0088,Preventive,Scheduled Service,2079.16,5.0,Completed,2027-01-04
+M000433,2026-10-23,V0154,Preventive,Scheduled Service,1360.83,8.0,Completed,2027-02-22
+M000897,2026-10-23,V0017,Corrective,Engine,4372.63,69.5,Completed,2027-01-05
+M001094,2026-10-23,V0195,Preventive,Oil & Filters,2001.6,9.1,Completed,2027-02-08
+M001917,2026-10-23,V0247,Tires,Tire Replacement,801.74,3.2,Completed,2027-01-05
+M002257,2026-10-23,V0217,Preventive,Scheduled Service,2064.06,6.0,Completed,2027-01-25
+M002275,2026-10-23,V0046,Corrective,Engine,8184.59,14.7,Completed,2027-01-31
+M001866,2026-10-24,V0220,Corrective,Engine,9342.31,39.7,In Progress,2026-12-30
+M002357,2026-10-24,V0297,Preventive,Scheduled Service,1922.87,8.9,Completed,2027-02-06
+M000899,2026-10-25,V0128,Preventive,Scheduled Service,535.29,8.2,Completed,2027-01-19
+M001526,2026-10-25,V0224,Preventive,Oil & Filters,646.54,1.0,Completed,2027-01-18
+M001566,2026-10-25,V0215,Tires,Tire Replacement,2161.19,3.0,Completed,2027-02-22
+M002160,2026-10-25,V0294,Corrective,AC System,2368.99,6.5,Completed,2027-04-04
+M000585,2026-10-26,V0144,Corrective,Engine,2564.76,17.9,Completed,2027-04-05
+M000802,2026-10-26,V0140,Corrective,Electrical,5715.0,23.2,Completed,2027-01-02
+M001170,2026-10-26,V0051,Corrective,Brakes,688.71,49.6,In Progress,2027-03-16
+M001760,2026-10-26,V0130,Corrective,AC System,6663.06,31.9,Completed,2027-01-18
+M000551,2026-10-27,V0166,Corrective,Engine,9213.72,33.7,Completed,2027-02-26
+M001221,2026-10-27,V0068,Inspection,Periodic Inspection,227.5,2.4,Completed,2027-01-19
+M001695,2026-10-27,V0223,Corrective,Brakes,5804.36,12.9,Completed,2027-04-17
+M001997,2026-10-27,V0180,Corrective,Engine,9308.51,40.2,Completed,2027-04-11
+M000369,2026-10-28,V0019,Tires,Tire Replacement,1181.28,5.2,Completed,2027-01-10
+M000976,2026-10-28,V0014,Corrective,Brakes,4610.75,34.1,Completed,2027-01-21
+M001097,2026-10-28,V0001,Corrective,AC System,7957.22,39.8,Completed,2027-02-08
+M001680,2026-10-28,V0087,Corrective,Engine,5707.85,46.2,Completed,2026-12-28
+M000367,2026-10-29,V0039,Preventive,Scheduled Service,1901.05,8.2,Completed,2027-01-04
+M001096,2026-10-29,V0141,Corrective,AC System,1881.47,59.1,Completed,2027-03-01
+M001627,2026-10-29,V0298,Corrective,Engine,8326.4,22.8,Completed,2027-03-13
+M001648,2026-10-29,V0169,Corrective,Electrical,4829.79,28.0,Completed,2027-03-09
+M001924,2026-10-29,V0108,Corrective,Electrical,8612.66,32.1,Completed,2027-04-19
+M000002,2026-10-30,V0156,Corrective,Brakes,539.94,23.9,Completed,2027-02-06
+M000497,2026-10-30,V0258,Corrective,Engine,8211.86,38.7,Completed,2027-03-06
+M000823,2026-10-30,V0237,Inspection,Periodic Inspection,1061.89,4.9,Completed,2027-04-26
+M000928,2026-10-30,V0232,Preventive,Oil & Filters,1241.54,6.1,Completed,2027-04-26
+M001489,2026-10-30,V0080,Corrective,Electrical,4903.04,56.2,Completed,2027-02-09
+M001019,2026-10-31,V0296,Corrective,Engine,5024.96,33.7,Completed,2027-04-03
+M001438,2026-10-31,V0130,Corrective,Electrical,1500.54,39.6,Completed,2027-02-21
+M002316,2026-10-31,V0038,Preventive,Oil & Filters,1326.69,3.0,Completed,2027-03-20
+M000435,2026-11-01,V0016,Corrective,Brakes,3133.8,43.5,Completed,2027-04-12
+M000437,2026-11-01,V0139,Inspection,Periodic Inspection,1252.38,4.4,Completed,2027-03-07
+M000462,2026-11-01,V0183,Preventive,Oil & Filters,1215.65,9.7,Completed,2027-04-10
+M000655,2026-11-01,V0247,Corrective,AC System,2197.98,33.2,Completed,2027-02-11
+M001251,2026-11-01,V0184,Corrective,Engine,7441.66,7.4,Completed,2027-03-18
+M001968,2026-11-01,V0151,Preventive,Scheduled Service,1787.5,5.2,Completed,2027-02-11
+M000142,2026-11-02,V0231,Preventive,Oil & Filters,1880.72,3.8,Completed,2027-01-03
+M001906,2026-11-02,V0204,Corrective,Brakes,4922.24,35.4,Completed,2027-01-15
+M002191,2026-11-02,V0172,Corrective,Engine,9456.61,11.6,Completed,2027-03-31
+M000942,2026-11-03,V0037,Corrective,Electrical,259.22,7.4,Completed,2027-03-15
+M001878,2026-11-03,V0221,Corrective,Brakes,6703.22,51.6,Completed,2027-02-26
+M001883,2026-11-03,V0192,Corrective,Electrical,2232.62,21.9,Completed,2027-02-25
+M000095,2026-11-04,V0311,Inspection,Periodic Inspection,296.71,5.4,Completed,2027-04-08
+M000241,2026-11-04,V0159,Corrective,Electrical,683.98,37.5,Completed,2027-01-28
+M000291,2026-11-04,V0226,Corrective,Electrical,2169.04,41.3,Completed,2027-01-06
+M000612,2026-11-04,V0106,Inspection,Periodic Inspection,851.27,1.2,Completed,2027-02-04
+M001145,2026-11-04,V0092,Corrective,Brakes,8200.91,67.7,Completed,2027-03-31
+M001690,2026-11-04,V0121,Preventive,Oil & Filters,1144.69,8.1,Completed,2027-03-18
+M002179,2026-11-04,V0190,Preventive,Oil & Filters,982.95,5.1,Completed,2027-03-22
+M001116,2026-11-05,V0040,Corrective,Brakes,8501.53,37.7,In Progress,2027-04-06
+M001309,2026-11-05,V0105,Inspection,Periodic Inspection,2158.56,8.2,In Progress,2027-02-11
+M001321,2026-11-05,V0204,Tires,Tire Replacement,230.95,3.2,Completed,2027-02-10
+M002068,2026-11-05,V0131,Corrective,Electrical,1500.56,22.4,Completed,2027-03-25
+M002280,2026-11-05,V0302,Corrective,Electrical,5107.6,2.2,Completed,2027-03-11
+M000170,2026-11-06,V0167,Tires,Tire Replacement,761.38,2.5,Completed,2027-03-23
+M000968,2026-11-06,V0265,Corrective,Brakes,3480.4,69.6,Completed,2027-04-11
+M001106,2026-11-06,V0155,Corrective,AC System,6888.36,21.4,Completed,2027-04-05
+M001229,2026-11-06,V0035,Corrective,AC System,1735.54,37.4,Completed,2027-03-15
+M001380,2026-11-06,V0304,Corrective,Brakes,6271.95,48.8,Completed,2027-01-16
+M001859,2026-11-06,V0214,Preventive,Scheduled Service,1466.78,8.5,Completed,2027-04-13
+M002391,2026-11-07,V0202,Corrective,Brakes,6802.0,57.8,Completed,2027-04-20
+M000765,2026-11-08,V0222,Tires,Tire Replacement,2005.53,8.1,Completed,2027-02-05
+M000416,2026-11-09,V0189,Tires,Tire Replacement,1905.4,2.4,Completed,2027-04-21
+M000849,2026-11-09,V0187,Inspection,Periodic Inspection,198.78,1.8,Completed,2027-03-22
+M001103,2026-11-09,V0242,Corrective,AC System,3864.38,4.1,Completed,2027-03-06
+M001574,2026-11-09,V0249,Corrective,AC System,9014.15,66.1,Completed,2027-04-03
+M002400,2026-11-09,V0243,Tires,Tire Replacement,260.84,5.3,Completed,2027-04-08
+M000488,2026-11-10,V0219,Corrective,Brakes,4426.98,67.1,Completed,2027-01-30
+M001226,2026-11-10,V0143,Tires,Tire Replacement,765.05,2.4,Completed,2027-01-10
+M002109,2026-11-10,V0063,Preventive,Scheduled Service,1055.61,6.0,Completed,2027-01-13
+M002230,2026-11-10,V0017,Inspection,Periodic Inspection,897.18,4.1,In Progress,2027-03-14
+M001397,2026-11-11,V0209,Preventive,Oil & Filters,2105.54,5.9,Completed,2027-05-03
+M001614,2026-11-11,V0123,Preventive,Oil & Filters,1984.66,8.8,Completed,2027-02-25
+M001666,2026-11-11,V0191,Corrective,Engine,1097.8,43.5,Completed,2027-03-17
+M000201,2026-11-12,V0047,Tires,Tire Replacement,1810.24,5.3,Completed,2027-04-18
+M000295,2026-11-12,V0275,Corrective,Brakes,8840.03,20.7,Completed,2027-01-18
+M000564,2026-11-12,V0046,Corrective,AC System,1673.54,26.0,Completed,2027-01-25
+M000862,2026-11-12,V0286,Corrective,Brakes,8214.14,36.2,Completed,2027-01-19
+M000934,2026-11-12,V0082,Corrective,Engine,6615.95,10.5,Completed,2027-01-11
+M001567,2026-11-12,V0182,Corrective,Electrical,7947.99,55.8,Completed,2027-04-27
+M001747,2026-11-12,V0010,Corrective,Brakes,474.73,10.8,Completed,2027-05-08
+M000578,2026-11-13,V0010,Corrective,AC System,465.9,69.4,Completed,2027-04-09
+M002089,2026-11-13,V0086,Corrective,Electrical,6804.49,5.9,Completed,2027-04-08
+M000915,2026-11-14,V0111,Corrective,Engine,8048.05,27.1,In Progress,2027-04-07
+M001228,2026-11-14,V0025,Corrective,AC System,1203.44,6.6,Completed,2027-02-23
+M001974,2026-11-14,V0117,Tires,Tire Replacement,611.58,3.0,Completed,2027-05-04
+M000278,2026-11-15,V0209,Corrective,Brakes,1119.01,48.7,Completed,2027-03-07
+M001043,2026-11-15,V0291,Corrective,AC System,7635.78,4.5,Completed,2027-04-21
+M001999,2026-11-15,V0099,Corrective,AC System,8829.69,57.3,Completed,2027-03-29
+M002377,2026-11-15,V0028,Tires,Tire Replacement,1183.95,3.2,Completed,2027-01-14
+M000627,2026-11-16,V0024,Tires,Tire Replacement,1341.87,1.2,Completed,2027-03-03
+M000864,2026-11-16,V0107,Preventive,Scheduled Service,776.12,7.8,Completed,2027-04-08
+M000951,2026-11-16,V0086,Corrective,Brakes,1901.93,12.5,Completed,2027-03-14
+M000573,2026-11-17,V0126,Preventive,Scheduled Service,305.48,2.7,Completed,2027-05-10
+M000711,2026-11-17,V0065,Corrective,AC System,331.05,61.0,Completed,2027-03-18
+M001245,2026-11-17,V0093,Preventive,Scheduled Service,1161.94,8.8,Completed,2027-04-07
+M001677,2026-11-17,V0073,Preventive,Scheduled Service,1771.06,7.8,Completed,2027-02-08
+M000199,2026-11-18,V0049,Inspection,Periodic Inspection,265.48,8.8,Completed,2027-02-07
+M000458,2026-11-18,V0078,Preventive,Oil & Filters,2082.05,4.3,Completed,2027-05-02
+M000518,2026-11-18,V0050,Corrective,Engine,7711.25,64.2,Completed,2027-04-29
+M000973,2026-11-18,V0027,Preventive,Scheduled Service,1226.99,8.1,Completed,2027-02-12
+M000198,2026-11-19,V0004,Corrective,Electrical,2323.92,17.7,Completed,2027-04-27
+M000300,2026-11-19,V0082,Corrective,AC System,6218.15,23.2,Completed,2027-04-05
+M001835,2026-11-19,V0091,Tires,Tire Replacement,2007.18,4.1,Completed,2027-04-27
+M001946,2026-11-19,V0042,Corrective,Electrical,4268.03,49.6,Completed,2027-05-04
+M000330,2026-11-20,V0089,Corrective,Engine,4457.39,13.9,Completed,2027-04-14
+M001461,2026-11-20,V0162,Corrective,Brakes,349.7,30.5,Completed,2027-04-27
+M001710,2026-11-20,V0208,Tires,Tire Replacement,763.99,3.0,Completed,2027-04-16
+M000107,2026-11-21,V0102,Preventive,Scheduled Service,499.61,7.7,Completed,2027-01-27
+M000176,2026-11-21,V0174,Corrective,Engine,3606.88,40.5,Completed,2027-04-25
+M000698,2026-11-21,V0126,Corrective,AC System,3773.61,45.0,Completed,2027-02-23
+M001047,2026-11-21,V0042,Corrective,Electrical,7662.33,19.9,In Progress,2027-05-14
+M001513,2026-11-21,V0070,Corrective,AC System,8910.56,31.0,Completed,2027-04-07
+M002173,2026-11-21,V0152,Preventive,Scheduled Service,1897.35,3.1,Completed,2027-04-05
+M000523,2026-11-22,V0228,Corrective,AC System,1706.44,25.9,Completed,2027-04-15
+M001506,2026-11-22,V0185,Corrective,Engine,7294.14,61.9,In Progress,2027-04-10
+M001175,2026-11-23,V0191,Corrective,Brakes,4558.62,16.2,Completed,2027-03-06
+M001368,2026-11-23,V0295,Inspection,Periodic Inspection,1839.77,8.2,Completed,2027-03-03
+M001431,2026-11-23,V0246,Corrective,Engine,3059.41,21.9,In Progress,2027-04-16
+M001754,2026-11-23,V0219,Corrective,AC System,9399.06,33.9,Completed,2027-02-24
+M000388,2026-11-24,V0290,Tires,Tire Replacement,628.76,5.0,Completed,2027-03-12
+M000428,2026-11-24,V0072,Tires,Tire Replacement,1262.78,6.4,Completed,2027-02-12
+M001697,2026-11-24,V0250,Tires,Tire Replacement,621.02,1.3,Completed,2027-04-20
+M001894,2026-11-24,V0135,Corrective,AC System,1289.96,32.0,Completed,2027-01-27
+M000783,2026-11-25,V0227,Preventive,Oil & Filters,1703.77,3.2,Completed,2027-04-16
+M001148,2026-11-25,V0118,Inspection,Periodic Inspection,639.83,2.6,Completed,2027-04-09
+M001385,2026-11-25,V0045,Corrective,Engine,5127.49,37.7,Completed,2027-02-24
+M001772,2026-11-25,V0258,Corrective,Brakes,8083.97,4.0,Completed,2027-02-17
+M000119,2026-11-26,V0250,Tires,Tire Replacement,1385.47,9.1,Completed,2027-03-24
+M000208,2026-11-26,V0032,Corrective,Brakes,588.55,48.4,Completed,2027-05-24
+M000993,2026-11-26,V0258,Preventive,Oil & Filters,2145.75,2.2,Completed,2027-03-13
+M001400,2026-11-26,V0104,Corrective,Engine,7152.49,46.0,Completed,2027-05-14
+M002254,2026-11-27,V0243,Corrective,AC System,7620.0,71.2,Completed,2027-04-17
+M000623,2026-11-28,V0277,Corrective,Engine,8425.48,62.4,Completed,2027-04-07
+M001030,2026-11-28,V0195,Corrective,AC System,5739.44,8.5,Completed,2027-03-18
+M001216,2026-11-28,V0293,Preventive,Oil & Filters,938.29,2.3,Completed,2027-05-10
+M001447,2026-11-28,V0108,Corrective,Brakes,3268.45,15.6,Completed,2027-04-09
+M000756,2026-11-29,V0183,Corrective,AC System,5708.84,30.2,Completed,2027-04-04
+M001085,2026-11-29,V0040,Corrective,AC System,6258.72,18.8,Completed,2027-05-19
+M001804,2026-11-29,V0023,Preventive,Scheduled Service,1297.97,9.6,Completed,2027-02-02
+M001908,2026-11-29,V0017,Inspection,Periodic Inspection,686.97,9.8,In Progress,2027-04-11
+M001955,2026-11-29,V0302,Preventive,Oil & Filters,1701.03,8.4,Completed,2027-03-14
+M002123,2026-11-29,V0264,Preventive,Scheduled Service,662.33,1.1,Completed,2027-02-11
+M001455,2026-11-30,V0185,Corrective,Electrical,2738.54,52.7,Completed,2027-02-03
+M001737,2026-11-30,V0280,Corrective,Brakes,5427.25,71.2,Completed,2027-05-05
+M001605,2026-12-01,V0107,Preventive,Oil & Filters,498.13,7.2,Completed,2027-02-17
+M002168,2026-12-01,V0027,Tires,Tire Replacement,1202.83,1.2,Completed,2027-04-15
+M000469,2026-12-02,V0120,Corrective,Engine,6853.22,44.6,Completed,2027-04-08
+M000560,2026-12-02,V0312,Corrective,AC System,6564.1,46.0,Completed,2027-03-07
+M000858,2026-12-02,V0132,Preventive,Oil & Filters,1486.8,3.5,Completed,2027-02-14
+M002121,2026-12-02,V0152,Inspection,Periodic Inspection,1454.95,7.3,Completed,2027-02-01
+M000205,2026-12-03,V0169,Corrective,AC System,5038.43,55.5,In Progress,2027-03-23
+M001020,2026-12-03,V0044,Inspection,Periodic Inspection,397.31,8.4,Completed,2027-02-25
+M001331,2026-12-03,V0293,Corrective,AC System,874.85,10.8,Completed,2027-03-12
+M002276,2026-12-03,V0163,Corrective,Electrical,4657.71,13.3,Completed,2027-05-22
+M000342,2026-12-04,V0040,Preventive,Scheduled Service,1781.1,5.6,Completed,2027-02-21
+M000423,2026-12-04,V0124,Preventive,Scheduled Service,728.42,8.4,Completed,2027-05-13
+M000618,2026-12-04,V0178,Corrective,Brakes,6074.16,56.0,Completed,2027-04-01
+M001083,2026-12-04,V0260,Inspection,Periodic Inspection,1750.21,1.8,Completed,2027-02-06
+M002283,2026-12-04,V0221,Corrective,Engine,6938.59,45.6,In Progress,2027-02-23
+M002333,2026-12-04,V0056,Corrective,Electrical,7196.85,38.7,Completed,2027-03-12
+M000663,2026-12-05,V0285,Inspection,Periodic Inspection,337.22,9.2,Completed,2027-04-06
+M001101,2026-12-05,V0281,Corrective,Engine,8942.79,8.3,Completed,2027-02-21
+M001726,2026-12-05,V0293,Corrective,AC System,460.82,14.5,Completed,2027-05-17
+M001776,2026-12-05,V0281,Corrective,Brakes,3216.01,50.3,Completed,2027-05-22
+M001889,2026-12-05,V0212,Corrective,Brakes,1715.98,5.0,Completed,2027-04-06
+M002000,2026-12-05,V0102,Preventive,Oil & Filters,1380.04,7.3,Completed,2027-04-09
+M000429,2026-12-06,V0248,Tires,Tire Replacement,452.79,2.0,Completed,2027-05-08
+M000930,2026-12-06,V0187,Preventive,Scheduled Service,1675.97,7.5,Completed,2027-05-13
+M000130,2026-12-07,V0212,Inspection,Periodic Inspection,1800.55,4.1,Completed,2027-02-18
+M000657,2026-12-07,V0191,Corrective,Brakes,4932.29,69.5,Completed,2027-05-18
+M001026,2026-12-07,V0310,Tires,Tire Replacement,385.38,5.5,Completed,2027-03-28
+M002037,2026-12-07,V0021,Corrective,Engine,2971.47,22.5,Completed,2027-02-07
+M001408,2026-12-08,V0212,Corrective,Engine,3479.1,62.9,Completed,2027-05-07
+M000730,2026-12-09,V0103,Preventive,Scheduled Service,208.96,2.8,Completed,2027-03-07
+M001537,2026-12-09,V0137,Corrective,Brakes,6544.36,11.0,Completed,2027-04-08
+M001556,2026-12-09,V0292,Inspection,Periodic Inspection,1529.53,2.5,Completed,2027-04-05
+M001818,2026-12-09,V0257,Preventive,Scheduled Service,285.08,7.6,Completed,2027-04-11
+M002233,2026-12-09,V0169,Preventive,Scheduled Service,586.3,4.6,In Progress,2027-02-24
+M002143,2026-12-10,V0063,Inspection,Periodic Inspection,1495.91,6.5,Completed,2027-05-27
+M001023,2026-12-11,V0020,Corrective,Brakes,8403.91,47.7,Completed,2027-04-30
+M002085,2026-12-11,V0071,Tires,Tire Replacement,2106.51,5.6,Completed,2027-03-31
+M000167,2026-12-12,V0245,Corrective,Engine,797.57,67.5,Completed,2027-05-04
+M000335,2026-12-12,V0287,Corrective,Electrical,5317.39,71.0,Completed,2027-04-14
+M001220,2026-12-12,V0051,Preventive,Oil & Filters,1771.96,2.3,Completed,2027-05-22
+M001225,2026-12-12,V0065,Corrective,Engine,1631.2,22.4,Completed,2027-04-13
+M001544,2026-12-12,V0161,Corrective,Electrical,7508.92,19.7,Completed,2027-02-21
+M001787,2026-12-12,V0295,Preventive,Scheduled Service,1859.46,1.2,Completed,2027-05-27
+M002028,2026-12-12,V0042,Corrective,Engine,3633.68,54.0,Completed,2027-03-14
+M002260,2026-12-12,V0104,Corrective,AC System,4422.56,26.0,Completed,2027-05-15
+M000141,2026-12-13,V0035,Corrective,Brakes,925.02,11.0,Completed,2027-02-13
+M001189,2026-12-13,V0042,Tires,Tire Replacement,1965.76,2.8,Completed,2027-05-21
+M002161,2026-12-13,V0071,Tires,Tire Replacement,760.45,2.6,Completed,2027-03-07
+M002284,2026-12-13,V0158,Tires,Tire Replacement,467.42,8.0,Completed,2027-05-07
+M000094,2026-12-14,V0240,Corrective,Electrical,7852.52,28.2,Completed,2027-05-22
+M000580,2026-12-14,V0179,Corrective,AC System,6901.45,69.7,Completed,2027-04-05
+M000857,2026-12-14,V0265,Preventive,Scheduled Service,1483.34,1.5,Completed,2027-02-27
+M001265,2026-12-14,V0005,Corrective,AC System,4364.07,39.2,Completed,2027-06-03
+M001370,2026-12-14,V0319,Inspection,Periodic Inspection,1473.05,7.6,Completed,2027-02-14
+M002273,2026-12-14,V0005,Tires,Tire Replacement,194.57,3.2,Completed,2027-04-29
+M000332,2026-12-15,V0194,Corrective,AC System,2674.6,32.4,Completed,2027-05-06
+M000691,2026-12-16,V0276,Corrective,AC System,7700.52,2.1,Completed,2027-04-28
+M002288,2026-12-16,V0127,Corrective,Electrical,9187.48,57.2,Completed,2027-04-01
+M000114,2026-12-17,V0283,Corrective,Brakes,9417.83,21.6,Completed,2027-06-14
+M001824,2026-12-17,V0028,Corrective,Electrical,5681.63,37.1,Completed,2027-04-04
+M000587,2026-12-18,V0209,Preventive,Oil & Filters,1379.41,2.0,In Progress,2027-02-28
+M000656,2026-12-18,V0291,Tires,Tire Replacement,715.2,6.2,Completed,2027-05-23
+M000792,2026-12-18,V0132,Corrective,Brakes,4821.95,7.6,Completed,2027-06-05
+M001502,2026-12-18,V0154,Corrective,Electrical,2565.21,24.0,Completed,2027-04-21
+M001871,2026-12-18,V0082,Tires,Tire Replacement,1542.87,3.0,Completed,2027-05-12
+M002038,2026-12-18,V0243,Tires,Tire Replacement,1119.55,4.6,Completed,2027-02-20
+M000760,2026-12-19,V0004,Corrective,Electrical,5337.89,55.1,Completed,2027-03-09
+M001211,2026-12-19,V0032,Inspection,Periodic Inspection,1742.12,3.3,Completed,2027-05-23
+M000091,2026-12-20,V0237,Corrective,Electrical,6179.64,8.4,Completed,2027-03-23
+M002387,2026-12-20,V0243,Corrective,Engine,5336.34,59.3,In Progress,2027-04-14
+M000613,2026-12-21,V0250,Corrective,Engine,9309.15,55.2,Completed,2027-05-05
+M000960,2026-12-21,V0066,Corrective,Engine,6328.19,14.5,Completed,2027-05-19
+M002022,2026-12-21,V0221,Tires,Tire Replacement,1681.49,2.4,Completed,2027-04-01
+M002206,2026-12-21,V0049,Preventive,Scheduled Service,460.47,9.9,In Progress,2027-05-16
+M000191,2026-12-22,V0056,Corrective,Electrical,8354.52,42.2,Completed,2027-06-06
+M001152,2026-12-22,V0312,Preventive,Scheduled Service,938.61,5.3,Completed,2027-04-09
+M000978,2026-12-23,V0184,Corrective,Engine,5565.7,71.5,Completed,2027-05-05
+M000137,2026-12-24,V0111,Corrective,AC System,1776.62,32.4,Completed,2027-06-12
+M000246,2026-12-24,V0222,Corrective,Electrical,2670.47,33.3,Completed,2027-05-04
+M000850,2026-12-24,V0126,Inspection,Periodic Inspection,689.56,3.7,Completed,2027-05-10
+M000868,2026-12-24,V0039,Preventive,Oil & Filters,346.99,7.5,Completed,2027-05-31
+M001929,2026-12-24,V0199,Tires,Tire Replacement,1327.13,1.8,Completed,2027-04-28
+M002039,2026-12-24,V0038,Corrective,Electrical,5556.97,61.6,Completed,2027-04-27
+M001027,2026-12-25,V0084,Preventive,Scheduled Service,259.15,9.7,Completed,2027-03-24
+M001759,2026-12-25,V0204,Tires,Tire Replacement,1044.42,8.7,Completed,2027-06-23
+M000814,2026-12-26,V0186,Preventive,Oil & Filters,1387.52,3.1,Completed,2027-03-11
+M000155,2026-12-27,V0007,Tires,Tire Replacement,379.04,3.0,Completed,2027-03-30
+M000912,2026-12-27,V0224,Preventive,Oil & Filters,1726.62,3.2,Completed,2027-03-28
+M001428,2026-12-27,V0188,Preventive,Oil & Filters,335.69,4.0,Completed,2027-05-04
+M002113,2026-12-27,V0132,Tires,Tire Replacement,369.52,6.2,Completed,2027-04-22
+M001150,2026-12-28,V0109,Tires,Tire Replacement,984.14,1.6,Completed,2027-04-10
+M002167,2026-12-28,V0205,Corrective,Electrical,3702.97,71.9,Completed,2027-03-21
+M001404,2026-12-29,V0166,Corrective,Brakes,4342.16,9.0,Completed,2027-03-08
+M002341,2026-12-29,V0292,Inspection,Periodic Inspection,1026.53,3.9,Completed,2027-05-02
+M000165,2026-12-30,V0293,Corrective,AC System,6336.74,56.8,Completed,2027-03-03
+M001098,2026-12-30,V0105,Preventive,Oil & Filters,939.82,2.0,Completed,2027-06-09
+M001165,2026-12-30,V0224,Preventive,Oil & Filters,2041.79,9.5,Completed,2027-05-12
+M001637,2026-12-30,V0293,Preventive,Oil & Filters,420.02,6.0,Completed,2027-06-09
+M001746,2026-12-30,V0048,Preventive,Oil & Filters,1004.02,7.6,Completed,2027-04-23
+M002314,2026-12-30,V0098,Preventive,Scheduled Service,1640.33,7.1,Completed,2027-06-18
+M000659,2026-12-31,V0287,Preventive,Oil & Filters,231.3,4.1,Completed,2027-06-25
+M001628,2026-12-31,V0159,Corrective,AC System,5859.39,9.5,Completed,2027-03-29
+M001828,2026-12-31,V0045,Inspection,Periodic Inspection,1261.0,8.5,Completed,2027-03-28
+M002354,2026-12-31,V0183,Preventive,Scheduled Service,911.88,6.0,Completed,2027-06-19

@@ -1,0 +1,3 @@
+driver_id,driver_name,region,depot,status,license_expiry,experience_years,rating
+D0001,Driver 001,Riyadh,Riyadh Depot,Active,2027-06-12,15,4.39
+D0002,Driver 002,Qassim,Unaizah Depot,Active,2027-04-16,19,3.76

@@ -1,0 +1,46 @@
+route_id,route_name,origin,destination,region,distance_km,route_type
+R001,Al Majmaah - Jubail,Al Majmaah,Jubail,Riyadh,162,Corporate
+R002,Taif - Hail,Taif,Hail,Makkah,117,Corporate
+R003,Yanbu - Hail,Yanbu,Hail,Madinah,35,School
+R004,Jubail - Taif,Jubail,Taif,Eastern Province,800,Airport
+R005,Buraidah - Tabuk,Buraidah,Tabuk,Qassim,188,School
+R006,Abha - Duba,Abha,Duba,Asir,392,Intercity
+R007,Tabuk - Duba,Tabuk,Duba,Tabuk,262,Intercity
+R008,Hail - Buraidah,Hail,Buraidah,Hail,264,Intercity
+R009,Al Majmaah - Yanbu,Al Majmaah,Yanbu,Riyadh,555,Shuttle
+R010,Makkah - Duba,Makkah,Duba,Makkah,490,Intercity
+R011,Madinah - Buraidah,Madinah,Buraidah,Madinah,130,Airport
+R012,Jubail - Dammam,Jubail,Dammam,Eastern Province,879,Shuttle
+R013,Buraidah - Abha,Buraidah,Abha,Qassim,694,Corporate
+R014,Khamis Mushait - Al Majmaah,Khamis Mushait,Al Majmaah,Asir,554,Shuttle
+R015,Duba - Yanbu,Duba,Yanbu,Tabuk,553,Corporate
+R016,Hail - Buraidah,Hail,Buraidah,Hail,523,Corporate
+R017,Al Majmaah - Riyadh,Al Majmaah,Riyadh,Riyadh,538,School
+R018,Makkah - Madinah,Makkah,Madinah,Makkah,260,Intercity
+R019,Yanbu - Madinah,Yanbu,Madinah,Madinah,178,School
+R020,Dammam - Unaizah,Dammam,Unaizah,Eastern Province,641,Intercity
+R021,Buraidah - Khamis Mushait,Buraidah,Khamis Mushait,Qassim,855,Shuttle
+R022,Abha - Duba,Abha,Duba,Asir,716,Corporate
+R023,Duba - Madinah,Duba,Madinah,Tabuk,629,School
+R024,Hail - Riyadh,Hail,Riyadh,Hail,274,Intercity
+R025,Riyadh - Madinah,Riyadh,Madinah,Riyadh,162,Airport
+R026,Jeddah - Taif,Jeddah,Taif,Makkah,82,School
+R027,Yanbu - Taif,Yanbu,Taif,Madinah,554,Corporate
+R028,Jubail - Riyadh,Jubail,Riyadh,Eastern Province,924,Shuttle
+R029,Buraidah - Madinah,Buraidah,Madinah,Qassim,484,Airport
+R030,Khamis Mushait - Duba,Khamis Mushait,Duba,Asir,199,School
+R031,Duba - Makkah,Duba,Makkah,Tabuk,838,Airport
+R032,Hail - Duba,Hail,Duba,Hail,295,School
+R033,Al Majmaah - Buraidah,Al Majmaah,Buraidah,Riyadh,489,Airport
+R034,Taif - Al Majmaah,Taif,Al Majmaah,Makkah,260,Corporate
+R035,Yanbu - Makkah,Yanbu,Makkah,Madinah,136,Intercity
+R036,Dammam - Hail,Dammam,Hail,Eastern Province,905,Airport
+R037,Unaizah - Makkah,Unaizah,Makkah,Qassim,645,Intercity
+R038,Abha - Duba,Abha,Duba,Asir,948,Airport
+R039,Tabuk - Hail,Tabuk,Hail,Tabuk,795,Intercity
+R040,Hail - Tabuk,Hail,Tabuk,Hail,700,School
+R041,Al Majmaah - Riyadh,Al Majmaah,Riyadh,Riyadh,943,Corporate
+R042,Taif - Khamis Mushait,Taif,Khamis Mushait,Makkah,404,Intercity
+R043,Yanbu - Dammam,Yanbu,Dammam,Madinah,846,Corporate
+R044,Al Khobar - Unaizah,Al Khobar,Unaizah,Eastern Province,628,Airport
+R045,Buraidah - Khamis Mushait,Buraidah,Khamis Mushait,Qassim,162,Shuttle

@@ -1,0 +1,281 @@
+driver_id,driver_name,region,depot,status,license_expiry,experience_years,rating
+D0001,Driver 001,Riyadh,Riyadh Depot,Active,2027-06-12,15,4.39
+D0002,Driver 002,Qassim,Unaizah Depot,Active,2027-04-16,19,3.76
+D0003,Driver 003,Qassim,Unaizah Depot,Active,2029-02-03,2,4.66
+D0004,Driver 004,Makkah,Jeddah Depot,Inactive,2027-04-05,21,4.65
+D0005,Driver 005,Riyadh,Riyadh Depot,Active,2027-12-13,3,4.21
+D0006,Driver 006,Hail,Hail Depot,Active,2029-01-15,19,4.56
+D0007,Driver 007,Asir,Khamis Mushait Depot,Active,2027-05-13,7,4.74
+D0008,Driver 008,Asir,Khamis Mushait Depot,Active,2028-08-24,18,3.84
+D0009,Driver 009,Hail,Hail Depot,Active,2027-09-21,17,4.98
+D0010,Driver 010,Eastern Province,Dammam Depot,Active,2029-01-28,14,4.89
+D0011,Driver 011,Hail,Hail Depot,Active,2027-05-06,8,3.8
+D0012,Driver 012,Makkah,Jeddah Depot,Active,2028-11-13,13,4.29
+D0013,Driver 013,Madinah,Yanbu Depot,Active,2028-01-10,15,3.71
+D0014,Driver 014,Qassim,Buraidah Depot,Active,2029-01-27,9,4.57
+D0015,Driver 015,Asir,Khamis Mushait Depot,On Leave,2027-11-22,19,3.6
+D0016,Driver 016,Qassim,Buraidah Depot,Active,2028-04-04,21,4.53
+D0017,Driver 017,Makkah,Jeddah Depot,Active,2028-02-02,7,4.96
+D0018,Driver 018,Asir,Khamis Mushait Depot,Active,2029-04-18,10,4.07
+D0019,Driver 019,Madinah,Yanbu Depot,Active,2028-11-19,2,3.66
+D0020,Driver 020,Eastern Province,Al Khobar Depot,Active,2029-05-18,6,4.22
+D0021,Driver 021,Riyadh,Al Zulfi Depot,Active,2028-11-26,5,4.84
+D0022,Driver 022,Makkah,Makkah Depot,Active,2027-12-26,9,3.72
+D0023,Driver 023,Eastern Province,Jubail Depot,Active,2028-01-31,21,4.03
+D0024,Driver 024,Eastern Province,Dammam Depot,Active,2027-03-25,4,3.6
+D0025,Driver 025,Makkah,Jeddah Depot,Active,2028-06-05,22,4.22
+D0026,Driver 026,Riyadh,Al Zulfi Depot,Active,2029-05-20,14,4.57
+D0027,Driver 027,Makkah,Jeddah Depot,Active,2029-01-08,4,3.74
+D0028,Driver 028,Makkah,Makkah Depot,Active,2029-02-21,5,4.5
+D0029,Driver 029,Eastern Province,Dammam Depot,Active,2026-12-30,20,4.51
+D0030,Driver 030,Makkah,Taif Depot,Active,2029-01-26,5,4.89
+D0031,Driver 031,Eastern Province,Al Khobar Depot,Active,2027-03-20,4,3.8
+D0032,Driver 032,Riyadh,Al Majmaah Depot,Active,2028-03-05,11,4.71
+D0033,Driver 033,Riyadh,Al Majmaah Depot,Active,2028-07-10,20,4.44
+D0034,Driver 034,Eastern Province,Jubail Depot,Active,2029-05-07,22,4.83
+D0035,Driver 035,Riyadh,Al Majmaah Depot,Active,2029-01-25,13,4.01
+D0036,Driver 036,Riyadh,Riyadh Depot,Active,2027-04-16,8,4.3
+D0037,Driver 037,Eastern Province,Jubail Depot,Active,2027-01-03,12,4.91
+D0038,Driver 038,Riyadh,Al Majmaah Depot,Active,2028-07-03,22,3.84
+D0039,Driver 039,Makkah,Jeddah Depot,Active,2027-03-01,1,3.97
+D0040,Driver 040,Riyadh,Riyadh Depot,On Leave,2028-02-02,17,4.0
+D0041,Driver 041,Eastern Province,Al Khobar Depot,Active,2028-02-06,3,4.5
+D0042,Driver 042,Madinah,Madinah Depot,Active,2027-11-04,3,4.32
+D0043,Driver 043,Riyadh,Riyadh Depot,Active,2028-01-26,19,4.49
+D0044,Driver 044,Asir,Abha Depot,Active,2028-03-13,8,3.68
+D0045,Driver 045,Riyadh,Al Zulfi Depot,Active,2028-09-08,20,3.68
+D0046,Driver 046,Eastern Province,Jubail Depot,Active,2027-04-23,1,4.59
+D0047,Driver 047,Eastern Province,Dammam Depot,Active,2027-12-12,17,4.32
+D0048,Driver 048,Asir,Khamis Mushait Depot,Active,2027-04-30,9,4.63
+D0049,Driver 049,Riyadh,Riyadh Depot,Active,2028-03-05,9,4.33
+D0050,Driver 050,Riyadh,Al Majmaah Depot,Active,2028-05-13,15,4.32
+D0051,Driver 051,Riyadh,Al Majmaah Depot,Active,2027-06-01,9,4.68
+D0052,Driver 052,Tabuk,Tabuk Depot,Active,2028-05-26,1,3.66
+D0053,Driver 053,Asir,Abha Depot,Active,2027-12-29,13,4.89
+D0054,Driver 054,Riyadh,Riyadh Depot,Active,2028-12-22,21,4.19
+D0055,Driver 055,Makkah,Makkah Depot,On Leave,2027-11-14,9,4.76
+D0056,Driver 056,Madinah,Madinah Depot,Active,2027-02-13,6,3.91
+D0057,Driver 057,Madinah,Madinah Depot,On Leave,2027-03-02,15,4.81
+D0058,Driver 058,Qassim,Unaizah Depot,Active,2028-07-10,15,3.61
+D0059,Driver 059,Riyadh,Al Majmaah Depot,Active,2029-01-17,20,3.94
+D0060,Driver 060,Makkah,Makkah Depot,Inactive,2029-02-23,7,4.63
+D0061,Driver 061,Madinah,Madinah Depot,Active,2028-02-14,1,3.93
+D0062,Driver 062,Makkah,Taif Depot,Active,2027-11-30,1,4.66
+D0063,Driver 063,Makkah,Taif Depot,Active,2027-04-07,7,4.34
+D0064,Driver 064,Riyadh,Al Zulfi Depot,Inactive,2027-05-16,9,3.73
+D0065,Driver 065,Tabuk,Duba Depot,Active,2028-01-07,15,4.96
+D0066,Driver 066,Riyadh,Riyadh Depot,Active,2028-10-04,13,3.7
+D0067,Driver 067,Madinah,Yanbu Depot,Active,2027-05-04,8,4.01
+D0068,Driver 068,Asir,Khamis Mushait Depot,Active,2029-01-13,11,4.05
+D0069,Driver 069,Riyadh,Riyadh Depot,On Leave,2027-05-10,19,3.75
+D0070,Driver 070,Riyadh,Al Zulfi Depot,Active,2028-02-11,4,4.35
+D0071,Driver 071,Hail,Hail Depot,Active,2028-04-09,9,4.79
+D0072,Driver 072,Riyadh,Al Majmaah Depot,Active,2028-12-12,20,3.66
+D0073,Driver 073,Asir,Khamis Mushait Depot,Active,2028-12-19,8,4.96
+D0074,Driver 074,Makkah,Jeddah Depot,Active,2027-09-14,6,3.64
+D0075,Driver 075,Makkah,Makkah Depot,Active,2028-07-07,8,3.73
+D0076,Driver 076,Riyadh,Riyadh Depot,Active,2027-02-23,8,3.78
+D0077,Driver 077,Asir,Khamis Mushait Depot,Active,2028-10-12,3,4.42
+D0078,Driver 078,Riyadh,Riyadh Depot,Active,2027-02-26,7,4.86
+D0079,Driver 079,Makkah,Jeddah Depot,Active,2029-05-07,11,3.77
+D0080,Driver 080,Hail,Hail Depot,Active,2028-07-31,14,4.75
+D0081,Driver 081,Makkah,Jeddah Depot,Active,2028-03-02,6,4.1
+D0082,Driver 082,Tabuk,Duba Depot,Active,2029-06-13,5,3.65
+D0083,Driver 083,Eastern Province,Dammam Depot,Active,2028-05-15,14,4.84
+D0084,Driver 084,Makkah,Jeddah Depot,Active,2027-05-11,14,3.88
+D0085,Driver 085,Tabuk,Tabuk Depot,Active,2029-03-22,18,4.71
+D0086,Driver 086,Hail,Hail Depot,Active,2029-03-01,16,4.08
+D0087,Driver 087,Madinah,Yanbu Depot,Active,2027-06-24,1,4.05
+D0088,Driver 088,Riyadh,Al Zulfi Depot,Active,2028-04-18,17,4.1
+D0089,Driver 089,Eastern Province,Dammam Depot,Inactive,2027-04-03,8,4.52
+D0090,Driver 090,Riyadh,Al Majmaah Depot,Active,2027-08-03,19,4.79
+D0091,Driver 091,Qassim,Unaizah Depot,On Leave,2029-05-05,6,3.85
+D0092,Driver 092,Eastern Province,Jubail Depot,Active,2028-08-18,1,4.58
+D0093,Driver 093,Makkah,Taif Depot,Active,2028-07-20,7,4.77
+D0094,Driver 094,Asir,Khamis Mushait Depot,Active,2027-06-19,16,3.65
+D0095,Driver 095,Riyadh,Al Majmaah Depot,Active,2028-06-13,16,3.6
+D0096,Driver 096,Tabuk,Tabuk Depot,Active,2027-12-05,6,4.89
+D0097,Driver 097,Asir,Khamis Mushait Depot,Active,2027-05-22,19,4.59
+D0098,Driver 098,Riyadh,Riyadh Depot,Active,2029-05-21,12,4.94
+D0099,Driver 099,Makkah,Taif Depot,Active,2027-04-04,11,4.02
+D0100,Driver 100,Riyadh,Riyadh Depot,Active,2028-03-13,21,4.94
+D0101,Driver 101,Eastern Province,Dammam Depot,Active,2028-07-19,20,4.7
+D0102,Driver 102,Riyadh,Al Majmaah Depot,Active,2028-01-13,10,4.63
+D0103,Driver 103,Riyadh,Riyadh Depot,Active,2028-12-09,19,4.15
+D0104,Driver 104,Hail,Hail Depot,Active,2027-11-12,20,3.91
+D0105,Driver 105,Madinah,Yanbu Depot,Active,2029-01-23,3,3.93
+D0106,Driver 106,Hail,Hail Depot,Active,2027-03-22,22,4.49
+D0107,Driver 107,Tabuk,Duba Depot,Active,2027-07-24,8,4.57
+D0108,Driver 108,Makkah,Jeddah Depot,Active,2027-02-09,13,4.21
+D0109,Driver 109,Makkah,Jeddah Depot,Active,2028-05-09,13,4.09
+D0110,Driver 110,Makkah,Makkah Depot,Active,2028-08-04,21,4.66
+D0111,Driver 111,Riyadh,Al Zulfi Depot,Active,2029-05-06,2,4.01
+D0112,Driver 112,Makkah,Jeddah Depot,Active,2027-06-14,13,3.83
+D0113,Driver 113,Riyadh,Riyadh Depot,Active,2028-09-10,16,4.59
+D0114,Driver 114,Makkah,Taif Depot,Active,2028-03-10,6,3.67
+D0115,Driver 115,Makkah,Jeddah Depot,Active,2028-07-11,18,3.97
+D0116,Driver 116,Riyadh,Riyadh Depot,Active,2028-01-28,19,4.37
+D0117,Driver 117,Madinah,Madinah Depot,Active,2028-03-03,3,4.01
+D0118,Driver 118,Eastern Province,Jubail Depot,Active,2027-03-31,1,3.89
+D0119,Driver 119,Eastern Province,Dammam Depot,Active,2027-04-19,10,4.7
+D0120,Driver 120,Makkah,Taif Depot,Active,2028-10-09,18,4.14
+D0121,Driver 121,Makkah,Makkah Depot,Active,2028-03-22,2,3.97
+D0122,Driver 122,Makkah,Jeddah Depot,Active,2028-07-21,2,3.81
+D0123,Driver 123,Eastern Province,Dammam Depot,Active,2027-12-09,18,4.18
+D0124,Driver 124,Qassim,Buraidah Depot,Active,2029-04-30,13,4.75
+D0125,Driver 125,Makkah,Taif Depot,Active,2028-04-21,19,4.83
+D0126,Driver 126,Makkah,Jeddah Depot,Active,2029-05-14,2,4.3
+D0127,Driver 127,Tabuk,Tabuk Depot,Active,2029-02-04,15,3.84
+D0128,Driver 128,Hail,Hail Depot,Active,2027-04-30,2,4.19
+D0129,Driver 129,Hail,Hail Depot,Active,2029-04-12,21,3.81
+D0130,Driver 130,Eastern Province,Al Khobar Depot,On Leave,2029-03-27,3,3.72
+D0131,Driver 131,Madinah,Yanbu Depot,Active,2028-06-06,15,4.88
+D0132,Driver 132,Riyadh,Al Majmaah Depot,Active,2028-06-09,14,3.76
+D0133,Driver 133,Riyadh,Al Majmaah Depot,Active,2029-02-05,4,4.89
+D0134,Driver 134,Madinah,Madinah Depot,Active,2029-05-28,18,4.83
+D0135,Driver 135,Asir,Khamis Mushait Depot,Active,2028-05-02,19,4.45
+D0136,Driver 136,Riyadh,Al Zulfi Depot,Active,2028-09-15,20,4.55
+D0137,Driver 137,Makkah,Makkah Depot,Active,2027-11-26,8,3.67
+D0138,Driver 138,Makkah,Makkah Depot,Active,2027-01-11,11,4.74
+D0139,Driver 139,Makkah,Makkah Depot,Active,2029-05-18,22,3.74
+D0140,Driver 140,Asir,Abha Depot,Active,2029-01-21,15,4.68
+D0141,Driver 141,Makkah,Taif Depot,Active,2028-10-13,3,3.86
+D0142,Driver 142,Riyadh,Al Zulfi Depot,Active,2029-02-06,17,4.81
+D0143,Driver 143,Asir,Abha Depot,Active,2028-12-17,17,4.16
+D0144,Driver 144,Qassim,Buraidah Depot,Active,2029-06-05,7,4.77
+D0145,Driver 145,Riyadh,Al Zulfi Depot,Active,2027-12-26,7,3.98
+D0146,Driver 146,Asir,Khamis Mushait Depot,Active,2027-04-27,22,3.64
+D0147,Driver 147,Makkah,Taif Depot,Active,2029-05-31,16,4.42
+D0148,Driver 148,Makkah,Jeddah Depot,Active,2027-09-12,3,4.0
+D0149,Driver 149,Makkah,Jeddah Depot,Active,2029-02-27,7,4.8
+D0150,Driver 150,Eastern Province,Jubail Depot,Active,2028-10-19,14,4.32
+D0151,Driver 151,Asir,Abha Depot,Active,2027-05-06,21,3.84
+D0152,Driver 152,Asir,Abha Depot,Active,2029-03-25,10,4.6
+D0153,Driver 153,Eastern Province,Al Khobar Depot,Active,2028-01-11,12,4.24
+D0154,Driver 154,Riyadh,Al Zulfi Depot,Active,2029-04-14,20,4.16
+D0155,Driver 155,Riyadh,Al Majmaah Depot,Inactive,2029-05-03,12,4.39
+D0156,Driver 156,Eastern Province,Al Khobar Depot,Active,2027-04-11,16,3.69
+D0157,Driver 157,Hail,Hail Depot,Active,2027-09-15,21,4.6
+D0158,Driver 158,Tabuk,Duba Depot,Active,2028-06-03,8,4.86
+D0159,Driver 159,Asir,Khamis Mushait Depot,Active,2028-11-18,5,4.61
+D0160,Driver 160,Eastern Province,Al Khobar Depot,Active,2028-02-23,13,4.14
+D0161,Driver 161,Riyadh,Al Majmaah Depot,Inactive,2029-04-05,7,4.08
+D0162,Driver 162,Eastern Province,Jubail Depot,Active,2029-03-04,16,4.87
+D0163,Driver 163,Eastern Province,Jubail Depot,Active,2027-06-14,22,4.83
+D0164,Driver 164,Riyadh,Riyadh Depot,Active,2029-01-18,9,4.62
+D0165,Driver 165,Madinah,Madinah Depot,On Leave,2027-11-30,21,3.73
+D0166,Driver 166,Makkah,Taif Depot,Active,2028-02-25,11,4.12
+D0167,Driver 167,Eastern Province,Al Khobar Depot,Active,2028-04-16,2,4.81
+D0168,Driver 168,Eastern Province,Jubail Depot,Active,2029-06-19,7,4.3
+D0169,Driver 169,Asir,Khamis Mushait Depot,Active,2028-02-18,2,4.82
+D0170,Driver 170,Riyadh,Riyadh Depot,Active,2028-07-27,15,3.8
+D0171,Driver 171,Asir,Abha Depot,Active,2028-05-04,11,4.48
+D0172,Driver 172,Riyadh,Al Majmaah Depot,Active,2028-03-28,9,3.89
+D0173,Driver 173,Qassim,Buraidah Depot,Active,2029-02-10,3,3.78
+D0174,Driver 174,Makkah,Makkah Depot,Active,2028-04-23,13,3.61
+D0175,Driver 175,Madinah,Yanbu Depot,On Leave,2027-11-16,17,3.87
+D0176,Driver 176,Eastern Province,Jubail Depot,Active,2027-08-10,12,4.04
+D0177,Driver 177,Riyadh,Al Majmaah Depot,Active,2027-06-11,3,4.75
+D0178,Driver 178,Riyadh,Al Zulfi Depot,Active,2028-06-06,20,4.33
+D0179,Driver 179,Makkah,Taif Depot,Inactive,2027-12-07,16,4.1
+D0180,Driver 180,Riyadh,Al Zulfi Depot,Active,2027-08-08,5,3.9
+D0181,Driver 181,Riyadh,Al Majmaah Depot,Active,2028-01-01,21,4.71
+D0182,Driver 182,Makkah,Taif Depot,Active,2028-06-21,20,3.67
+D0183,Driver 183,Hail,Hail Depot,Active,2027-01-11,2,4.57
+D0184,Driver 184,Makkah,Makkah Depot,Active,2027-09-06,16,4.58
+D0185,Driver 185,Riyadh,Al Majmaah Depot,Active,2027-10-26,14,4.53
+D0186,Driver 186,Eastern Province,Al Khobar Depot,Active,2028-12-08,5,4.19
+D0187,Driver 187,Tabuk,Tabuk Depot,Active,2029-03-04,4,4.3
+D0188,Driver 188,Eastern Province,Al Khobar Depot,Active,2027-07-16,12,4.58
+D0189,Driver 189,Riyadh,Riyadh Depot,Active,2027-07-22,16,4.06
+D0190,Driver 190,Riyadh,Al Majmaah Depot,Active,2027-04-14,19,4.54
+D0191,Driver 191,Riyadh,Riyadh Depot,Active,2027-03-08,4,4.87
+D0192,Driver 192,Eastern Province,Al Khobar Depot,Inactive,2027-10-21,9,4.25
+D0193,Driver 193,Riyadh,Riyadh Depot,Active,2029-05-12,10,4.1
+D0194,Driver 194,Eastern Province,Al Khobar Depot,Active,2027-03-29,2,3.61
+D0195,Driver 195,Riyadh,Al Majmaah Depot,Active,2027-12-23,15,4.94
+D0196,Driver 196,Riyadh,Al Majmaah Depot,Active,2029-04-04,11,3.86
+D0197,Driver 197,Makkah,Makkah Depot,Active,2028-01-20,16,4.72
+D0198,Driver 198,Eastern Province,Dammam Depot,Active,2028-12-03,2,4.97
+D0199,Driver 199,Asir,Abha Depot,Active,2028-08-17,16,4.72
+D0200,Driver 200,Eastern Province,Dammam Depot,Active,2029-02-26,12,4.46
+D0201,Driver 201,Asir,Abha Depot,Active,2028-05-04,4,4.84
+D0202,Driver 202,Makkah,Jeddah Depot,Active,2027-11-08,1,4.59
+D0203,Driver 203,Eastern Province,Jubail Depot,Active,2028-07-22,8,4.97
+D0204,Driver 204,Eastern Province,Al Khobar Depot,Active,2028-11-25,20,3.73
+D0205,Driver 205,Eastern Province,Dammam Depot,Active,2028-10-31,22,4.5
+D0206,Driver 206,Riyadh,Al Majmaah Depot,Active,2028-09-09,2,3.62
+D0207,Driver 207,Tabuk,Duba Depot,Active,2029-05-30,6,3.7
+D0208,Driver 208,Madinah,Madinah Depot,Active,2027-10-02,2,4.31
+D0209,Driver 209,Madinah,Yanbu Depot,Active,2027-08-19,3,4.24
+D0210,Driver 210,Asir,Khamis Mushait Depot,Active,2028-05-15,15,4.04
+D0211,Driver 211,Hail,Hail Depot,Active,2028-02-17,2,4.38
+D0212,Driver 212,Riyadh,Riyadh Depot,Active,2028-09-15,21,4.03
+D0213,Driver 213,Madinah,Madinah Depot,Active,2028-04-02,11,4.11
+D0214,Driver 214,Riyadh,Riyadh Depot,Active,2027-11-26,18,4.67
+D0215,Driver 215,Eastern Province,Jubail Depot,Active,2028-12-24,15,3.76
+D0216,Driver 216,Qassim,Buraidah Depot,Active,2027-12-20,21,4.95
+D0217,Driver 217,Riyadh,Al Majmaah Depot,Active,2027-04-09,2,4.86
+D0218,Driver 218,Madinah,Yanbu Depot,Active,2028-09-07,7,3.86
+D0219,Driver 219,Tabuk,Duba Depot,Active,2029-04-14,7,4.6
+D0220,Driver 220,Riyadh,Al Zulfi Depot,Active,2028-09-30,22,4.42
+D0221,Driver 221,Qassim,Unaizah Depot,Active,2028-08-16,17,3.79
+D0222,Driver 222,Madinah,Madinah Depot,Active,2028-03-09,19,4.28
+D0223,Driver 223,Madinah,Madinah Depot,Active,2027-06-17,5,3.74
+D0224,Driver 224,Eastern Province,Jubail Depot,Active,2028-05-21,13,4.19
+D0225,Driver 225,Eastern Province,Jubail Depot,Active,2027-09-28,13,4.95
+D0226,Driver 226,Hail,Hail Depot,Active,2027-05-12,14,4.44
+D0227,Driver 227,Tabuk,Duba Depot,Active,2028-07-04,11,4.6
+D0228,Driver 228,Tabuk,Tabuk Depot,Active,2028-09-21,10,4.56
+D0229,Driver 229,Tabuk,Tabuk Depot,Inactive,2028-10-17,6,4.31
+D0230,Driver 230,Eastern Province,Al Khobar Depot,Active,2029-02-08,12,4.39
+D0231,Driver 231,Eastern Province,Jubail Depot,Active,2028-11-11,18,4.0
+D0232,Driver 232,Asir,Abha Depot,Active,2027-01-16,13,3.8
+D0233,Driver 233,Eastern Province,Dammam Depot,Active,2029-03-05,6,4.98
+D0234,Driver 234,Eastern Province,Dammam Depot,Active,2028-11-28,10,3.89
+D0235,Driver 235,Madinah,Yanbu Depot,Active,2027-04-05,20,4.82
+D0236,Driver 236,Qassim,Buraidah Depot,Active,2028-07-18,13,3.93
+D0237,Driver 237,Qassim,Unaizah Depot,Active,2027-02-08,13,4.14
+D0238,Driver 238,Hail,Hail Depot,Inactive,2027-02-15,1,4.64
+D0239,Driver 239,Riyadh,Al Zulfi Depot,Active,2028-09-30,21,4.11
+D0240,Driver 240,Eastern Province,Jubail Depot,Active,2029-02-23,7,4.01
+D0241,Driver 241,Riyadh,Al Majmaah Depot,Active,2027-06-17,17,3.77
+D0242,Driver 242,Riyadh,Al Zulfi Depot,Active,2027-05-04,6,4.42
+D0243,Driver 243,Riyadh,Al Zulfi Depot,Active,2027-05-29,2,3.82
+D0244,Driver 244,Makkah,Jeddah Depot,Active,2028-09-22,20,4.78
+D0245,Driver 245,Makkah,Taif Depot,Active,2027-03-06,11,4.34
+D0246,Driver 246,Hail,Hail Depot,Active,2027-06-03,14,4.36
+D0247,Driver 247,Makkah,Makkah Depot,Active,2027-07-28,22,4.06
+D0248,Driver 248,Makkah,Jeddah Depot,On Leave,2028-09-15,17,4.26
+D0249,Driver 249,Madinah,Madinah Depot,Active,2027-12-11,15,3.94
+D0250,Driver 250,Eastern Province,Jubail Depot,Active,2027-01-31,22,4.84
+D0251,Driver 251,Makkah,Jeddah Depot,Active,2028-06-27,10,3.63
+D0252,Driver 252,Madinah,Yanbu Depot,Active,2028-05-25,15,4.28
+D0253,Driver 253,Riyadh,Al Majmaah Depot,Active,2028-05-31,3,4.93
+D0254,Driver 254,Riyadh,Al Majmaah Depot,Active,2028-09-23,3,3.9
+D0255,Driver 255,Eastern Province,Dammam Depot,Active,2028-02-29,4,3.89
+D0256,Driver 256,Asir,Khamis Mushait Depot,Active,2027-03-05,22,3.82
+D0257,Driver 257,Makkah,Makkah Depot,Active,2027-03-07,2,3.85
+D0258,Driver 258,Riyadh,Riyadh Depot,Active,2027-08-12,9,4.17
+D0259,Driver 259,Makkah,Makkah Depot,Active,2027-01-08,13,4.54
+D0260,Driver 260,Madinah,Madinah Depot,Active,2028-08-12,2,4.58
+D0261,Driver 261,Riyadh,Al Majmaah Depot,Active,2029-03-06,22,4.02
+D0262,Driver 262,Riyadh,Al Zulfi Depot,Active,2029-04-11,22,3.64
+D0263,Driver 263,Riyadh,Riyadh Depot,Active,2028-01-26,18,4.01
+D0264,Driver 264,Eastern Province,Al Khobar Depot,Active,2029-03-15,21,4.12
+D0265,Driver 265,Hail,Hail Depot,Active,2026-12-27,19,4.44
+D0266,Driver 266,Madinah,Madinah Depot,Active,2029-01-26,12,3.9
+D0267,Driver 267,Tabuk,Tabuk Depot,Active,2027-08-05,20,4.77
+D0268,Driver 268,Riyadh,Riyadh Depot,Active,2028-07-24,2,4.79
+D0269,Driver 269,Tabuk,Duba Depot,Active,2027-03-06,10,4.54
+D0270,Driver 270,Riyadh,Riyadh Depot,Active,2028-05-03,11,4.1
+D0271,Driver 271,Eastern Province,Dammam Depot,Active,2028-09-16,3,4.86
+D0272,Driver 272,Makkah,Makkah Depot,Active,2028-10-27,10,4.57
+D0273,Driver 273,Riyadh,Al Majmaah Depot,Active,2027-11-10,14,3.84
+D0274,Driver 274,Makkah,Jeddah Depot,Active,2028-10-08,14,3.99
+D0275,Driver 275,Makkah,Taif Depot,Active,2029-06-07,16,4.25
+D0276,Driver 276,Makkah,Makkah Depot,Active,2027-04-12,6,4.5
+D0277,Driver 277,Riyadh,Al Zulfi Depot,Active,2027-05-14,18,3.88
+D0278,Driver 278,Qassim,Buraidah Depot,Active,2027-01-10,17,4.48
+D0279,Driver 279,Asir,Khamis Mushait Depot,Active,2027-07-27,2,4.37
+D0280,Driver 280,Madinah,Yanbu Depot,Active,2027-05-23,12,4.15

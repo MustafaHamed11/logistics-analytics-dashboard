@@ -1,0 +1,154 @@
+-- Logistics Analytics — DAX measures (30)
+-- Paste each measure into the model (Modeling > New measure), or use the PBIP semantic
+-- model where they are already defined on fact_trips. All ratios use DIVIDE (blank on
+-- zero denominator instead of an error).
+
+-- Total Trips: All scheduled trip rows in the current filter context.
+-- Format: #,##0
+Total Trips =
+    COUNTROWS(fact_trips)
+
+-- Completed Trips: Trips flagged completed_flag = 1.
+-- Format: #,##0
+Completed Trips =
+    SUM(fact_trips[completed_flag])
+
+-- Completion Rate %: Share of scheduled trips actually completed.
+-- Format: 0.0%
+Completion Rate % =
+    DIVIDE([Completed Trips],[Total Trips])
+
+-- On-Time Performance %: On-time arrivals (on_time_flag = 1) over completed trips; cancelled trips are excluded from the denominator.
+-- Format: 0.0%
+On-Time Performance % =
+    DIVIDE(SUM(fact_trips[on_time_flag]),[Completed Trips])
+
+-- Avg Delay Minutes: Mean delay over completed trips only.
+-- Format: 0.0
+Avg Delay Minutes =
+    CALCULATE(AVERAGE(fact_trips[delay_minutes]),fact_trips[completed_flag]=1)
+
+-- Total KM: Actual kilometres driven; empty_km is assumed to be a subset of actual_km (see Empty KM %).
+-- Format: #,##0
+Total KM =
+    SUM(fact_trips[actual_km])
+
+-- Empty KM %: Deadhead share: empty_km / actual_km. Assumes empty_km is included in actual_km, not additional to it.
+-- Format: 0.0%
+Empty KM % =
+    DIVIDE(SUM(fact_trips[empty_km]),[Total KM])
+
+-- Total Passengers: Passengers carried across all trip rows.
+-- Format: #,##0
+Total Passengers =
+    SUM(fact_trips[passengers])
+
+-- Load Factor %: Seat utilisation on completed trips: passengers / offered seat-trips (per-trip capacity summed).
+-- Format: 0.0%
+Load Factor % =
+    DIVIDE(CALCULATE(SUM(fact_trips[passengers]),fact_trips[completed_flag]=1),CALCULATE(SUM(fact_trips[capacity]),fact_trips[completed_flag]=1))
+
+-- Active Vehicles: Vehicles whose dim_vehicle status is 'Active' (case-insensitive DAX text match).
+-- Format: #,##0
+Active Vehicles =
+    CALCULATE(DISTINCTCOUNT(dim_vehicle[vehicle_id]),dim_vehicle[status]="Active")
+
+-- Fleet Utilization %: Share of the fleet that ran at least one trip in the filtered period.
+-- Format: 0.0%
+Fleet Utilization % =
+    DIVIDE(DISTINCTCOUNT(fact_trips[vehicle_id]),DISTINCTCOUNT(dim_vehicle[vehicle_id]))
+
+-- Vehicle Availability %: Share of the fleet currently in 'Active' status (not in workshop / retired / etc.).
+-- Format: 0.0%
+Vehicle Availability % =
+    DIVIDE([Active Vehicles],DISTINCTCOUNT(dim_vehicle[vehicle_id]))
+
+-- Total Drivers: Drivers on the roster (dim_driver), regardless of status.
+-- Format: #,##0
+Total Drivers =
+    DISTINCTCOUNT(dim_driver[driver_id])
+
+-- Trips per Driver: Scheduled trips per roster driver in the filtered period.
+-- Format: 0.0
+Trips per Driver =
+    DIVIDE([Total Trips],[Total Drivers])
+
+-- Avg Driver Rating: Mean driver rating from dim_driver.
+-- Format: 0.00
+Avg Driver Rating =
+    AVERAGE(dim_driver[rating])
+
+-- Total Fuel Liters: Fuel volume purchased/issued in the filtered period.
+-- Format: #,##0
+Total Fuel Liters =
+    SUM(fact_fuel[liters])
+
+-- Fuel Cost: Fuel spend (SAR) in the filtered period.
+-- Format: #,##0
+Fuel Cost =
+    SUM(fact_fuel[cost_sar])
+
+-- Fuel Consumption L/100km: Litres per 100 km. Caveat: fuel is recorded at fill-up, trips at travel, so short windows can mismatch; use monthly+ windows.
+-- Format: 0.0
+Fuel Consumption L/100km =
+    DIVIDE([Total Fuel Liters]*100,[Total KM])
+
+-- Maintenance Cost: Workshop spend (SAR), all maintenance types.
+-- Format: #,##0
+Maintenance Cost =
+    SUM(fact_maintenance[cost_sar])
+
+-- Breakdowns: Unplanned breakdown repairs, recorded in this source as maintenance_type = 'Corrective' (Preventive / Inspection / Tires are planned work and excluded). If your source labels breakdowns differently, change the filter value.
+-- Format: #,##0
+Breakdowns =
+    COUNTROWS(FILTER(fact_maintenance,fact_maintenance[maintenance_type]="Corrective"))
+
+-- MTBF Hours: Mean time between failures, APPROXIMATE: operating hours are proxied as Total KM / 40 km/h average coach speed (no engine-hours column in the source), divided by breakdowns.
+-- Format: #,##0
+MTBF Hours =
+    DIVIDE(DIVIDE([Total KM],40),[Breakdowns])
+
+-- MTTR Hours: Mean downtime hours per breakdown event.
+-- Format: 0.0
+MTTR Hours =
+    DIVIDE(CALCULATE(SUM(fact_maintenance[downtime_hours]),FILTER(fact_maintenance,fact_maintenance[maintenance_type]="Corrective")),[Breakdowns])
+
+-- Total Revenue: Trip revenue (SAR).
+-- Format: #,##0
+Total Revenue =
+    SUM(fact_trips[revenue_sar])
+
+-- Total Trip Cost: Direct trip cost (SAR) as recorded per trip. Fuel/maintenance are tracked separately and are NOT added again here, to avoid double counting if trip_cost_sar already includes them.
+-- Format: #,##0
+Total Trip Cost =
+    SUM(fact_trips[trip_cost_sar])
+
+-- Gross Margin: Revenue minus direct trip cost (SAR). See Total Trip Cost note on fuel/maintenance.
+-- Format: #,##0
+Gross Margin =
+    [Total Revenue]-[Total Trip Cost]
+
+-- Margin %: Gross margin as a share of revenue.
+-- Format: 0.0%
+Margin % =
+    DIVIDE([Gross Margin],[Total Revenue])
+
+-- Revenue per KM: Revenue (SAR) per actual kilometre.
+-- Format: 0.00
+Revenue per KM =
+    DIVIDE([Total Revenue],[Total KM])
+
+-- Cost per KM: Direct trip cost (SAR) per actual kilometre.
+-- Format: 0.00
+Cost per KM =
+    DIVIDE([Total Trip Cost],[Total KM])
+
+-- Revenue per Trip: Revenue (SAR) per completed trip.
+-- Format: #,##0
+Revenue per Trip =
+    DIVIDE([Total Revenue],[Completed Trips])
+
+-- Expiring Documents: Vehicles with registration, insurance OR inspection expiring within 30 days after the latest trip_date in context (RefDate). Already-expired documents are not counted here; widen the window (e.g. >=RefDate-365) if you want overdue included.
+-- Format: #,##0
+Expiring Documents =
+    VAR RefDate=MAX(fact_trips[trip_date]) RETURN COUNTROWS(FILTER(dim_vehicle,(dim_vehicle[registration_expiry]>=RefDate&&dim_vehicle[registration_expiry]<=RefDate+30)||(dim_vehicle[insurance_expiry]>=RefDate&&dim_vehicle[insurance_expiry]<=RefDate+30)||(dim_vehicle[inspection_expiry]>=RefDate&&dim_vehicle[inspection_expiry]<=RefDate+30)))

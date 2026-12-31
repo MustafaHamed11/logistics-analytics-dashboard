@@ -1,0 +1,45 @@
+table dim_driver
+
+	column driver_id
+		dataType: string
+		sourceColumn: driver_id
+
+	column driver_name
+		dataType: string
+		sourceColumn: driver_name
+
+	column region
+		dataType: string
+		sourceColumn: region
+
+	column depot
+		dataType: string
+		sourceColumn: depot
+
+	column status
+		dataType: string
+		sourceColumn: status
+
+	column license_expiry
+		dataType: dateTime
+		sourceColumn: license_expiry
+
+	column experience_years
+		dataType: double
+		sourceColumn: experience_years
+
+	column rating
+		dataType: double
+		sourceColumn: rating
+
+	partition dim_driver = m
+		mode: import
+		source =
+			let
+							Source = Csv.Document(File.Contents(pDataFolder & "\drivers.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.None]),
+							Promoted = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+							Typed = Table.TransformColumnTypes(Promoted,{{"driver_id", type text}, {"driver_name", type text}, {"region", type text}, {"depot", type text}, {"status", type text}, {"license_expiry", type date}, {"experience_years", type number}, {"rating", type number}})
+						in
+							Typed
+
+	annotation PBI_ResultType = Table

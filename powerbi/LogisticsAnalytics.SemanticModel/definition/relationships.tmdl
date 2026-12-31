@@ -1,0 +1,39 @@
+relationship d65dc181-2485-5a71-86bb-834dfdd85283
+	fromColumn: fact_trips.date_key
+	toColumn: dim_date.date_key
+
+relationship 1659057e-d5cd-5a1a-ade5-dfd1d80bf4a6
+	fromColumn: fact_trips.vehicle_id
+	toColumn: dim_vehicle.vehicle_id
+
+relationship 27ec4884-d776-57ad-ac48-202058a16f96
+	fromColumn: fact_trips.driver_id
+	toColumn: dim_driver.driver_id
+
+relationship b5db9c47-bc8f-50ae-bf0d-225caeac4d2b
+	fromColumn: fact_trips.route_id
+	toColumn: dim_route.route_id
+
+relationship 5f50b90e-68d3-56b9-8691-c097153cb438
+	fromColumn: fact_trips.client_id
+	toColumn: dim_client.client_id
+
+relationship 03e8335d-b1c8-50af-ba0e-fae4854cba3d
+	fromColumn: fact_fuel.date_key
+	toColumn: dim_date.date_key
+
+relationship 947ea7cc-4e2d-5fd2-8570-f58750eb0548
+	fromColumn: fact_fuel.vehicle_id
+	toColumn: dim_vehicle.vehicle_id
+
+relationship baa50771-cea0-51b6-9995-147dec87f041
+	fromColumn: fact_fuel.driver_id
+	toColumn: dim_driver.driver_id
+
+relationship e2d9c337-9b3c-5057-9fc9-cc807d6dd3e4
+	fromColumn: fact_maintenance.date_key
+	toColumn: dim_date.date_key
+
+relationship 5bfb0d24-5e98-5d19-acfd-e7ce47f17c32
+	fromColumn: fact_maintenance.vehicle_id
+	toColumn: dim_vehicle.vehicle_id

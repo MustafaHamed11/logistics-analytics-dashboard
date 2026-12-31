@@ -1,0 +1,78 @@
+{
+  "name": "Purple Glassmorphism — Logistics",
+  "dataColors": [
+    "#7C3AED",
+    "#14B8A6",
+    "#38BDF8",
+    "#F472B6",
+    "#F59E0B",
+    "#34D399",
+    "#818CF8",
+    "#FB7185"
+  ],
+  "background": "#17102B",
+  "foreground": "#F5F3FF",
+  "tableAccent": "#7C3AED",
+  "good": "#34D399",
+  "neutral": "#F59E0B",
+  "bad": "#FB7185",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F5F3FF",
+      "fontSize": 16
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#DDD6FE",
+      "fontSize": 12
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#EDE9FE",
+      "fontSize": 11
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#FFFFFF",
+      "fontSize": 28
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#241A45"
+              }
+            },
+            "transparency": 15
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#A78BFA"
+              }
+            },
+            "radius": 14
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F5F3FF"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

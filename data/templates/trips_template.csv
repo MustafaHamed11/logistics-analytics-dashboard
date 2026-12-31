@@ -1,0 +1,3 @@
+trip_id,trip_date,vehicle_id,driver_id,route_id,client_id,region,planned_km,actual_km,empty_km,passengers,capacity,delay_minutes,on_time_flag,completed_flag,status,revenue_sar,trip_cost_sar
+T000099,2025-01-01,V0221,D0063,R019,C028,Madinah,169.7,172.6,23.8,7,15,0,1,1,Completed,560.06,328.21
+T000356,2025-01-01,V0152,D0168,R003,C017,Madinah,36.4,36.5,4.6,43,50,10,1,1,Completed,160.08,123.87

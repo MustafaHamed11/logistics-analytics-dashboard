@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Logistics Analytics Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+*{box-sizing:border-box}
+:root{
+ --bg:#160b2e;--ink:#f5f2ff;--muted:#c9bfe8;--faint:#9d8fc7;
+ --glass:rgba(255,255,255,.09);--glass2:rgba(255,255,255,.13);--border:rgba(255,255,255,.22);
+ --violet:#8b5cf6;--violet2:#a78bfa;--teal:#2dd4bf;--pink:#f472b6;--amber:#fbbf24;--red:#fb7185;--green:#34d399;--blue:#60a5fa;
+ --input:rgba(20,10,45,.55);--shadow:0 18px 45px rgba(0,0,0,.35);--radius:20px;
+}
+html[data-theme="light"]{
+ --bg:#e9e4fb;--ink:#241145;--muted:#55447e;--faint:#7a6aa3;
+ --glass:rgba(255,255,255,.55);--glass2:rgba(255,255,255,.72);--border:rgba(255,255,255,.85);
+ --input:rgba(255,255,255,.75);--shadow:0 18px 40px rgba(91,55,180,.18);
+}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;
+ padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(140deg,#1b0b3d,#2a1060 45%,#0b2e3a)}
+html[data-theme="light"] .aurora{background:linear-gradient(140deg,#ddd0ff,#f3e8ff 45%,#ccfbf1)}
+.aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75}
+.aurora i:nth-child(1){width:55vw;height:55vw;background:#7c3aed;top:-22vw;left:-12vw}
+.aurora i:nth-child(2){width:42vw;height:42vw;background:#0d9488;bottom:-18vw;right:-8vw;opacity:.55}
+.aurora i:nth-child(3){width:28vw;height:28vw;background:#db2777;top:38%;left:55%;opacity:.35}
+.wrap{max-width:1440px;margin:0 auto;padding:18px 18px 40px}
+.glass{background:var(--glass);border:1px solid var(--border);border-radius:var(--radius);
+ backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:var(--shadow)}
+header.glass{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:18px 22px}
+h1{font-family:Sora,sans-serif;font-size:clamp(22px,3.4vw,34px);margin:0;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:4px 0 0;font-size:14px;max-width:640px}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:700;
+ background:rgba(6,40,38,.55);border:1px solid rgba(45,212,191,.65);color:#5eead4;vertical-align:middle;margin-left:8px}
+html[data-theme="light"] .badge{color:#0f766e}
+.badge.up{background:rgba(251,191,36,.18);border-color:rgba(251,191,36,.55);color:var(--amber)}
+html[data-theme="light"] .badge.up{color:#92400e}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+button,select,input{font:inherit;color:var(--ink)}
+.btn{min-height:42px;padding:9px 16px;border-radius:13px;border:1px solid var(--border);background:var(--glass2);
+ font-weight:700;cursor:pointer;font-size:14px}
+.btn:hover{filter:brightness(1.15)}
+.btn.primary{background:linear-gradient(135deg,#7c3aed,#9333ea);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn.teal{background:linear-gradient(135deg,#0d9488,#14b8a6);color:#fff;border-color:rgba(255,255,255,.35)}
+.filters{margin-top:14px;padding:14px 16px;display:grid;grid-template-columns:repeat(8,1fr) auto;gap:10px;align-items:end}
+.filters label{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:5px}
+select,input[type="search"],input[type="text"]{width:100%;min-height:40px;border-radius:11px;border:1px solid var(--border);
+ background:var(--input);padding:8px 10px;font-size:13.5px}
+select option{color:#241145}
+.tabs{margin-top:14px;padding:8px;display:flex;gap:6px;flex-wrap:wrap;position:sticky;top:10px;z-index:20}
+.tab{flex:1 1 auto;min-height:44px;padding:10px 12px;border-radius:14px;border:1px solid transparent;background:transparent;
+ font-weight:800;font-size:13.5px;cursor:pointer;color:var(--muted);white-space:nowrap}
+.tab.active{background:linear-gradient(135deg,rgba(124,58,237,.85),rgba(147,51,234,.7));color:#fff;border-color:rgba(255,255,255,.35)}
+.alerts{margin-top:14px;padding:14px 18px;display:none}
+.alerts.show{display:block}
+.alerts h3,.insights h3{margin:0 0 10px;font-size:15px;font-family:Sora,sans-serif}
+.alert-row{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);font-size:13.5px}
+.alert-row:first-of-type{border-top:0}
+.dot{flex:0 0 auto;width:11px;height:11px;border-radius:50%;margin-top:4px}
+.dot.red{background:var(--red);box-shadow:0 0 10px var(--red)} .dot.amber{background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.dot.green{background:var(--green)} .dot.teal{background:var(--teal)}
+.grid{display:grid;gap:14px;margin-top:14px}
+.kpis{grid-template-columns:repeat(4,1fr)}
+.kpi{padding:16px 18px;position:relative;overflow:hidden}.kpi.has-spark{padding-bottom:42px}
+.kpi .lbl{font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
+.kpi .val{font-family:Sora,sans-serif;font-size:clamp(24px,2.6vw,32px);font-weight:800;margin:6px 0 2px;letter-spacing:-.02em}
+.kpi .hint{font-size:12.5px;color:var(--muted)}
+.delta{font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px}
+.delta.good{background:rgba(52,211,153,.18);color:var(--green)} .delta.bad{background:rgba(251,113,133,.18);color:var(--red)}
+html[data-theme="light"] .delta.good{color:#047857} html[data-theme="light"] .delta.bad{color:#be123c}
+.spark{position:absolute;right:12px;bottom:10px;opacity:.9}
+.cols2{grid-template-columns:1.6fr 1fr}.cols2eq{grid-template-columns:1fr 1fr}.cols3{grid-template-columns:repeat(3,1fr)}
+.panel{padding:18px}
+.panel h3{margin:0 0 4px;font-family:Sora,sans-serif;font-size:16px}
+.panel .note{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin-top:8px}
+.legend i{width:11px;height:11px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:-1px}
+.bar-row{display:grid;grid-template-columns:minmax(90px,170px) 1fr 74px;gap:10px;align-items:center;padding:5px 0;font-size:13px}
+.bar-track{height:14px;border-radius:7px;background:rgba(127,110,190,.25);overflow:hidden}
+.bar-fill{height:100%;border-radius:7px;background:linear-gradient(90deg,var(--violet),var(--teal))}
+.bar-fill.pink{background:linear-gradient(90deg,#db2777,var(--pink))}.bar-fill.amber{background:linear-gradient(90deg,#d97706,var(--amber))}
+.bar-fill.red{background:linear-gradient(90deg,#e11d48,var(--red))}.bar-fill.blue{background:linear-gradient(90deg,#2563eb,var(--blue))}
+.bar-val{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{ text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--faint);padding:8px 8px;border-bottom:1px solid var(--border);cursor:pointer;white-space:nowrap}
+td{padding:8px;border-bottom:1px solid rgba(160,140,220,.16);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:800}
+.pill.ok{background:rgba(52,211,153,.18);color:var(--green)} .pill.warn{background:rgba(251,191,36,.2);color:var(--amber)}
+.pill.bad{background:rgba(251,113,133,.2);color:var(--red)} .pill.info{background:rgba(96,165,250,.2);color:var(--blue)}
+html[data-theme="light"] .pill.ok{color:#047857}html[data-theme="light"] .pill.warn{color:#92400e}
+html[data-theme="light"] .pill.bad{color:#be123c}html[data-theme="light"] .pill.info{color:#1d4ed8}
+.tbl-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:8px}
+.tbl-tools input{max-width:260px}
+.heat{display:grid;gap:3px;font-size:10.5px}
+.heat .cell{height:20px;border-radius:5px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;min-width:0}
+.heat .hcell{color:var(--faint);font-weight:800;display:flex;align-items:center;justify-content:center;height:20px}
+.funnel-row{display:grid;grid-template-columns:130px 1fr 90px;gap:10px;align-items:center;padding:6px 0;font-size:13.5px}
+.funnel-bar{height:30px;border-radius:9px;display:flex;align-items:center;padding:0 12px;color:#fff;font-weight:800;font-size:13px;min-width:64px}
+.insights{margin-top:14px;padding:16px 18px}
+.insight{display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--border);font-size:14px}
+.insight:first-of-type{border-top:0}
+.insight b.num{flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:linear-gradient(135deg,#7c3aed,#0d9488);
+ color:#fff;display:flex;align-items:center;justify-content:center;font-size:12.5px}
+.upload{margin-top:14px;padding:20px;display:none}
+.upload.show{display:block}
+.drop{border:2px dashed rgba(167,139,250,.65);border-radius:16px;padding:28px 18px;text-align:center;background:rgba(124,58,237,.10);cursor:pointer}
+.drop.drag{background:rgba(45,212,191,.16);border-color:var(--teal)}
+.drop strong{font-size:16px}.drop p{color:var(--muted);margin:6px 0 0;font-size:13px}
+.tpls{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.tpls span{font-size:13px;color:var(--muted);font-weight:700}
+.mapbox{margin-top:16px;padding:16px;border:1px solid var(--border);border-radius:16px;background:var(--glass)}
+.mapgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:10px}
+.mapgrid label{font-size:12px;color:var(--muted);font-weight:700;display:block}
+.warn{color:var(--amber);font-size:13px} html[data-theme="light"] .warn{color:#92400e}
+.err{color:var(--red);font-size:13.5px;font-weight:700} html[data-theme="light"] .err{color:#be123c}
+.okmsg{color:var(--green);font-size:13.5px;font-weight:700} html[data-theme="light"] .okmsg{color:#047857}
+.privacy{color:var(--faint);font-size:12.5px;margin-top:12px}
+footer{color:var(--faint);font-size:12.5px;text-align:center;margin-top:26px}
+svg text{fill:var(--muted);font-size:11px;font-family:Manrope,sans-serif}
+@media(max-width:1100px){.filters{grid-template-columns:repeat(4,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}
+ .cols2,.cols2eq,.cols3{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{padding:12px 10px 34px}.filters{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:1fr 1fr;gap:10px}
+ .kpi{padding:13px}.kpi .val{font-size:21px}.spark{display:none}.tab{flex:1 1 30%;font-size:12.5px;padding:9px 6px}
+ .bar-row{grid-template-columns:minmax(74px,110px) 1fr 62px;font-size:12px}.hide-m{display:none}
+ th,td{padding:7px 5px;font-size:12px}th{white-space:normal}td{word-break:break-word}.funnel-row{grid-template-columns:92px 1fr 70px;font-size:12.5px}}
+@media(max-width:400px){.kpis{grid-template-columns:1fr 1fr}.filters{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="aurora"><i></i><i></i><i></i></div>
+<div class="wrap">
+ <header class="glass">
+  <div>
+   <h1>Logistics Analytics <span id="sourceBadge" class="badge">Sample data</span></h1>
+   <p class="sub">Fleet, trips, drivers, fuel &amp; cost performance for a passenger-transport operation — every KPI calculated live from the data. Upload your own files and the whole dashboard recalculates instantly.</p>
+  </div>
+  <div class="actions">
+   <button class="btn teal" id="uploadBtn" type="button">⬆ Upload data</button>
+   <button class="btn" id="exportBtn" type="button">Export CSV</button>
+   <button class="btn" id="themeBtn" type="button" aria-label="Toggle light and dark theme">☀ Light</button>
+  </div>
+ </header>
+
+ <section class="glass upload" id="uploadPanel" aria-label="Upload data">
+  <h3 style="margin:0 0 4px;font-family:Sora,sans-serif">Upload your logistics data</h3>
+  <p class="note" style="color:var(--muted);font-size:13px;margin:0 0 14px">CSV, Excel (.xlsx / .xls) or JSON — one file or several at once. English <b>and Arabic</b> column headers are recognised automatically (رحلة، مركبة، سائق، مسار، وقود، صيانة، كيلومترات، تأخير، تكلفة، إيراد، حالة…). You review the column mapping before anything is applied.</p>
+  <div class="drop" id="dropZone" role="button" tabindex="0" aria-label="Choose files to upload">
+   <strong>Drag &amp; drop files here, or tap to browse</strong>
+   <p>Trips · Vehicles · Drivers · Fuel · Maintenance · Routes — the type is detected from the columns</p>
+  </div>
+  <input type="file" id="fileInput" accept=".csv,.xlsx,.xls,.json" multiple hidden>
+  <div class="tpls"><span>Templates:</span>
+   <button class="btn" data-tpl="trips" type="button">Trips CSV</button>
+   <button class="btn" data-tpl="vehicles" type="button">Vehicles CSV</button>
+   <button class="btn" data-tpl="drivers" type="button">Drivers CSV</button>
+   <button class="btn" data-tpl="fuel" type="button">Fuel CSV</button>
+   <button class="btn" data-tpl="maintenance" type="button">Maintenance CSV</button>
+   <button class="btn" id="resetBtn" type="button">↺ Reset to sample data</button>
+  </div>
+  <div id="uploadMsg"></div>
+  <div id="mappingArea"></div>
+  <p class="privacy">Your files are processed in this browser tab only — nothing is uploaded to a server, and closing the tab clears them.</p>
+ </section>
+
+ <section class="glass filters" aria-label="Filters">
+  <div><label for="fYear">Year</label><select id="fYear"><option value="">All years</option></select></div>
+  <div><label for="fMonth">Month</label><select id="fMonth"><option value="">All months</option></select></div>
+  <div><label for="fRegion">Region / Depot</label><select id="fRegion"><option value="">All regions</option></select></div>
+  <div><label for="fRoute">Route</label><select id="fRoute"><option value="">All routes</option></select></div>
+  <div><label for="fType">Vehicle type</label><select id="fType"><option value="">All types</option></select></div>
+  <div><label for="fClient">Client / Contract</label><select id="fClient"><option value="">All clients</option></select></div>
+  <div><label for="fStatus">Trip status</label><select id="fStatus"><option value="">All statuses</option></select></div>
+  <div><label for="fDriver">Driver</label><select id="fDriver"><option value="">All drivers</option></select></div>
+  <button class="btn" id="clearBtn" type="button">Clear</button>
+ </section>
+
+ <nav class="glass tabs" id="tabs" aria-label="Dashboard sections"></nav>
+ <section class="glass alerts" id="alertsBox"></section>
+ <main id="content"></main>
+ <footer>Logistics Analytics Dashboard · KPIs computed live from the loaded dataset · Sample data is illustrative — upload your own to analyse real operations.</footer>
+</div>
+
+<script>
+"use strict";
+/* ============ utilities ============ */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtN=(v,d=0)=>v==null||!isFinite(v)?"—":Number(v).toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmtSAR=v=>v==null||!isFinite(v)?"—":"SAR "+(Math.abs(v)>=1e6?fmtN(v/1e6,2)+"M":Math.abs(v)>=1e3?fmtN(v/1e3,1)+"k":fmtN(v,0));
+const fmtPct=(v,d=1)=>v==null||!isFinite(v)?"—":fmtN(v,d)+"%";
+const NA="— Not available in uploaded data";
+function mulberry(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const sum=(a,f)=>a.reduce((s,x)=>s+(+f(x)||0),0);
+const avg=(a,f)=>a.length?sum(a,f)/a.length:null;
+const groupBy=(a,f)=>{const m=new Map();for(const x of a){const k=f(x);if(k==null||k==="")continue;if(!m.has(k))m.set(k,[]);m.get(k).push(x)}return m};
+const MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const monthKey=d=>d?d.slice(0,7):"";
+const monthLbl=k=>{if(!k)return"";const[y,m]=k.split("-");return MONTHS[+m-1]+" "+y.slice(2)};
+
+/* ============ sample data ============ */
+const REGIONS=["Riyadh","Qassim","Eastern Province","Makkah","Madinah","Hail","Tabuk","Asir"];
+const DEPOTS={Riyadh:"Riyadh Central Depot",Qassim:"Buraidah Depot","Eastern Province":"Dammam Depot",Makkah:"Makkah Depot",Madinah:"Madinah Depot",Hail:"Hail Depot",Tabuk:"Tabuk Depot",Asir:"Abha Depot"};
+const CLIENTS=["University Transport","School Transport","Hajj & Umrah","Corporate Shuttle","Intercity Charter","Government Contract","Airport Shuttle","Events & Conferences"];
+const VTYPES=[{t:"Large Coach",cap:49,l100:34,share:.42},{t:"Medium Bus",cap:30,l100:26,share:.30},{t:"Minibus / Hiace",cap:15,l100:13,share:.22},{t:"Support Truck",cap:2,l100:22,share:.06}];
+const CITIES={Riyadh:["Riyadh","Al Zulfi","Al Majmaah","Al Dawadmi","Wadi ad Dawasir"],Qassim:["Buraidah","Unaizah","Ar Rass","Al Bukayriyah"],"Eastern Province":["Dammam","Al Khobar","Al Jubail","Al Ahsa"],Makkah:["Makkah","Jeddah","Taif","Al Lith"],Madinah:["Madinah","Yanbu","Al Ula","Badr"],Hail:["Hail","Baqaa","Al Ghazalah"],Tabuk:["Tabuk","Duba","Al Wajh","Tayma"],Asir:["Abha","Khamis Mushait","Bisha","Mahayil"]};
+const FIRST=["Ahmed","Mohamed","Khaled","Sami","Youssef","Omar","Hassan","Ibrahim","Tariq","Walid","Adel","Nasser","Fahad","Saad","Rami","Hany","Magdy","Ashraf","Bilal","Karim","Mostafa","Amr","Sherif","Hossam","Wael","Essam","Mahmoud","Ali","Hussein","Sayed"];
+const LAST=["Hamed","Saleh","Nasser","Haddad","Aziz","Farouk","Mansour","Khalil","Osman","Rashid","Habib","Salem","Fathy","Gaber","Soliman","Attia","Barakat","Zaki","Hegazy","Shawky"];
+const DELAY_REASONS=["Traffic congestion","Passenger boarding","Vehicle breakdown","Driver late","Roadworks","Weather","Fueling stop","Checkpoint / inspection"];
+const MAINT_REASONS=["Preventive service","Engine","Brakes","Tyres","Air conditioning","Gearbox","Electrical","Suspension","Body & doors","Battery"];
+
+function genSample(){
+ const rnd=mulberry(20261231), pick=a=>a[Math.floor(rnd()*a.length)];
+ const routes=[];let rid=1;
+ REGIONS.forEach((region,ri)=>{const cs=CITIES[region];
+  for(let i=0;i<(ri<5?6:5);i++){const a=pick(cs);let b=pick(cs);if(b===a)b=cs[(cs.indexOf(a)+1)%cs.length];
+   const inter=rnd()<.35;let dest=inter?pick(CITIES[pick(REGIONS)]):b;if(dest===a)dest=b;
+   routes.push({id:"R"+String(rid).padStart(2,"0"),name:a+" → "+dest,region,client:pick(CLIENTS),
+    distance:Math.round(18+rnd()*420),baseFare:0});rid++}});
+ routes.forEach(r=>r.baseFare=Math.round(r.distance*(2.4+rnd()*1.6)));
+ const vehicles=[];
+ for(let i=0;i<320;i++){let x=rnd(),vt=VTYPES[0];for(const v of VTYPES){if(x<v.share){vt=v;break}x-=v.share}
+  const region=pick(REGIONS),year=2018+Math.floor(Math.pow(rnd(),.7)*9);
+  const st=rnd()<.885?"Active":rnd()<.75?"In maintenance":"Inactive";
+  const exp=base=>{const d=new Date(base);d.setDate(d.getDate()+(rnd()<.035?Math.floor(rnd()*45)-12:55+Math.floor(rnd()*620)));return d.toISOString().slice(0,10)};
+  vehicles.push({id:"V"+String(i+1).padStart(3,"0"),plate:(1000+Math.floor(rnd()*9000))+" "+pick(["ZRA","RKD","BHA","SMA","TQA","NJD","HQA","KSA"]),
+   type:vt.t,capacity:vt.cap,region,depot:DEPOTS[region],year,make:pick(["Zhongtong","Yutong","King Long","Toyota","Mercedes-Benz","MAN","Higer"]),
+   status:st,odometer:Math.round(40000+rnd()*560000),inspectionExpiry:exp("2026-12-31"),registrationExpiry:exp("2026-12-31"),cardExpiry:exp("2026-12-31")});}
+ const drivers=[];const usedNames=new Set();
+ for(let i=0;i<280;i++){const region=pick(REGIONS);const d=new Date("2026-12-31");d.setDate(d.getDate()+(rnd()<.07?Math.floor(rnd()*40)-8:60+Math.floor(rnd()*640)));
+  let nm=pick(FIRST)+" "+pick(LAST);let guard=0;while(usedNames.has(nm)&&guard++<40)nm=pick(FIRST)+" "+pick(LAST);usedNames.add(nm);
+  drivers.push({id:"D"+String(i+1).padStart(3,"0"),name:nm,region,depot:DEPOTS[region],
+   status:rnd()<.92?"Active":"On leave",licenceExpiry:d.toISOString().slice(0,10),
+   violations:Math.floor(Math.pow(rnd(),2.2)*7),incidents:rnd()<.12?1:0,overtime:Math.round(rnd()*46)});}
+ const trips=[];let tid=1;
+ const season=[.92,.9,1.02,1.05,1.0,1.18,1.12,.94,.98,1.04,1.02,1.0];
+ for(let mi=0;mi<24;mi++){const y=2025+Math.floor(mi/12),m=mi%12;
+  const growth=1+mi*.012, n=Math.round(430*season[m]*growth);
+  for(let i=0;i<n;i++){const route=pick(routes);
+   const cands=vehicles.filter(v=>v.region===route.region&&v.status==="Active");
+   const veh=cands.length&&rnd()<.8?pick(cands):pick(vehicles.filter(v=>v.status==="Active"));
+   const vt=VTYPES.find(v=>v.t===veh.type)||VTYPES[0];
+   const dcands=drivers.filter(d=>d.region===route.region&&d.status==="Active");
+   const drv=dcands.length&&rnd()<.85?pick(dcands):pick(drivers);
+   const day=1+Math.floor(rnd()*28);
+   const hour=pick([5,6,6,7,7,7,8,8,9,10,12,13,14,14,15,15,16,17,17,18,19,20,21,22]);
+   const dow=new Date(y,m,day).getDay();
+   const roll=rnd();const status=roll<.925?"Completed":roll<.965?"Cancelled":"No-show";
+   const dist=Math.max(8,Math.round(route.distance*(.85+rnd()*.35)));
+   const emptyKm=Math.round(dist*(.04+rnd()*.22));
+   const late=status==="Completed"&&rnd()<.09;
+   const delay=status!=="Completed"?0:late?Math.round(11+Math.pow(rnd(),1.6)*95):Math.round(rnd()*10);
+   const load=veh.capacity>2?.35+rnd()*.63:0;
+   const passengers=Math.round(veh.capacity*load);
+   const fuelLitres=status==="Completed"?+(dist*vt.l100/100*(.92+rnd()*.2)).toFixed(1):0;
+   const fuelCost=Math.round(fuelLitres*1.15);
+   const maintCost=status==="Completed"?Math.round(dist*(.35+rnd()*.75)):0;
+   const driverCost=status==="Completed"?Math.round(90+dist*.55+rnd()*60):0;
+   const otherCost=status==="Completed"?Math.round(dist*(.12+rnd()*.3)):0;
+   const revenue=status==="Completed"?Math.round(route.baseFare*(veh.capacity/30)*(.85+rnd()*.4)):0;
+   trips.push({id:"T"+(tid++),date:y+"-"+String(m+1).padStart(2,"0")+"-"+String(day).padStart(2,"0"),
+    hour,dow,route:route.name,routeId:route.id,region:route.region,client:route.client,
+    vehicleId:veh.id,vehicleType:veh.type,driverId:drv.id,driver:drv.name,status,
+    distanceKm:dist,emptyKm,durationMin:Math.round(dist*1.15+15+rnd()*30),delayMin:delay,
+    delayReason:delay>10?DELAY_REASONS[Math.min(DELAY_REASONS.length-1,Math.floor(Math.pow(rnd(),1.7)*DELAY_REASONS.length))]:"",passengers,capacity:veh.capacity,
+    fuelLitres,fuelCost,maintenanceCost:maintCost,driverCost,otherCost,revenue});}}
+ const maintenance=[];
+ for(let i=0;i<950;i++){const veh=pick(vehicles);const mi=Math.floor(rnd()*24);
+  const y=2025+Math.floor(mi/12),m=mi%12,prev=rnd()<.58;
+  maintenance.push({id:"M"+(i+1),date:y+"-"+String(m+1).padStart(2,"0")+"-"+String(1+Math.floor(rnd()*28)).padStart(2,"0"),
+   vehicleId:veh.id,vehicleType:veh.type,region:veh.region,type:prev?"Preventive":"Corrective",
+   reason:prev?"Preventive service":pick(MAINT_REASONS.slice(1)),
+   cost:Math.round(prev?350+rnd()*900:600+Math.pow(rnd(),1.7)*9000),
+   downtimeHrs:+(prev?2+rnd()*6:4+rnd()*44).toFixed(1)});}
+ return {trips,vehicles,drivers,routes,maintenance,fuel:[],fuelUploaded:false,source:"sample"};
+}
+let DB=genSample();
+let activeTab="exec";
+const F={year:"",month:"",region:"",route:"",type:"",client:"",status:"",driver:""};
+
+/* ============ filtering & KPI engine ============ */
+function tripMatch(t,ignoreDate){
+ if(!ignoreDate){if(F.year&&t.date.slice(0,4)!==F.year)return false;
+  if(F.month&&t.date.slice(5,7)!==F.month)return false}
+ if(F.region&&t.region!==F.region)return false;
+ if(F.route&&t.route!==F.route)return false;
+ if(F.type&&t.vehicleType!==F.type)return false;
+ if(F.client&&t.client!==F.client)return false;
+ if(F.status&&t.status!==F.status)return false;
+ if(F.driver&&t.driver!==F.driver)return false;
+ return true}
+const fTrips=()=>DB.trips.filter(t=>tripMatch(t,false));
+const fVehicles=()=>DB.vehicles.filter(v=>(!F.region||v.region===F.region)&&(!F.type||v.type===F.type));
+const fDrivers=()=>DB.drivers.filter(d=>!F.region||d.region===F.region);
+const fMaint=()=>DB.maintenance.filter(m=>{
+ if(F.year&&m.date.slice(0,4)!==F.year)return false;
+ if(F.month&&m.date.slice(5,7)!==F.month)return false;
+ if(F.region&&m.region!==F.region)return false;
+ if(F.type&&m.vehicleType!==F.type)return false;return true});
+function prevTrips(){
+ // previous comparable period: prev month / prev year / 2025 vs 2026
+ let pred;
+ if(F.year&&F.month){let y=+F.year,m=+F.month-1;if(m===0){m=12;y--}
+  pred=t=>t.date.slice(0,7)===y+"-"+String(m).padStart(2,"0")}
+ else if(F.year){pred=t=>t.date.slice(0,4)===String(+F.year-1)}
+ else if(F.month){pred=t=>t.date.slice(0,4)==="2025"&&t.date.slice(5,7)===F.month}
+ else pred=t=>t.date.slice(0,4)==="2025";
+ const curAll=F.year||F.month?null:DB.trips.filter(t=>t.date.slice(0,4)==="2026");
+ return {prev:DB.trips.filter(t=>tripMatch(t,true)&&pred(t)),curOverride:curAll?curAll.filter(t=>tripMatch(t,true)):null,
+  label:F.year&&F.month?"vs prev month":F.year?"vs prev year":"2026 vs 2025"}}
+function kpis(trips,vehicles){
+ const done=trips.filter(t=>t.status==="Completed"),cancelled=trips.filter(t=>t.status==="Cancelled");
+ const hasRev=trips.some(t=>t.revenue!=null),hasCost=trips.some(t=>t.fuelCost!=null||t.driverCost!=null);
+ const km=sum(done,t=>t.distanceKm),empty=sum(done,t=>t.emptyKm);
+ const revenue=hasRev?sum(done,t=>t.revenue):null;
+ const fuelC=sum(done,t=>t.fuelCost),maintC=sum(done,t=>t.maintenanceCost),drvC=sum(done,t=>t.driverCost),othC=sum(done,t=>t.otherCost);
+ const cost=hasCost?fuelC+maintC+drvC+othC:null;
+ const activeVeh=vehicles.filter(v=>v.status==="Active").length;
+ const lastMonth=done.reduce((m,t)=>t.date.slice(0,7)>m?t.date.slice(0,7):m,"");
+ const usedVeh=new Set(done.filter(t=>t.date.slice(0,7)===lastMonth).map(t=>t.vehicleId).filter(Boolean)).size;
+ const months=new Set(trips.map(t=>monthKey(t.date))).size||1;
+ return {total:trips.length,completed:done.length,cancelled:cancelled.length,
+  completion:trips.length?done.length/trips.length*100:null,
+  cancelRate:trips.length?cancelled.length/trips.length*100:null,
+  otp:done.length?done.filter(t=>(t.delayMin||0)<=10).length/done.length*100:null,
+  avgDelay:avg(done,t=>t.delayMin),km,emptyPct:km?empty/(km+empty)*100:null,
+  revenue,cost,fuelC,maintC,drvC,othC,
+  costPerKm:cost!=null&&km?cost/km:null,revPerKm:revenue!=null&&km?revenue/km:null,
+  margin:revenue? (revenue-cost)/revenue*100:null,
+  availability:vehicles.length?activeVeh/vehicles.length*100:null,
+  utilization:activeVeh?Math.min(100,usedVeh/activeVeh*100):null,
+  avgDist:avg(done,t=>t.distanceKm),avgDur:avg(done,t=>t.durationMin),
+  loadFactor:done.some(t=>t.capacity>2)?avg(done.filter(t=>t.capacity>2),t=>t.passengers/t.capacity*100):null,
+  passengers:sum(done,t=>t.passengers),fuelLitres:sum(done,t=>t.fuelLitres),
+  costPerTrip:cost!=null&&done.length?cost/done.length:null};
+}
+function monthlySeries(fn){ // respects non-date filters
+ const base=DB.trips.filter(t=>tripMatch(t,true));
+ const byM=groupBy(base,t=>monthKey(t.date));
+ return [...byM.keys()].sort().map(k=>({k,label:monthLbl(k),v:fn(byM.get(k))}))}
+
+/* ============ chart helpers (SVG) ============ */
+function lineChart(seriesList,w=640,h=240){
+ const all=seriesList.flatMap(s=>s.points.map(p=>p.v)).filter(v=>v!=null&&isFinite(v));
+ if(!all.length)return '<p class="note">'+NA+'</p>';
+ let min=Math.min(...all),max=Math.max(...all);if(min===max){min*=.9;max*=1.1}
+ const pad=(max-min)*.12;min-=pad;max+=pad;
+ const labels=seriesList[0].points.map(p=>p.label),n=labels.length;
+ const X=i=>44+i*(w-60)/Math.max(1,n-1),Y=v=>14+(max-v)/(max-min)*(h-52);
+ let g="";
+ for(let i=0;i<=4;i++){const v=min+(max-min)*i/4,y=Y(v);
+  const lbl=Math.abs(v)>=1e6?fmtN(v/1e6,2)+"M":Math.abs(v)>=1e4?fmtN(v/1e3,0)+"k":fmtN(v,Math.abs(v)<10?2:0);
+  g+='<line x1="44" x2="'+(w-16)+'" y1="'+y+'" y2="'+y+'" stroke="rgba(160,140,220,.22)"/><text x="40" y="'+(y+4)+'" text-anchor="end">'+lbl+'</text>'}
+ const step=Math.ceil(n/8);
+ labels.forEach((l,i)=>{if(i%step===0)g+='<text x="'+X(i)+'" y="'+(h-8)+'" text-anchor="middle">'+esc(l)+'</text>'});
+ for(const s of seriesList){
+  const pts=s.points.map((p,i)=>p.v==null?null:X(i)+","+Y(p.v)).filter(Boolean).join(" ");
+  g+='<polyline points="'+pts+'" fill="none" stroke="'+s.color+'" stroke-width="2.6" stroke-linejoin="round"/>';
+  s.points.forEach((p,i)=>{if(p.v!=null)g+='<circle cx="'+X(i)+'" cy="'+Y(p.v)+'" r="3" fill="'+s.color+'"><title>'+esc(s.name+" · "+p.label+": "+fmtN(p.v,2))+'</title></circle>'})}
+ return '<svg viewBox="0 0 '+w+' '+h+'" width="100%" role="img">'+g+'</svg>'+
+  '<div class="legend">'+seriesList.map(s=>'<span><i style="background:'+s.color+'"></i>'+esc(s.name)+'</span>').join("")+'</div>'}
+function barList(items,fmt,cls){
+ const max=Math.max(...items.map(i=>i.v),1);
+ if(!items.length)return '<p class="note">No data for the current filters.</p>';
+ return items.map(i=>'<div class="bar-row"><span title="'+esc(i.label)+'">'+esc(i.label)+'</span>'+
+  '<div class="bar-track"><div class="bar-fill '+(cls||"")+'" style="width:'+Math.max(2,i.v/max*100)+'%"></div></div>'+
+  '<span class="bar-val">'+fmt(i.v)+'</span></div>').join("")}
+function donut(items){
+ const total=sum(items,i=>i.v);if(!total)return '<p class="note">No data.</p>';
+ const colors=["#8b5cf6","#2dd4bf","#f472b6","#fbbf24","#60a5fa","#fb7185","#34d399"];
+ let a=-Math.PI/2,paths="";
+ items.forEach((it,i)=>{const frac=it.v/total,a2=a+frac*Math.PI*2,R=78,r=48,cx=95,cy=95;
+  const large=frac>.5?1:0;
+  if(frac>=.999)paths+='<circle cx="'+cx+'" cy="'+cy+'" r="'+((R+r)/2)+'" fill="none" stroke="'+colors[i%7]+'" stroke-width="'+(R-r)+'"/>';
+  else paths+='<path d="M'+(cx+R*Math.cos(a))+' '+(cy+R*Math.sin(a))+' A'+R+' '+R+' 0 '+large+' 1 '+(cx+R*Math.cos(a2))+' '+(cy+R*Math.sin(a2))+
+   ' L'+(cx+r*Math.cos(a2))+' '+(cy+r*Math.sin(a2))+' A'+r+' '+r+' 0 '+large+' 0 '+(cx+r*Math.cos(a))+' '+(cy+r*Math.sin(a))+' Z" fill="'+colors[i%7]+'"><title>'+esc(it.label)+": "+fmtN(it.v)+'</title></path>';
+  a=a2});
+ return '<div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><svg viewBox="0 0 190 190" width="170" height="170">'+paths+
+  '<text x="95" y="92" text-anchor="middle" style="font-size:19px;font-weight:800;fill:var(--ink)">'+fmtN(total)+'</text>'+
+  '<text x="95" y="112" text-anchor="middle">total</text></svg><div class="legend" style="flex-direction:column;gap:7px">'+
+  items.map((it,i)=>'<span><i style="background:'+colors[i%7]+'"></i>'+esc(it.label)+' · <b>'+fmtPct(it.v/total*100)+'</b></span>').join("")+'</div></div>'}
+function spark(points,color){
+ const vals=points.map(p=>p.v).filter(v=>v!=null);if(vals.length<2)return"";
+ const min=Math.min(...vals),max=Math.max(...vals),rg=(max-min)||1;
+ const pts=points.map((p,i)=>p.v==null?null:(i*(86/Math.max(1,points.length-1)))+","+(26-(p.v-min)/rg*22)).filter(Boolean).join(" ");
+ return '<svg class="spark" width="88" height="30" viewBox="0 0 88 30"><polyline points="'+pts+'" fill="none" stroke="'+(color||"#2dd4bf")+'" stroke-width="2"/></svg>'}
+function kpiCard(lbl,val,hint,delta,goodWhenUp,sparkHtml){
+ let d="";
+ if(delta!=null&&isFinite(delta)){const up=delta>=0,good=goodWhenUp?up:!up;
+  d=' <span class="delta '+(good?"good":"bad")+'">'+(up?"▲":"▼")+" "+fmtN(Math.abs(delta),1)+'%</span>'}
+ return '<div class="glass kpi'+(sparkHtml?' has-spark':'')+'"><div class="lbl">'+esc(lbl)+'</div><div class="val">'+val+'</div>'+
+  '<div class="hint">'+esc(hint||"")+d+'</div>'+(sparkHtml||"")+'</div>'}
+const pctDelta=(cur,prev)=>prev? (cur-prev)/Math.abs(prev)*100:null;
+function heatmap(rows,cols,valFn,fmt){
+ const vals=[];rows.forEach(r=>cols.forEach(c=>vals.push(valFn(r,c))));
+ const max=Math.max(...vals,1);
+ let h='<div class="heat" style="grid-template-columns:44px repeat('+cols.length+',1fr)"><div class="hcell"></div>'+
+  cols.map(c=>'<div class="hcell">'+esc(c)+'</div>').join("");
+ for(const r of rows){h+='<div class="hcell" style="justify-content:flex-start">'+esc(r)+'</div>';
+  for(const c of cols){const v=valFn(r,c),i=v/max;
+   h+='<div class="cell" title="'+esc(r+" "+c+": "+fmt(v))+'" style="background:rgba('+(i>.66?"124,58,237":i>.33?"139,92,246":"45,212,191")+','+(0.14+i*.8)+')">'+(v?fmt(v):"")+'</div>'}}
+ return h+"</div>"}
+function tableHtml(id,heads,rows){
+ return '<div class="tbl-tools"><input type="search" placeholder="Search…" aria-label="Search table" oninput="filterTable(this)">'+
+ '<span class="note" style="margin:0">'+rows.length+' rows · tap a header to sort</span></div>'+
+ '<table id="'+id+'"><thead><tr>'+heads.map((h,i)=>'<th class="'+(i>3?"hide-m":"")+'" onclick="sortTable(\''+id+'\','+i+')">'+esc(h)+' ↕</th>').join("")+'</tr></thead><tbody>'+
+ rows.map(r=>"<tr>"+r.map((c,i)=>'<td class="'+(i>3?"hide-m":"")+'">'+c+"</td>").join("")+"</tr>").join("")+"</tbody></table>"}
+window.filterTable=function(inp){const q=inp.value.toLowerCase();
+ inp.closest(".panel").querySelectorAll("tbody tr").forEach(tr=>tr.style.display=tr.textContent.toLowerCase().includes(q)?"":"none")};
+window.sortTable=function(id,col){const tb=document.getElementById(id).querySelector("tbody");
+ const rows=[...tb.rows],dir=tb.dataset.col==col&&tb.dataset.dir==="1"?-1:1;
+ tb.dataset.col=col;tb.dataset.dir=dir;
+ rows.sort((a,b)=>{const x=a.cells[col].textContent.replace(/[^0-9.\-]/g,""),y=b.cells[col].textContent.replace(/[^0-9.\-]/g,"");
+  return (x!==""&&y!==""&&!isNaN(+x)&&!isNaN(+y)?+x-+y:a.cells[col].textContent.localeCompare(b.cells[col].textContent))*dir});
+ rows.forEach(r=>tb.appendChild(r))};
+const panel=(title,note,body)=>'<section class="glass panel"><h3>'+esc(title)+'</h3>'+(note?'<p class="note">'+esc(note)+'</p>':"")+body+"</section>";
+const daysUntil=d=>d?Math.round((new Date(d)-new Date("2026-12-31"))/864e5):null;
+const expiryPill=d=>{const n=daysUntil(d);if(n==null)return"—";
+ return '<span class="pill '+(n<0?"bad":n<=30?"warn":"ok")+'">'+esc(d)+(n<0?" · expired":n<=30?" · "+n+"d":"")+"</span>"};
+
+/* ============ alerts & insights ============ */
+function computeAlerts(K,trips,vehicles){
+ const a=[];
+ if(K.otp!=null&&K.otp<90)a.push(["red","On-time performance is "+fmtPct(K.otp)+" — below the 90% target."]);
+ if(K.cancelRate!=null&&K.cancelRate>5)a.push(["red","Cancellation rate is "+fmtPct(K.cancelRate)+" — above the 5% limit."]);
+ if(K.availability!=null&&K.availability<85)a.push(["amber","Vehicle availability is "+fmtPct(K.availability)+" — below 85%. "+vehicles.filter(v=>v.status==="In maintenance").length+" vehicles are in maintenance."]);
+ const expSoon=vehicles.filter(v=>[v.inspectionExpiry,v.registrationExpiry,v.cardExpiry].some(d=>{const n=daysUntil(d);return n!=null&&n<=30}));
+ if(expSoon.length)a.push(["amber",expSoon.length+" vehicles have inspection / registration / operating-card documents expiring within 30 days (or already expired)."]);
+ const licSoon=DB.drivers.filter(d=>{const n=daysUntil(d.licenceExpiry);return n!=null&&n<=30});
+ if(licSoon.length)a.push(["amber",licSoon.length+" driver licences expire within 30 days."]);
+ const {prev}=prevTrips();const pk=kpis(prev,vehicles);
+ if(K.costPerKm&&pk.costPerKm&&pctDelta(K.costPerKm,pk.costPerKm)>10)
+  a.push(["red","Cost per KM rose "+fmtN(pctDelta(K.costPerKm,pk.costPerKm),1)+"% vs the previous period ("+fmtN(pk.costPerKm,2)+" → "+fmtN(K.costPerKm,2)+" SAR/km)."]);
+ const abnormal=abnormalFuel(trips);
+ if(abnormal.length)a.push(["amber",abnormal.length+" vehicles show abnormal fuel consumption (>20% above their type average) — check for leaks, idling or fuel theft."]);
+ if(!a.length)a.push(["green","All key indicators are within target for the current filters."]);
+ return a}
+function abnormalFuel(trips){
+ const done=trips.filter(t=>t.status==="Completed"&&t.fuelLitres>0);
+ const byType=groupBy(done,t=>t.vehicleType),typeAvg={};
+ byType.forEach((ts,t)=>{const km=sum(ts,x=>x.distanceKm);typeAvg[t]=km?sum(ts,x=>x.fuelLitres)/km*100:null});
+ const byVeh=groupBy(done,t=>t.vehicleId),out=[];
+ byVeh.forEach((ts,id)=>{const km=sum(ts,x=>x.distanceKm);if(km<800)return;
+  const l100=sum(ts,x=>x.fuelLitres)/km*100,base=typeAvg[ts[0].vehicleType];
+  if(base&&l100>base*1.2)out.push({id,type:ts[0].vehicleType,l100,base,km})});
+ return out.sort((a,b)=>b.l100/b.base-a.l100/a.base)}
+function insights(K,trips){
+ const out=[];const done=trips.filter(t=>t.status==="Completed");
+ const byRoute=groupBy(done,t=>t.route);
+ let worstOtp=null,bestMargin=null;
+ byRoute.forEach((ts,r)=>{if(ts.length<25)return;
+  const otp=ts.filter(t=>(t.delayMin||0)<=10).length/ts.length*100;
+  if(!worstOtp||otp<worstOtp.otp)worstOtp={r,otp,n:ts.length};
+  const rev=sum(ts,t=>t.revenue),cost=sum(ts,t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0));
+  if(rev>0){const mg=(rev-cost)/rev*100;if(!bestMargin||mg>bestMargin.mg)bestMargin={r,mg}}});
+ const reasons=groupBy(done.filter(t=>t.delayReason),t=>t.delayReason);
+ const topReason=[...reasons.entries()].sort((a,b)=>b[1].length-a[1].length)[0];
+ const byClient=groupBy(done,t=>t.client);
+ const topClient=[...byClient.entries()].map(([c,ts])=>[c,sum(ts,t=>t.revenue)]).sort((a,b)=>b[1]-a[1])[0];
+ const peak=groupBy(done,t=>t.hour);const peakHour=[...peak.entries()].sort((a,b)=>b[1].length-a[1].length)[0];
+ if(topReason)out.push("Top delay cause: "+topReason[0]+" — "+fmtN(topReason[1].length)+" delayed trips ("+fmtPct(topReason[1].length/Math.max(1,done.filter(t=>t.delayReason).length)*100,0)+" of all delays). Fixing this moves OTP most.");
+ if(worstOtp)out.push("Weakest route for punctuality: "+worstOtp.r+" at "+fmtPct(worstOtp.otp)+" OTP over "+fmtN(worstOtp.n)+" trips — review schedule padding and dispatch time.");
+ if(bestMargin)out.push("Most profitable route: "+bestMargin.r+" with a "+fmtPct(bestMargin.mg)+" gross margin — protect this contract at renewal.");
+ if(topClient&&topClient[1]>0)out.push("Largest revenue client: "+topClient[0]+" at "+fmtSAR(topClient[1])+" in the selected period.");
+ if(peakHour)out.push("Peak demand hour is "+String(peakHour[0]).padStart(2,"0")+":00 with "+fmtN(peakHour[1].length)+" completed trips — align driver shifts and standby vehicles to it.");
+ if(K.emptyPct!=null)out.push("Empty (deadhead) KM is "+fmtPct(K.emptyPct)+" of total distance — every point recovered here drops straight to margin.");
+ return out.slice(0,5)}
+
+/* ============ tabs ============ */
+const TABS=[["exec","Executive Overview"],["trips","Trips & Routes"],["fleet","Fleet & Vehicles"],["drivers","Drivers"],["fuel","Fuel & Maintenance"],["cost","Cost & Revenue"]];
+function render(){
+ const trips=fTrips(),vehicles=fVehicles(),drivers=fDrivers(),K=kpis(trips,vehicles);
+ const {prev,curOverride,label}=prevTrips();
+ const PK=kpis(prev,vehicles),CK=curOverride?kpis(curOverride,vehicles):K;
+ const alerts=computeAlerts(K,trips,vehicles);
+ $("#alertsBox").className="glass alerts show";
+ $("#alertsBox").innerHTML="<h3>⚠ Alerts &amp; watch-outs</h3>"+alerts.map(a=>'<div class="alert-row"><span class="dot '+a[0]+'"></span><span>'+esc(a[1])+"</span></div>").join("");
+ const ctx={trips,vehicles,drivers,K,PK,CK,label};
+ $("#content").innerHTML=({exec:tabExec,trips:tabTrips,fleet:tabFleet,drivers:tabDrivers,fuel:tabFuel,cost:tabCost})[activeTab](ctx);
+}
+function tabExec({trips,vehicles,K,PK,CK,label}){
+ const sp=fn=>spark(monthlySeries(fn));
+ let h='<div class="grid kpis">'+
+  kpiCard("Total trips",fmtN(K.total),fmtN(K.completed)+" completed · "+fmtN(K.cancelled)+" cancelled",pctDelta(CK.total,PK.total),true,sp(ts=>ts.length))+
+  kpiCard("Completion rate",fmtPct(K.completion),"Cancelled "+fmtPct(K.cancelRate),pctDelta(CK.completion,PK.completion),true)+
+  kpiCard("On-time performance",fmtPct(K.otp),"Arriving ≤10 min late · target 90%",pctDelta(CK.otp,PK.otp),true,sp(ts=>{const d=ts.filter(t=>t.status==="Completed");return d.length?d.filter(t=>(t.delayMin||0)<=10).length/d.length*100:null}))+
+  kpiCard("Avg delay",K.avgDelay==null?"—":fmtN(K.avgDelay,1)+" min","Per completed trip",pctDelta(CK.avgDelay,PK.avgDelay),false)+
+  kpiCard("Total KM",fmtN(K.km),"Empty KM "+fmtPct(K.emptyPct),pctDelta(CK.km,PK.km),true,sp(ts=>sum(ts.filter(t=>t.status==="Completed"),t=>t.distanceKm)))+
+  kpiCard("Fleet utilization",fmtPct(K.utilization),"Active vehicles used in latest month",null,true)+
+  kpiCard("Vehicle availability",fmtPct(K.availability),fmtN(vehicles.filter(v=>v.status==="Active").length)+" of "+fmtN(vehicles.length)+" vehicles active",null,true)+
+  kpiCard("Load factor",fmtPct(K.loadFactor),fmtN(K.passengers)+" passengers carried",pctDelta(CK.loadFactor,PK.loadFactor),true)+
+  kpiCard("Total revenue",K.revenue==null?"—":fmtSAR(K.revenue),K.revenue==null?NA:label,pctDelta(CK.revenue,PK.revenue),true,sp(ts=>sum(ts.filter(t=>t.status==="Completed"),t=>t.revenue)))+
+  kpiCard("Operating cost",K.cost==null?"—":fmtSAR(K.cost),K.cost==null?NA:label,pctDelta(CK.cost,PK.cost),false)+
+  kpiCard("Cost per KM",K.costPerKm==null?"—":fmtN(K.costPerKm,2)+" SAR","Revenue/KM "+(K.revPerKm==null?"—":fmtN(K.revPerKm,2)+" SAR"),pctDelta(CK.costPerKm,PK.costPerKm),false,sp(ts=>{const d=ts.filter(t=>t.status==="Completed"),km=sum(d,t=>t.distanceKm);return km?sum(d,t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0))/km:null}))+
+  kpiCard("Gross margin",fmtPct(K.margin),"Revenue minus operating cost",pctDelta(CK.margin,PK.margin),true)+"</div>";
+ h+='<section class="glass insights"><h3>💡 Top insights from the filtered data</h3>'+
+  insights(K,trips).map((s,i)=>'<div class="insight"><b class="num">'+(i+1)+"</b><span>"+esc(s)+"</span></div>").join("")+"</section>";
+ h+='<div class="grid cols2">'+
+  panel("Monthly trips","Scheduled trips per month, all statuses",
+   lineChart([{name:"Trips",color:"#a78bfa",points:monthlySeries(ts=>ts.length)}]))+
+  panel("Trip status","Share of scheduled trips by outcome",
+   donut([...groupBy(trips,t=>t.status).entries()].map(([s,ts])=>({label:s,v:ts.length}))))+"</div>";
+ h+='<div class="grid cols3">'+
+  panel("On-time performance trend","% arriving ≤10 min late · target 90%",
+   lineChart([{name:"OTP %",color:"#2dd4bf",points:monthlySeries(ts=>{const d=ts.filter(t=>t.status==="Completed");return d.length?d.filter(t=>(t.delayMin||0)<=10).length/d.length*100:null})}]))+
+  panel("Revenue vs operating cost by month","SAR per month",
+   lineChart([{name:"Revenue",color:"#34d399",points:monthlySeries(ts=>sum(ts.filter(t=>t.status==="Completed"),t=>t.revenue))},
+              {name:"Operating cost",color:"#fb7185",points:monthlySeries(ts=>sum(ts.filter(t=>t.status==="Completed"),t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0)))}]))+
+  panel("Cost per KM trend","SAR per completed KM — watch for upward drift",
+   lineChart([{name:"Cost / KM",color:"#fbbf24",points:monthlySeries(ts=>{const d=ts.filter(t=>t.status==="Completed"),km=sum(d,t=>t.distanceKm);return km?sum(d,t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0))/km:null})}]))+"</div>";
+ const byRegion=[...groupBy(trips,t=>t.region).entries()].map(([r,ts])=>({label:r,v:ts.length})).sort((a,b)=>b.v-a.v);
+ const byClient=[...groupBy(trips.filter(t=>t.status==="Completed"),t=>t.client).entries()].map(([c,ts])=>({label:c,v:sum(ts,t=>t.revenue)})).sort((a,b)=>b.v-a.v);
+ h+='<div class="grid cols2eq">'+panel("Trips by region","",barList(byRegion,v=>fmtN(v)))+
+  panel("Revenue by client / contract","",barList(byClient,v=>fmtSAR(v),"amber"))+"</div>";
+ return h}
+function tabTrips({trips,K}){
+ const done=trips.filter(t=>t.status==="Completed");
+ let h='<div class="grid kpis">'+
+  kpiCard("Total trips",fmtN(K.total),fmtN(K.completed)+" completed",null,true)+
+  kpiCard("Avg distance",K.avgDist==null?"—":fmtN(K.avgDist,0)+" km","Per completed trip",null,true)+
+  kpiCard("Avg duration",K.avgDur==null?"—":fmtN(K.avgDur,0)+" min","Per completed trip",null,true)+
+  kpiCard("Empty KM %",fmtPct(K.emptyPct),"Deadhead share of distance",null,false)+"</div>";
+ const scheduled=trips.length,dispatched=trips.filter(t=>t.status!=="Cancelled").length;
+ h+='<div class="grid cols2">'+panel("Trip funnel","Scheduled → dispatched → completed",
+   [["Scheduled",scheduled,"#7c3aed"],["Dispatched",dispatched,"#2563eb"],["Completed",K.completed,"#0d9488"]]
+   .map(([l,v,c])=>'<div class="funnel-row"><span>'+l+'</span><div><div class="funnel-bar" style="background:'+c+';width:'+(scheduled?Math.max(14,v/scheduled*100):0)+'%">'+fmtPct(scheduled?v/scheduled*100:0)+'</div></div><b>'+fmtN(v)+"</b></div>").join(""))+
+  panel("Delay reasons","Trips arriving more than 10 minutes late",
+   barList([...groupBy(done.filter(t=>t.delayReason),t=>t.delayReason).entries()].map(([r,ts])=>({label:r,v:ts.length})).sort((a,b)=>b.v-a.v),v=>fmtN(v),"pink"))+"</div>";
+ const hours=[5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22];
+ const days=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+ const cell={};done.forEach(t=>{const k=t.dow+"|"+t.hour;cell[k]=(cell[k]||0)+1});
+ h+='<div class="grid">'+panel("Peak hours heatmap","Completed trips by day of week × departure hour",
+   heatmap(days,hours.map(x=>String(x).padStart(2,"0")), (d,hh)=>cell[days.indexOf(d)+"|"+(+hh)]||0,v=>fmtN(v)))+"</div>";
+ const byRoute=[...groupBy(trips,t=>t.route).entries()].map(([r,ts])=>{
+   const d=ts.filter(t=>t.status==="Completed"),km=sum(d,t=>t.distanceKm);
+   const cost=sum(d,t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0));
+   return {r,n:ts.length,otp:d.length?d.filter(t=>(t.delayMin||0)<=10).length/d.length*100:null,
+    delay:avg(d,t=>t.delayMin),cpk:km?cost/km:null,rev:sum(d,t=>t.revenue),
+    margin:sum(d,t=>t.revenue)?(sum(d,t=>t.revenue)-cost)/sum(d,t=>t.revenue)*100:null,
+    client:ts[0].client,region:ts[0].region}});
+ const topOtp=[...byRoute].filter(r=>r.n>=20).sort((a,b)=>b.otp-a.otp).slice(0,6);
+ const botOtp=[...byRoute].filter(r=>r.n>=20).sort((a,b)=>a.otp-b.otp).slice(0,6);
+ h+='<div class="grid cols2eq">'+
+  panel("Best routes by OTP","Min. 20 trips",barList(topOtp.map(r=>({label:r.r,v:r.otp})),v=>fmtPct(v)))+
+  panel("Weakest routes by OTP","Min. 20 trips — schedule review candidates",barList(botOtp.map(r=>({label:r.r,v:r.otp})),v=>fmtPct(v),"red"))+"</div>";
+ h+='<div class="grid">'+panel("Route performance","All routes in the current filters",
+  tableHtml("routeTbl",["Route","Client","Trips","OTP","Avg delay","Cost/KM","Revenue","Margin"],
+   byRoute.sort((a,b)=>b.n-a.n).map(r=>[esc(r.r),esc(r.client),fmtN(r.n),
+    '<span class="pill '+(r.otp>=90?"ok":r.otp>=82?"warn":"bad")+'">'+fmtPct(r.otp)+"</span>",
+    r.delay==null?"—":fmtN(r.delay,1)+" min",r.cpk==null?"—":fmtN(r.cpk,2),fmtSAR(r.rev),fmtPct(r.margin)])))+"</div>";
+ const byClient=[...groupBy(trips,t=>t.client).entries()].map(([c,ts])=>({label:c,v:ts.length})).sort((a,b)=>b.v-a.v);
+ const byStatus=[...groupBy(trips,t=>t.status).entries()].map(([s,ts])=>({label:s,v:ts.length}));
+ h+='<div class="grid cols2eq">'+panel("Trips by client / contract","",barList(byClient,v=>fmtN(v),"blue"))+
+  panel("Trips by status","",donut(byStatus))+"</div>";
+ return h}
+function tabFleet({trips,vehicles,K}){
+ const maint=fMaint();
+ const breakdowns=maint.filter(m=>m.type==="Corrective");
+ const mtbf=breakdowns.length?K.km/breakdowns.length:null;
+ const mttr=avg(breakdowns,m=>m.downtimeHrs);
+ let h='<div class="grid kpis">'+
+  kpiCard("Total vehicles",fmtN(vehicles.length),fmtN(vehicles.filter(v=>v.status==="Active").length)+" active",null,true)+
+  kpiCard("In maintenance",fmtN(vehicles.filter(v=>v.status==="In maintenance").length),"Availability "+fmtPct(K.availability),null,false)+
+  kpiCard("Fleet utilization",fmtPct(K.utilization),"Active vehicles used in latest month",null,true)+
+  kpiCard("Avg vehicle age",vehicles.length?fmtN(avg(vehicles,v=>2026-(v.year||2026)),1)+" yrs":"—","Model years "+(vehicles.length?Math.min(...vehicles.map(v=>v.year||2026))+"–"+Math.max(...vehicles.map(v=>v.year||2026)):""),null,false)+
+  kpiCard("Breakdowns",fmtN(breakdowns.length),"Corrective maintenance events",null,false)+
+  kpiCard("MTBF",mtbf==null?"—":fmtN(mtbf,0)+" km","Mean KM between breakdowns",null,true)+
+  kpiCard("MTTR",mttr==null?"—":fmtN(mttr,1)+" hrs","Mean repair downtime",null,false)+
+  kpiCard("Documents expiring ≤30d",fmtN(vehicles.filter(v=>[v.inspectionExpiry,v.registrationExpiry,v.cardExpiry].some(d=>{const n=daysUntil(d);return n!=null&&n<=30})).length),"Inspection / registration / card",null,false)+"</div>";
+ const byType=[...groupBy(vehicles,v=>v.type).entries()].map(([t,vs])=>({label:t,v:vs.length})).sort((a,b)=>b.v-a.v);
+ const byStatus=[...groupBy(vehicles,v=>v.status).entries()].map(([s,vs])=>({label:s,v:vs.length}));
+ const byYear=[...groupBy(vehicles,v=>String(v.year)).entries()].map(([y,vs])=>({label:y,v:vs.length})).sort((a,b)=>a.label.localeCompare(b.label));
+ h+='<div class="grid cols3">'+panel("Fleet mix by type","",donut(byType))+
+  panel("Vehicle status","",donut(byStatus))+
+  panel("Model year mix","Older cohorts drive maintenance cost",barList(byYear,v=>fmtN(v),"amber"))+"</div>";
+ const regs=[...new Set(vehicles.map(v=>v.region))],types=[...new Set(vehicles.map(v=>v.type))];
+ h+='<div class="grid">'+panel("Vehicles by region × type","Fleet distribution across depots",
+   heatmap(regs,types.map(t=>t.replace(" / Hiace","").replace("Large ","").replace("Medium ","").replace("Support ","")),
+    (r,t)=>vehicles.filter(v=>v.region===r&&v.type.replace(" / Hiace","").replace("Large ","").replace("Medium ","").replace("Support ","")===t).length,v=>fmtN(v)))+"</div>";
+ const vehTrips=groupBy(trips.filter(t=>t.status==="Completed"),t=>t.vehicleId);
+ const vehRows=vehicles.map(v=>{const ts=vehTrips.get(v.id)||[];
+   return {v,n:ts.length,km:sum(ts,t=>t.distanceKm),
+    cost:sum(ts,t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0))}});
+ const topKm=[...vehRows].sort((a,b)=>b.km-a.km).slice(0,6);
+ const topCost=[...vehRows].sort((a,b)=>b.cost-a.cost).slice(0,6);
+ h+='<div class="grid cols2eq">'+
+  panel("Top vehicles by KM","In the selected period",barList(topKm.map(x=>({label:x.v.id+" · "+x.v.plate,v:x.km})),v=>fmtN(v)+" km"))+
+  panel("Top vehicles by operating cost","Fuel + maintenance + driver + other",barList(topCost.map(x=>({label:x.v.id+" · "+x.v.plate,v:x.cost})),v=>fmtSAR(v),"pink"))+"</div>";
+ const expiring=vehicles.filter(v=>[v.inspectionExpiry,v.registrationExpiry,v.cardExpiry].some(d=>{const n=daysUntil(d);return n!=null&&n<=45}))
+  .sort((a,b)=>Math.min(...[a.inspectionExpiry,a.registrationExpiry,a.cardExpiry].map(d=>daysUntil(d)??999))-
+                 Math.min(...[b.inspectionExpiry,b.registrationExpiry,b.cardExpiry].map(d=>daysUntil(d)??999))).slice(0,40);
+ h+='<div class="grid">'+panel("⚠ Document expiry alerts","Inspection, registration & operating card expiring within 45 days",
+  expiring.length?tableHtml("expTbl",["Vehicle","Plate","Type","Region","Inspection","Registration","Operating card"],
+   expiring.map(v=>[esc(v.id),esc(v.plate),esc(v.type),esc(v.region),expiryPill(v.inspectionExpiry),expiryPill(v.registrationExpiry),expiryPill(v.cardExpiry)]))
+  :'<p class="note">No documents expiring soon. 🎉</p>')+"</div>";
+ h+='<div class="grid">'+panel("Vehicle register","Searchable — utilization from trips in the selected period",
+  tableHtml("vehTbl",["Vehicle","Plate","Type","Region","Year","Status","Trips","KM","Odometer"],
+   vehRows.sort((a,b)=>b.km-a.km).slice(0,80).map(x=>[esc(x.v.id),esc(x.v.plate),esc(x.v.type),esc(x.v.region),esc(x.v.year||"—"),
+    '<span class="pill '+(x.v.status==="Active"?"ok":x.v.status==="In maintenance"?"warn":"bad")+'">'+esc(x.v.status)+"</span>",
+    fmtN(x.n),fmtN(x.km),fmtN(x.v.odometer)])))+"</div>";
+ return h}
+function tabDrivers({trips,drivers}){
+ const done=trips.filter(t=>t.status==="Completed");
+ const byDriver=groupBy(done,t=>t.driver);
+ const rows=drivers.map(d=>{const ts=byDriver.get(d.name)||[];
+  return {d,n:ts.length,km:sum(ts,t=>t.distanceKm),
+   otp:ts.length?ts.filter(t=>(t.delayMin||0)<=10).length/ts.length*100:null,
+   delay:avg(ts,t=>t.delayMin)}});
+ const active=rows.filter(r=>r.n>0);
+ let h='<div class="grid kpis">'+
+  kpiCard("Total drivers",fmtN(drivers.length),fmtN(drivers.filter(d=>d.status==="Active").length)+" active",null,true)+
+  kpiCard("Drivers on trips",fmtN(active.length),"In the selected period",null,true)+
+  kpiCard("Avg trips / driver",active.length?fmtN(avg(active,r=>r.n),1):"—","Completed trips",null,true)+
+  kpiCard("Avg KM / driver",active.length?fmtN(avg(active,r=>r.km),0)+" km":"—","In the selected period",null,true)+
+  kpiCard("Violations",fmtN(sum(drivers,d=>d.violations)),fmtN(drivers.filter(d=>d.violations>=4).length)+" drivers with 4+",null,false)+
+  kpiCard("Incidents",fmtN(sum(drivers,d=>d.incidents)),"Recorded safety incidents",null,false)+
+  kpiCard("Overtime",fmtN(sum(drivers,d=>d.overtime))+" hrs","Total recorded overtime",null,false)+
+  kpiCard("Licences expiring ≤30d",fmtN(drivers.filter(d=>{const n=daysUntil(d.licenceExpiry);return n!=null&&n<=30}).length),"Renew before expiry",null,false)+"</div>";
+ const ranked=[...active].filter(r=>r.n>=15).sort((a,b)=>b.otp-a.otp);
+ h+='<div class="grid cols2eq">'+
+  panel("Top drivers by OTP","Min. 15 completed trips",barList(ranked.slice(0,7).map(r=>({label:r.d.name,v:r.otp})),v=>fmtPct(v)))+
+  panel("Drivers needing coaching","Lowest OTP, min. 15 trips",barList(ranked.slice(-7).reverse().map(r=>({label:r.d.name,v:r.otp})),v=>fmtPct(v),"red"))+"</div>";
+ const byRegion=[...groupBy(drivers,d=>d.region).entries()].map(([r,ds])=>({label:r,v:ds.length})).sort((a,b)=>b.v-a.v);
+ const viol=[...drivers].sort((a,b)=>b.violations-a.violations).slice(0,7);
+ h+='<div class="grid cols2eq">'+panel("Drivers by region","",barList(byRegion,v=>fmtN(v),"blue"))+
+  panel("Most violations","Coaching & safety review list",barList(viol.map(d=>({label:d.name,v:d.violations})),v=>fmtN(v),"amber"))+"</div>";
+ const licSoon=drivers.filter(d=>{const n=daysUntil(d.licenceExpiry);return n!=null&&n<=60})
+  .sort((a,b)=>daysUntil(a.licenceExpiry)-daysUntil(b.licenceExpiry)).slice(0,30);
+ h+='<div class="grid">'+panel("⚠ Licence expiry alerts","Expiring within 60 days",
+  licSoon.length?tableHtml("licTbl",["Driver","Region","Status","Licence expiry","Violations"],
+   licSoon.map(d=>[esc(d.name),esc(d.region),esc(d.status),expiryPill(d.licenceExpiry),fmtN(d.violations)]))
+  :'<p class="note">No licences expiring soon. 🎉</p>')+"</div>";
+ h+='<div class="grid">'+panel("Driver performance","Searchable ranking for the selected period",
+  tableHtml("drvTbl",["Driver","Region","Trips","KM","OTP","Avg delay","Violations","Overtime"],
+   [...rows].sort((a,b)=>b.n-a.n).slice(0,80).map(r=>[esc(r.d.name),esc(r.d.region),fmtN(r.n),fmtN(r.km),
+    r.otp==null?"—":'<span class="pill '+(r.otp>=90?"ok":r.otp>=82?"warn":"bad")+'">'+fmtPct(r.otp)+"</span>",
+    r.delay==null?"—":fmtN(r.delay,1)+" min",fmtN(r.d.violations),fmtN(r.d.overtime)+" h"])))+"</div>";
+ return h}
+function tabFuel({trips,K}){
+ const done=trips.filter(t=>t.status==="Completed");
+ const maint=fMaint();
+ const fuelLitres=DB.fuelUploaded?sum(DB.fuel.filter(f=>(!F.year||f.date.slice(0,4)===F.year)&&(!F.month||f.date.slice(5,7)===F.month)&&(!F.region||f.region===F.region)&&(!F.type||f.vehicleType===F.type)),f=>f.litres):K.fuelLitres;
+ const fuelCost=DB.fuelUploaded?sum(DB.fuel.filter(f=>(!F.year||f.date.slice(0,4)===F.year)&&(!F.month||f.date.slice(5,7)===F.month)&&(!F.region||f.region===F.region)&&(!F.type||f.vehicleType===F.type)),f=>f.cost):K.fuelC;
+ const maintCost=sum(maint,m=>m.cost);
+ const prev=maint.filter(m=>m.type==="Preventive"),corr=maint.filter(m=>m.type!=="Preventive");
+ let h='<div class="grid kpis">'+
+  kpiCard("Fuel consumed",fmtN(fuelLitres)+" L",DB.fuelUploaded?"From uploaded fuel records":"From completed trips",null,false)+
+  kpiCard("Fuel cost",fmtSAR(fuelCost),"Fuel / KM "+(K.km?fmtN(fuelCost/K.km,2)+" SAR":"—"),null,false)+
+  kpiCard("Consumption",K.km?fmtN(fuelLitres/K.km*100,1)+" L/100km":"—","Fleet average",null,false)+
+  kpiCard("Maintenance cost",fmtSAR(maintCost),fmtN(maint.length)+" work orders",null,false)+
+  kpiCard("Maintenance / KM",K.km?fmtN(maintCost/K.km,2)+" SAR":"—","Workshop cost per KM",null,false)+
+  kpiCard("Preventive share",maint.length?fmtPct(prev.length/maint.length*100):"—","Target: preventive > corrective",null,true)+
+  kpiCard("Corrective events",fmtN(corr.length),"Breakdowns & repairs",null,false)+
+  kpiCard("Avg downtime",maint.length?fmtN(avg(maint,m=>m.downtimeHrs),1)+" hrs":"—","Per work order",null,false)+"</div>";
+ const byType=[...groupBy(done,t=>t.vehicleType).entries()].map(([t,ts])=>{
+  const km=sum(ts,x=>x.distanceKm);return{label:t,v:km?sum(ts,x=>x.fuelLitres)/km*100:0}}).sort((a,b)=>b.v-a.v);
+ const byReason=[...groupBy(maint,m=>m.reason).entries()].map(([r,ms])=>({label:r,v:sum(ms,m=>m.cost)})).sort((a,b)=>b.v-a.v).slice(0,8);
+ h+='<div class="grid cols2eq">'+
+  panel("Consumption by vehicle type","Litres per 100 KM",barList(byType,v=>fmtN(v,1)+" L","amber"))+
+  panel("Maintenance cost by reason","Top cost drivers in the workshop",barList(byReason,v=>fmtSAR(v),"pink"))+"</div>";
+ h+='<div class="grid cols2">'+
+  panel("Fuel cost by month","SAR",lineChart([{name:"Fuel cost",color:"#fbbf24",
+   points:monthlySeries(ts=>sum(ts.filter(t=>t.status==="Completed"),t=>t.fuelCost))},
+   {name:"Maintenance (trip-allocated)",color:"#f472b6",
+   points:monthlySeries(ts=>sum(ts.filter(t=>t.status==="Completed"),t=>t.maintenanceCost))}]))+
+  panel("Preventive vs corrective","Work-order mix",donut([{label:"Preventive",v:prev.length},{label:"Corrective",v:corr.length}]))+"</div>";
+ const abnormal=abnormalFuel(trips).slice(0,25);
+ h+='<div class="grid">'+panel("⚠ Abnormal fuel consumption","Vehicles >20% above their type average (min. 800 KM in period)",
+  abnormal.length?tableHtml("abnTbl",["Vehicle","Type","Consumption","Type average","Excess","KM"],
+   abnormal.map(a=>[esc(a.id),esc(a.type),fmtN(a.l100,1)+" L/100km",fmtN(a.base,1)+" L/100km",
+    '<span class="pill bad">+'+fmtN((a.l100/a.base-1)*100,0)+"%</span>",fmtN(a.km)]))
+  :'<p class="note">No abnormal consumption detected. 🎉</p>')+"</div>";
+ const topMaint=[...groupBy(maint,m=>m.vehicleId).entries()].map(([id,ms])=>({label:id,v:sum(ms,m=>m.cost)}))
+  .sort((a,b)=>b.v-a.v).slice(0,8);
+ h+='<div class="grid cols2eq">'+panel("Most expensive vehicles to maintain","Workshop spend in period",barList(topMaint,v=>fmtSAR(v),"red"))+
+  panel("Maintenance cost trend","Monthly work-order spend",
+   lineChart([{name:"Maintenance cost",color:"#fb7185",points:(()=>{
+     const byM=groupBy(DB.maintenance.filter(m=>(!F.region||m.region===F.region)&&(!F.type||m.vehicleType===F.type)),m=>monthKey(m.date));
+     return [...byM.keys()].sort().map(k=>({k,label:monthLbl(k),v:sum(byM.get(k),m=>m.cost)}))})()}]))+"</div>";
+ return h}
+function tabCost({trips,vehicles,K}){
+ const done=trips.filter(t=>t.status==="Completed");
+ const revPerVeh=vehicles.length&&K.revenue!=null?K.revenue/vehicles.length:null;
+ let h='<div class="grid kpis">'+
+  kpiCard("Total revenue",K.revenue==null?"—":fmtSAR(K.revenue),K.revenue==null?NA:"Completed trips",null,true)+
+  kpiCard("Operating cost",K.cost==null?"—":fmtSAR(K.cost),K.cost==null?NA:"All cost lines",null,false)+
+  kpiCard("Gross profit",K.revenue!=null&&K.cost!=null?fmtSAR(K.revenue-K.cost):"—","Margin "+fmtPct(K.margin),null,true)+
+  kpiCard("Cost per trip",K.costPerTrip==null?"—":fmtSAR(K.costPerTrip),"Per completed trip",null,false)+
+  kpiCard("Cost per KM",K.costPerKm==null?"—":fmtN(K.costPerKm,2)+" SAR","Revenue/KM "+(K.revPerKm==null?"—":fmtN(K.revPerKm,2)),null,false)+
+  kpiCard("Revenue per vehicle",revPerVeh==null?"—":fmtSAR(revPerVeh),"Across "+fmtN(vehicles.length)+" vehicles",null,true)+
+  kpiCard("Fuel share of cost",K.cost?fmtPct(K.fuelC/K.cost*100):"—","Largest cost line to control",null,false)+
+  kpiCard("Revenue per passenger",K.passengers&&K.revenue!=null?fmtN(K.revenue/K.passengers,1)+" SAR":"—",fmtN(K.passengers)+" passengers",null,true)+"</div>";
+ h+='<div class="grid cols2">'+
+  panel("Revenue vs cost vs margin by month","Margin % on the same timeline",
+   lineChart([{name:"Revenue",color:"#34d399",points:monthlySeries(ts=>sum(ts.filter(t=>t.status==="Completed"),t=>t.revenue))},
+              {name:"Operating cost",color:"#fb7185",points:monthlySeries(ts=>sum(ts.filter(t=>t.status==="Completed"),t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0)))}]))+
+  panel("Cost breakdown","Where the money goes",
+   donut([{label:"Fuel",v:K.fuelC},{label:"Driver",v:K.drvC},{label:"Maintenance",v:K.maintC},{label:"Tyres, tolls & other",v:K.othC}].filter(x=>x.v>0)))+"</div>";
+ const clientRows=[...groupBy(done,t=>t.client).entries()].map(([c,ts])=>{
+   const rev=sum(ts,t=>t.revenue),cost=sum(ts,t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0));
+   return {c,n:ts.length,rev,cost,margin:rev?(rev-cost)/rev*100:null}}).sort((a,b)=>b.rev-a.rev);
+ h+='<div class="grid cols2eq">'+
+  panel("Revenue by client / contract","",barList(clientRows.map(r=>({label:r.c,v:r.rev})),v=>fmtSAR(v)))+
+  panel("Margin by client","Gross margin %",barList([...clientRows].sort((a,b)=>b.margin-a.margin).map(r=>({label:r.c,v:Math.max(0,r.margin||0)})),v=>fmtPct(v),"amber"))+"</div>";
+ h+='<div class="grid">'+panel("Client profitability","Revenue, cost and margin per contract",
+  tableHtml("cliTbl",["Client / contract","Trips","Revenue","Operating cost","Gross profit","Margin"],
+   clientRows.map(r=>[esc(r.c),fmtN(r.n),fmtSAR(r.rev),fmtSAR(r.cost),fmtSAR(r.rev-r.cost),
+    '<span class="pill '+(r.margin>=25?"ok":r.margin>=12?"warn":"bad")+'">'+fmtPct(r.margin)+"</span>"])))+"</div>";
+ const routeRows=[...groupBy(done,t=>t.route).entries()].map(([r,ts])=>{
+   const rev=sum(ts,t=>t.revenue),cost=sum(ts,t=>(t.fuelCost||0)+(t.maintenanceCost||0)+(t.driverCost||0)+(t.otherCost||0));
+   return {r,n:ts.length,rev,margin:rev?(rev-cost)/rev*100:null}}).filter(r=>r.n>=20);
+ h+='<div class="grid cols2eq">'+
+  panel("Most profitable routes","Gross margin %, min. 20 trips",barList([...routeRows].sort((a,b)=>b.margin-a.margin).slice(0,6).map(r=>({label:r.r,v:Math.max(0,r.margin)})),v=>fmtPct(v)))+
+  panel("Least profitable routes","Reprice or renegotiate candidates",barList([...routeRows].sort((a,b)=>a.margin-b.margin).slice(0,6).map(r=>({label:r.r,v:Math.max(0,r.margin)})),v=>fmtPct(v),"red"))+"</div>";
+ return h}
+
+/* ============ filters UI ============ */
+function fillSelect(id,values,keep){
+ const el=$(id),cur=keep?el.value:"";
+ el.innerHTML='<option value="">'+el.querySelector("option").textContent+"</option>"+
+  [...new Set(values.filter(Boolean))].sort().map(v=>'<option value="'+esc(v)+'">'+esc(v)+"</option>").join("");
+ if([...el.options].some(o=>o.value===cur))el.value=cur}
+function refreshFilters(){
+ fillSelect("#fYear",DB.trips.map(t=>t.date&&t.date.slice(0,4)),true);
+ const mEl=$("#fMonth"),mCur=mEl.value;
+ mEl.innerHTML='<option value="">All months</option>'+MONTHS.map((m,i)=>'<option value="'+String(i+1).padStart(2,"0")+'">'+m+"</option>").join("");
+ mEl.value=mCur;
+ fillSelect("#fRegion",DB.trips.map(t=>t.region).concat(DB.vehicles.map(v=>v.region)),true);
+ fillSelect("#fRoute",DB.trips.map(t=>t.route),true);
+ fillSelect("#fType",DB.vehicles.map(v=>v.type).concat(DB.trips.map(t=>t.vehicleType)),true);
+ fillSelect("#fClient",DB.trips.map(t=>t.client),true);
+ fillSelect("#fStatus",DB.trips.map(t=>t.status),true);
+ fillSelect("#fDriver",DB.drivers.map(d=>d.name).concat(DB.trips.map(t=>t.driver)),true);
+ syncF()}
+function syncF(){F.year=$("#fYear").value;F.month=$("#fMonth").value;F.region=$("#fRegion").value;
+ F.route=$("#fRoute").value;F.type=$("#fType").value;F.client=$("#fClient").value;
+ F.status=$("#fStatus").value;F.driver=$("#fDriver").value}
+["#fYear","#fMonth","#fRegion","#fRoute","#fType","#fClient","#fStatus","#fDriver"].forEach(id=>
+ $(id).addEventListener("change",()=>{syncF();render()}));
+$("#clearBtn").onclick=()=>{$$(".filters select").forEach(s=>s.value="");syncF();render()};
+$("#tabs").innerHTML=TABS.map(([id,l])=>'<button type="button" class="tab'+(id===activeTab?" active":"")+'" data-tab="'+id+'">'+l+"</button>").join("");
+$$(".tab").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;
+ $$(".tab").forEach(x=>x.classList.toggle("active",x===b));render();
+ window.scrollTo({top:0,behavior:"smooth"})});
+$("#themeBtn").onclick=()=>{const el=document.documentElement;
+ const light=el.dataset.theme!=="light";el.dataset.theme=light?"light":"dark";
+ $("#themeBtn").textContent=light?"🌙 Dark":"☀ Light"};
+$("#exportBtn").onclick=()=>{
+ const rows=fTrips();if(!rows.length)return;
+ const heads=Object.keys(rows[0]);
+ const csv=[heads.join(",")].concat(rows.map(r=>heads.map(h=>'"'+String(r[h]==null?"":r[h]).replace(/"/g,'""')+'"').join(","))).join("\n");
+ download(csv,"logistics-trips-filtered.csv","text/csv")};
+function download(content,name,type){
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([content],{type}));
+ a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+
+/* ============ upload & column mapping ============ */
+const SYN={
+ trips:{date:["date","trip date","تاريخ","تاريخ الرحلة","يوم"],route:["route","line","مسار","خط","الخط","المسار"],
+  region:["region","depot","area","منطقة","المنطقة","مستودع","فرع"],client:["client","contract","customer","عميل","العميل","عقد","جهة"],
+  vehicleId:["vehicle","vehicle id","bus","plate","مركبة","حافلة","المركبة","رقم الحافلة","لوحة"],
+  vehicleType:["vehicle type","type","نوع المركبة","نوع الحافلة"],
+  driver:["driver","driver name","سائق","السائق","اسم السائق"],status:["status","trip status","حالة","الحالة","حالة الرحلة"],
+  distanceKm:["distance","distance km","km","kilometers","kilometres","مسافة","كيلومترات","كيلو","المسافة"],
+  emptyKm:["empty km","deadhead","كيلومترات فارغة","فارغ"],durationMin:["duration","duration min","مدة","المدة"],
+  delayMin:["delay","delay min","delay minutes","تأخير","التأخير","دقائق التأخير"],delayReason:["delay reason","سبب التأخير"],
+  passengers:["passengers","riders","ركاب","الركاب","عدد الركاب"],capacity:["capacity","seats","سعة","مقاعد"],
+  fuelLitres:["fuel litres","fuel liters","litres","liters","وقود","ديزل","لترات","لتر"],
+  fuelCost:["fuel cost","تكلفة الوقود","تكلفة الديزل"],maintenanceCost:["maintenance cost","تكلفة الصيانة"],
+  driverCost:["driver cost","تكلفة السائق"],otherCost:["other cost","تكلفة أخرى","تكاليف أخرى"],
+  revenue:["revenue","income","fare","إيراد","الإيراد","دخل","أجرة"],hour:["hour","departure hour","ساعة","وقت الانطلاق"]},
+ vehicles:{id:["id","vehicle","vehicle id","bus","مركبة","حافلة","رقم المركبة"],plate:["plate","plate number","لوحة","رقم اللوحة"],
+  type:["type","vehicle type","نوع","نوع المركبة"],capacity:["capacity","seats","سعة","مقاعد"],
+  region:["region","depot","منطقة","المنطقة","مستودع"],year:["year","model year","model","سنة الصنع","الموديل","سنة"],
+  status:["status","حالة","الحالة"],odometer:["odometer","mileage","عداد","العداد"],
+  inspectionExpiry:["inspection expiry","فحص","انتهاء الفحص","تاريخ الفحص"],
+  registrationExpiry:["registration expiry","استمارة","انتهاء الاستمارة"],
+  cardExpiry:["operating card expiry","card expiry","بطاقة تشغيل","انتهاء بطاقة التشغيل"]},
+ drivers:{id:["id","driver id","رقم السائق"],name:["name","driver","driver name","اسم","السائق","اسم السائق"],
+  region:["region","depot","منطقة","المنطقة"],status:["status","حالة","الحالة"],
+  licenceExpiry:["licence expiry","license expiry","رخصة","انتهاء الرخصة"],
+  violations:["violations","مخالفات","المخالفات"],incidents:["incidents","حوادث"],overtime:["overtime","ساعات إضافية","إضافي"]},
+ fuel:{date:["date","تاريخ"],vehicleId:["vehicle","vehicle id","bus","مركبة","حافلة"],
+  vehicleType:["vehicle type","type","نوع المركبة"],region:["region","depot","منطقة"],
+  litres:["litres","liters","fuel","وقود","ديزل","لترات"],cost:["cost","amount","تكلفة","مبلغ","قيمة"]},
+ maintenance:{date:["date","تاريخ"],vehicleId:["vehicle","vehicle id","bus","مركبة","حافلة"],
+  vehicleType:["vehicle type","type","نوع المركبة"],region:["region","depot","منطقة"],
+  type:["type","maintenance type","نوع الصيانة","نوع"],reason:["reason","fault","سبب","عطل","وصف"],
+  cost:["cost","amount","تكلفة","مبلغ"],downtimeHrs:["downtime","downtime hours","توقف","ساعات التوقف"]},
+ routes:{id:["id","route id","رقم الخط"],name:["name","route","line","مسار","خط","اسم الخط"],
+  region:["region","منطقة"],client:["client","contract","عميل","عقد"],distance:["distance","km","مسافة","كيلومترات"]}};
+const REQUIRED={trips:["date"],vehicles:["id"],drivers:["name"],fuel:["litres"],maintenance:["cost"],routes:["name"]};
+const norm=s=>String(s||"").trim().toLowerCase().replace(/[\s_\-]+/g," ");
+function detectType(headers,filename){
+ const hs=headers.map(norm);let best="trips",score=-1;
+ for(const[type,fields]of Object.entries(SYN)){let s=0;
+  for(const syns of Object.values(fields))if(syns.some(syn=>hs.includes(norm(syn))))s++;
+  if(filename&&filename.toLowerCase().includes(type.slice(0,-1)))s+=3;
+  if(s>score){score=s;best=type}}
+ return best}
+function autoMap(headers,type){
+ const map={};
+ headers.forEach(h=>{const nh=norm(h);let found="";
+  for(const[field,syns]of Object.entries(SYN[type]))
+   if(syns.some(s=>norm(s)===nh)||norm(field)===nh){found=field;break}
+  map[h]=found});
+ return map}
+function parseCSV(text){
+ const rows=[];let row=[],cell="",q=false;
+ for(let i=0;i<text.length;i++){const c=text[i];
+  if(q){if(c==='"'){if(text[i+1]==='"'){cell+='"';i++}else q=false}else cell+=c}
+  else if(c==='"')q=true;
+  else if(c===","){row.push(cell);cell=""}
+  else if(c==="\n"||c==="\r"){if(c==="\r"&&text[i+1]==="\n")i++;row.push(cell);cell="";
+   if(row.some(x=>x.trim()!==""))rows.push(row);row=[]}
+  else cell+=c}
+ row.push(cell);if(row.some(x=>x.trim()!==""))rows.push(row);
+ if(rows.length<2)return[];
+ const heads=rows[0].map(h=>h.trim());
+ return rows.slice(1).map(r=>Object.fromEntries(heads.map((h,i)=>[h,r[i]==null?"":r[i].trim()])))}
+let pending=[];
+async function readFile(file){
+ const ext=file.name.split(".").pop().toLowerCase();
+ if(ext==="csv")return parseCSV(await file.text());
+ if(ext==="json"){const j=JSON.parse(await file.text());
+  if(Array.isArray(j))return j;
+  for(const k of Object.keys(SYN))if(Array.isArray(j[k]))return j[k];
+  const first=Object.values(j).find(Array.isArray);if(first)return first;
+  throw new Error("JSON must be an array of records (or contain one).")}
+ if(ext==="xlsx"||ext==="xls"){
+  if(typeof XLSX==="undefined")throw new Error("Excel reader could not load — check your connection, or save the file as CSV and retry.");
+  const wb=XLSX.read(await file.arrayBuffer());
+  return XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]],{defval:""})}
+ throw new Error("Unsupported file type ."+ext+" — use CSV, Excel or JSON.")}
+async function handleFiles(files){
+ const msg=$("#uploadMsg");msg.innerHTML="";pending=[];
+ for(const file of files){
+  try{const rows=await readFile(file);
+   if(!rows.length)throw new Error("No data rows found.");
+   const headers=Object.keys(rows[0]);
+   const type=detectType(headers,file.name);
+   pending.push({name:file.name,rows,headers,type,map:autoMap(headers,type)});
+  }catch(e){msg.innerHTML+='<p class="err">✕ '+esc(file.name)+": "+esc(e.message)+"</p>"}}
+ renderMapping()}
+function renderMapping(){
+ const area=$("#mappingArea");
+ if(!pending.length){area.innerHTML="";return}
+ area.innerHTML=pending.map((p,pi)=>{
+  const fields=Object.keys(SYN[p.type]);
+  const mapped=Object.values(p.map).filter(Boolean);
+  const missing=REQUIRED[p.type].filter(r=>!mapped.includes(r));
+  return '<div class="mapbox"><b>'+esc(p.name)+'</b> · '+fmtN(p.rows.length)+' rows · detected as '+
+   '<select data-pi="'+pi+'" class="typeSel" style="width:auto;display:inline-block;min-height:36px">'+
+   Object.keys(SYN).map(t=>'<option value="'+t+'"'+(t===p.type?" selected":"")+">"+t+"</option>").join("")+"</select>"+
+   '<div class="mapgrid">'+p.headers.map(h=>'<label>'+esc(h)+
+    '<select data-pi="'+pi+'" data-col="'+esc(h)+'" class="colSel">'+
+    '<option value="">— ignore —</option>'+
+    fields.map(f=>'<option value="'+f+'"'+(p.map[h]===f?" selected":"")+">"+f+"</option>").join("")+
+    "</select></label>").join("")+"</div>"+
+   (missing.length?'<p class="warn">⚠ Required field not mapped: '+missing.join(", ")+" — KPIs needing it will show “—”.</p>":"")+
+   '<p class="note" style="color:var(--muted);font-size:12.5px">Preview: '+esc(p.headers.slice(0,5).join(" · "))+" → "+
+   esc(p.headers.slice(0,5).map(h=>String(p.rows[0][h]).slice(0,18)).join(" · "))+"</p></div>"}).join("")+
+  '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" id="applyBtn" type="button">✓ Apply &amp; recalculate dashboard</button>'+
+  '<button class="btn" id="cancelUp" type="button">Cancel</button></div>';
+ $$(".typeSel").forEach(s=>s.onchange=()=>{const p=pending[+s.dataset.pi];p.type=s.value;p.map=autoMap(p.headers,p.type);renderMapping()});
+ $$(".colSel").forEach(s=>s.onchange=()=>{pending[+s.dataset.pi].map[s.dataset.col]=s.value;renderMapping()});
+ $("#cancelUp").onclick=()=>{pending=[];renderMapping()};
+ $("#applyBtn").onclick=applyUpload}
+const NUMFIELDS=new Set(["distanceKm","emptyKm","durationMin","delayMin","passengers","capacity","fuelLitres","fuelCost","maintenanceCost","driverCost","otherCost","revenue","hour","year","odometer","violations","incidents","overtime","litres","cost","downtimeHrs","distance"]);
+function normDate(v){
+ if(v==null||v==="")return"";
+ if(typeof v==="number"&&v>20000){const d=new Date(Math.round((v-25569)*864e5));return d.toISOString().slice(0,10)}
+ const s=String(v).trim();
+ let m=s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+ if(m)return m[1]+"-"+String(m[2]).padStart(2,"0")+"-"+String(m[3]).padStart(2,"0");
+ m=s.match(/^(\d{1,2})[-/](\d{1,2})[-/](\d{4})/);
+ if(m)return m[3]+"-"+String(m[2]).padStart(2,"0")+"-"+String(m[1]).padStart(2,"0");
+ const d=new Date(s);return isNaN(d)?"":d.toISOString().slice(0,10)}
+function normStatus(s){
+ const x=norm(s);
+ if(/cancel|ملغ|إلغاء/.test(x))return"Cancelled";
+ if(/no show|غياب|لم يحضر/.test(x))return"No-show";
+ if(/maintenance|صيانة/.test(x))return"In maintenance";
+ if(/leave|إجازة/.test(x))return"On leave";
+ if(/inactive|متوقف|غير نشط/.test(x))return"Inactive";
+ if(/preventive|وقائية|دورية/.test(x))return"Preventive";
+ if(/corrective|إصلاح|عطل/.test(x))return"Corrective";
+ return s?String(s).trim():"Completed"}
+function transform(p){
+ return p.rows.map((r,i)=>{const o={};
+  for(const[col,field]of Object.entries(p.map)){if(!field)continue;let v=r[col];
+   if(NUMFIELDS.has(field)){v=parseFloat(String(v).replace(/[^0-9.\-]/g,""));if(isNaN(v))v=null}
+   else if(/date|expiry/i.test(field))v=normDate(v);
+   else v=v==null?"":String(v).trim();
+   o[field]=v}
+  if(p.type==="trips"){o.id=o.id||"U"+(i+1);o.status=normStatus(o.status);
+   o.hour=o.hour==null?8:o.hour;o.dow=o.date?new Date(o.date).getDay():1;
+   o.route=o.route||"Unspecified route";o.region=o.region||"Unspecified";
+   o.client=o.client||"Unspecified";o.vehicleType=o.vehicleType||"Unspecified";
+   o.driver=o.driver||"Unspecified";o.delayMin=o.delayMin||0;
+   if(o.delayMin>10&&!o.delayReason)o.delayReason="Other"}
+  if(p.type==="vehicles"){o.status=normStatus(o.status)==="Completed"?"Active":normStatus(o.status);
+   o.plate=o.plate||o.id;o.region=o.region||"Unspecified";o.type=o.type||"Unspecified"}
+  if(p.type==="drivers"){o.id=o.id||"UD"+(i+1);o.region=o.region||"Unspecified";
+   o.status=normStatus(o.status)==="Completed"?"Active":normStatus(o.status);
+   o.violations=o.violations||0;o.incidents=o.incidents||0;o.overtime=o.overtime||0}
+  if(p.type==="maintenance"){o.type=normStatus(o.type);o.reason=o.reason||"Other";
+   o.region=o.region||"Unspecified";o.vehicleType=o.vehicleType||"Unspecified"}
+  if(p.type==="fuel"){o.region=o.region||"Unspecified";o.vehicleType=o.vehicleType||"Unspecified"}
+  return o}).filter(o=>Object.values(o).some(v=>v!=null&&v!==""))}
+function applyUpload(){
+ const msg=$("#uploadMsg");let applied=[];
+ for(const p of pending){const rows=transform(p);
+  if(!rows.length){msg.innerHTML='<p class="err">✕ '+esc(p.name)+": no usable rows after mapping.</p>";return}
+  DB[p.type]=rows;applied.push(p.type+" ("+fmtN(rows.length)+" rows)");
+  if(p.type==="fuel")DB.fuelUploaded=true}
+ DB.source="uploaded";pending=[];renderMapping();
+ const badge=$("#sourceBadge");badge.textContent="Your uploaded data";badge.classList.add("up");
+ msg.innerHTML='<p class="okmsg">✓ Applied: '+esc(applied.join(", "))+". Every KPI, chart and alert has been recalculated.</p>";
+ refreshFilters();render();
+ $("#content").scrollIntoView({behavior:"smooth"})}
+$("#uploadBtn").onclick=()=>{$("#uploadPanel").classList.toggle("show");
+ if($("#uploadPanel").classList.contains("show"))$("#uploadPanel").scrollIntoView({behavior:"smooth"})};
+const dz=$("#dropZone"),fi=$("#fileInput");
+dz.onclick=()=>fi.click();
+dz.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fi.click()}};
+fi.onchange=()=>{if(fi.files.length)handleFiles([...fi.files]);fi.value=""};
+["dragenter","dragover"].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add("drag")}));
+["dragleave","drop"].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove("drag")}));
+dz.addEventListener("drop",e=>{const f=[...e.dataTransfer.files];if(f.length)handleFiles(f)});
+$("#resetBtn").onclick=()=>{DB=genSample();pending=[];renderMapping();
+ const badge=$("#sourceBadge");badge.textContent="Sample data";badge.classList.remove("up");
+ $("#uploadMsg").innerHTML='<p class="okmsg">✓ Back to the built-in sample data.</p>';
+ $$(".filters select").forEach(s=>s.value="");refreshFilters();render()};
+const TEMPLATES={
+ trips:"date,route,region,client,vehicle_id,vehicle_type,driver,status,distance_km,empty_km,duration_min,delay_min,delay_reason,passengers,capacity,fuel_litres,fuel_cost,maintenance_cost,driver_cost,other_cost,revenue,hour\n2026-12-01,Riyadh → Al Zulfi,Riyadh,University Transport,V001,Large Coach,Ahmed Hamed,Completed,260,30,300,5,,42,49,88,101,180,230,60,2400,7\n2026-12-01,Buraidah → Unaizah,Qassim,School Transport,V014,Medium Bus,Sami Saleh,Completed,45,6,70,18,Traffic congestion,26,30,12,14,35,120,15,650,6",
+ vehicles:"id,plate,type,capacity,region,year,status,odometer,inspection_expiry,registration_expiry,operating_card_expiry\nV001,1234 ZRA,Large Coach,49,Riyadh,2023,Active,210000,2027-03-15,2027-06-01,2027-01-20",
+ drivers:"id,name,region,status,licence_expiry,violations,incidents,overtime\nD001,Ahmed Hamed,Riyadh,Active,2027-05-10,1,0,12",
+ fuel:"date,vehicle_id,vehicle_type,region,litres,cost\n2026-12-01,V001,Large Coach,Riyadh,180,207",
+ maintenance:"date,vehicle_id,vehicle_type,region,type,reason,cost,downtime_hours\n2026-12-03,V001,Large Coach,Riyadh,Preventive,Preventive service,850,4"};
+$$("[data-tpl]").forEach(b=>b.onclick=()=>download(TEMPLATES[b.dataset.tpl],"logistics-"+b.dataset.tpl+"-template.csv","text/csv"));
+
+refreshFilters();render();
+</script>
+</body>
+</html>

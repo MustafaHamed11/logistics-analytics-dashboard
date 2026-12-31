@@ -1,0 +1,54 @@
+table fact_maintenance
+
+	column maintenance_id
+		dataType: string
+		sourceColumn: maintenance_id
+
+	column maintenance_date
+		dataType: dateTime
+		sourceColumn: maintenance_date
+
+	column vehicle_id
+		dataType: string
+		sourceColumn: vehicle_id
+
+	column maintenance_type
+		dataType: string
+		sourceColumn: maintenance_type
+
+	column category
+		dataType: string
+		sourceColumn: category
+
+	column cost_sar
+		dataType: double
+		sourceColumn: cost_sar
+
+	column downtime_hours
+		dataType: double
+		sourceColumn: downtime_hours
+
+	column status
+		dataType: string
+		sourceColumn: status
+
+	column next_service_date
+		dataType: dateTime
+		sourceColumn: next_service_date
+
+	column date_key
+		dataType: int64
+		sourceColumn: date_key
+
+	partition fact_maintenance = m
+		mode: import
+		source =
+			let
+							Source = Csv.Document(File.Contents(pDataFolder & "\maintenance.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.None]),
+							Promoted = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+							Typed = Table.TransformColumnTypes(Promoted,{{"maintenance_id", type text}, {"maintenance_date", type date}, {"vehicle_id", type text}, {"maintenance_type", type text}, {"category", type text}, {"cost_sar", type number}, {"downtime_hours", type number}, {"status", type text}, {"next_service_date", type date}}),
+							WithKeys = Table.AddColumn(Typed, "date_key", each Date.Year([maintenance_date])*10000+Date.Month([maintenance_date])*100+Date.Day([maintenance_date]), Int64.Type)
+						in
+							WithKeys
+
+	annotation PBI_ResultType = Table
