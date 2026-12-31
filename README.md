@@ -117,3 +117,8 @@ not yet opened in Power BI Desktop — no pre-built .pbix is included.)*
 
 **Mostafa Mohamed Mostafa Hamed** — Data Analyst · BI Developer
 (SQL · Python · Power BI) · [GitHub @MustafaHamed11](https://github.com/MustafaHamed11)
+
+## Contributors
+
+Built by **Mostafa Mohamed Mostafa Hamed** ([@MustafaHamed11](https://github.com/MustafaHamed11)) with **WOLF**, his Muse AI pair-programming assistant. See [CONTRIBUTORS.md](CONTRIBUTORS.md).
+
